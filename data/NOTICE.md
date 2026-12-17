@@ -33,3 +33,9 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+
+## Dữ liệu thứ tự nét (v1.3)
+- Hanzi Writer Data: https://github.com/chanind/hanzi-writer-data — dữ liệu từ Make Me a Hanzi: https://github.com/skishore/makemeahanzi, dựa trên font Arphic Technology Co., Ltd. Copyright (C) 1999 Arphic Technology Co., Ltd.
+- Ngày 2026-12-17, Hán Lộ chọn 70 chữ, giữ nguyên mảng đường viền nét và đường tâm nét; đổi sang mảng JavaScript trong `strokes.js`. Phần dữ liệu này được phân phối theo Arphic Public License; toàn bộ dữ liệu đã chuyển đổi có trong kho. Bản giấy phép nguyên văn: [ARPHICPL.TXT](ARPHICPL.TXT). Không bảo hành; quyền sao chép, sửa đổi và phân phối theo giấy phép nêu trên.
+- Mã kiểm tra thao tác viết và bài học là các phần độc lập, không lấy từ Hanzi Writer. Không tuyên bố công cụ là bộ nhận diện chữ viết chính thức.

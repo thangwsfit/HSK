@@ -1,0 +1,35 @@
+# Hán Lộ — nguồn và giấy phép dữ liệu
+
+## Danh sách mục từ HSK (đề cương 2025)
+- Nguồn đề cương: Chinese Tests Service, https://www.chinesetest.cn/syllabus .
+- Dữ liệu đối chiếu: https://github.com/ofou/hsk/blob/main/%E8%AF%8D%E6%B1%87.csv (blob 3cf4e85b8cffc197ad73fffb5fad07c357113983). Chỉ sử dụng các trường dữ liệu mục từ, Pinyin, từ loại, cấp độ và số thứ tự; không sử dụng câu hỏi hoặc văn bản đề thi. Giữ nguyên nhãn cấp độ trong dữ liệu; các mục có cấp phụ vẫn được tính theo nhóm cấp đầu tiên.
+- Thông báo giấy phép MIT của kho đối chiếu được giữ nguyên bên dưới. Không tuyên bố quyền đối với tài liệu thi của đơn vị tổ chức HSK.
+
+## Nghĩa tiếng Việt
+- CVDICT — Phong Phan: https://github.com/ph0ngp/CVDICT . Dự án dịch nghĩa từ CC-CEDICT, có sử dụng dịch AI; có thể sai. CC-CEDICT: https://www.mdbg.net/chinese/dictionary?page=cc-cedict . Giấy phép: Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0), https://creativecommons.org/licenses/by-sa/4.0/ .
+- Thay đổi của Hán Lộ: trích các mục trùng chữ giản thể và cách đọc; giữ tối đa ba nghĩa từ điển, có phân loại khớp thanh điệu (C) hoặc cần đối chiếu thanh (V), bổ sung nghĩa tự soạn (H). Dữ liệu tổng hợp `hsk-01.js`–`hsk-11.js` được cung cấp theo CC BY-SA 4.0; phần học liệu tự soạn và mã nguồn khác tách riêng. Nghĩa tham khảo không phải bản dịch chính thức, không thay thế tra từ điển hoặc giáo viên. Với mục từ nhiều âm, giọng đọc tự động có thể không chọn đúng âm.
+- Tổng cộng 11.000 mục: 10.287 nghĩa khớp theo chữ và thanh điệu CVDICT; 248 nghĩa khớp chữ/cách đọc nhưng khác thanh điệu cần đối chiếu; 465 nghĩa tự soạn từ Hán Lộ.
+
+## MIT notice — ofou/hsk
+
+MIT License
+
+Copyright (c) 2021 Shawky
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

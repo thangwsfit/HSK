@@ -1,12 +1,18 @@
-# Hán Lộ · HSK 3.0 (v1.3)
+# Hán Lộ · HSK 3.0 (v1.4)
 
 Website miễn phí học tiếng Trung bằng tiếng Việt, từ Pinyin đến HSK 7–9. Truy cập https://thangwsfit.github.io/HSK/ .
 
 ## Chức năng
+- HSK 2 · 45 ngày (15 bài mới) và HSK 3 · 60 ngày (20 bài mới): mỗi bài gồm ngày học, thực hành, ôn; bài đọc song ngữ có Pinyin, từ khóa, câu hỏi, đáp án. ID mới 97–131; ID 1–96, lịch 180 ngày và khóa `hanlo-v1` giữ nguyên.
+- Luyện nói: Web Speech API (SpeechRecognition hoặc webkitSpeechRecognition) tùy trình duyệt, micro chỉ bật khi người học nhấn nút. Âm thanh có thể gửi đến dịch vụ nhận diện của nhà cung cấp trình duyệt; Hán Lộ không lưu âm thanh. So khớp văn bản bằng khoảng cách chỉnh sửa, không đánh giá thanh điệu/khẩu hình. Có nhập văn bản thay thế. Không dùng API trả phí.
+- Sổ tay lưu từ kho HSK và ghi chú riêng; ôn câu sai tự động từ trắc nghiệm, ngữ pháp, nghe/đọc và đề luyện. Tối đa 250 bản ghi, sửa đúng đánh dấu đã sửa. Ghi chú, tiến độ và điểm đối chiếu micro tốt nhất được lưu cục bộ, tương thích sao lưu JSON.
+- 60 chữ có dữ liệu nét bổ sung, tổng cộng 130; lịch và kết quả cũ không đổi.
+- Giao diện tối ưu ô chọn và lưới trên màn hình hẹp.
+
 - Kho tra cứu 11.000 mục từ theo dữ liệu đề cương HSK 2025, phân theo cấp mới hoặc tích lũy: 300 / 500 / 1.000 / 2.000 / 3.600 / 5.400 / 11.000. Tìm kiếm chữ Hán, Pinyin, nghĩa Việt; lưu từ, đánh dấu nhớ, thẻ nhớ 15 mục/phiên, lịch ôn 0/1/3/7/14/30/60 ngày. Nghĩa tham khảo có ghi nguồn. HSK 7–9 là danh sách chung, không chia 5.600 mục thành ba danh sách giả định.
-- 96 bài mẫu, 615 mục từ/cụm từ trong bài. ID và tiến độ cũ không thay đổi.
+- 131 bài mẫu, 697 mục từ/cụm từ trong bài. ID và tiến độ cũ không thay đổi.
 - HSK 1 · 30 ngày chuyên đề: 20 bài mới có mẫu câu và câu hỏi tự kiểm tra, 10 ngày ôn. Chặng bổ sung độc lập; 36 bài nền tảng cũ và thứ tự lịch 180 ngày được giữ nguyên.
-- Luyện viết theo nét: 70 chữ cơ bản với hình nét và thứ tự từ Hanzi Writer Data, bản xem từng nét, gợi ý, kiểm tra đường tâm và thứ tự gần đúng bằng chuột/cảm ứng. Lịch sử chữ luyện đạt lưu cục bộ. Xem giấy phép [Arphic Public License](data/ARPHICPL.TXT).
+- Luyện viết theo nét: 130 chữ cơ bản với hình nét và thứ tự từ Hanzi Writer Data, bản xem từng nét, gợi ý, kiểm tra đường tâm và thứ tự gần đúng bằng chuột/cảm ứng. Lịch sử chữ luyện đạt lưu cục bộ. Xem giấy phép [Arphic Public License](data/ARPHICPL.TXT).
 - Đề luyện tổng hợp: lựa chọn HSK 1–6 hoặc 7–9, 20/30 câu, thời gian tùy chọn, bật/tắt nghe; câu hỏi từ vựng, Pinyin, ngữ pháp, đọc và nghe dựa trên dữ liệu tự soạn. Tỉ trọng thay đổi theo dữ liệu, không mô phỏng chính xác bài thi HSK. Kết quả từng kỹ năng và 20 đề gần nhất lưu cục bộ.
 - 180 ngày nền tảng: 18 chặng, dùng 36 bài Pinyin–HSK 2. Ngày 1 làm quen Pinyin; ngày 2 học sáu vận mẫu đơn.
 - 32 cấu trúc ngữ pháp với ví dụ, câu điền từ và phản hồi; 14 đoạn nghe hiểu có câu hỏi, bản chép lời, Pinyin và bản dịch. Phân chặng tự học, không phải danh mục ngữ pháp hoàn chỉnh hoặc đề thi chính thức.
@@ -21,4 +27,6 @@ Giọng đọc dùng Web Speech API; cần giọng tiếng Trung trên thiết b
 Repository `thangwsfit/HSK`. GitHub Pages → Deploy from a branch → main → /(root). Không cần npm, backend hoặc khóa API. Mở index.html cùng thư mục data/ để chạy trực tiếp; không tách riêng HTML khỏi dữ liệu. `.nojekyll` cho phép phục vụ tĩnh.
 
 ## Bảo trì
-`LESSON_DATA` chứa bài học; thêm bài mới cuối mảng để giữ ID cũ. `data/hsk-01.js`–`data/hsk-11.js` là 11 phần dữ liệu; mỗi mục [id, cấp gốc, chữ Hán, Pinyin, từ loại, nghĩa, nguồn]. `data/practice.js` chứa cấu trúc ngữ pháp và bài nghe tự soạn. `data/lessons-hsk1.js` chứa 20 bài bổ sung (ID 77–96); `data/strokes.js` chứa 70 bộ nét có giấy phép Arphic; `data/assessments.js` chứa 28 đoạn/câu hỏi đọc và nghe tự soạn. Có kiểm thử bằng Node: `node check.cjs`.
+`LESSON_DATA` chứa bài học; thêm bài mới cuối mảng để giữ ID cũ. `data/hsk-01.js`–`data/hsk-11.js` là 11 phần dữ liệu; mỗi mục [id, cấp gốc, chữ Hán, Pinyin, từ loại, nghĩa, nguồn]. `data/practice.js` chứa cấu trúc ngữ pháp và bài nghe tự soạn. `data/lessons-hsk1.js` chứa 20 bài bổ sung (ID 77–96); `data/strokes.js` chứa 70 bộ nét gốc có giấy phép Arphic; `data/assessments.js` chứa 28 đoạn/câu hỏi đọc và nghe tự soạn. Có kiểm thử bằng Node: `node check.cjs`.
+
+Dữ liệu mới: `data/lessons-hsk23.js` (35 bài tự soạn), `data/strokes-extra.js` (60 chữ theo Arphic Public License). Hướng dẫn nhận diện trình duyệt: https://developer.mozilla.org/en-US/docs/Web/API/SpeechRecognition .

@@ -5,10 +5,10 @@ const elements=new Map(),make=()=>({innerHTML:'',textContent:'',value:'',classLi
 const document={getElementById:id=>elements.get(id)||elements.set(id,make()).get(id),querySelectorAll:()=>[],querySelector:()=>make(),addEventListener(){},createElement:()=>make()};
 const data={};const localStorage={getItem:k=>data[k]||null,setItem:(k,v)=>data[k]=v};
 const ctx=vm.createContext({document,window:{addEventListener(){},scrollTo(){}},localStorage,location:{hash:"",replace(){}},console,Date,Intl,Math,JSON,setTimeout:()=>0,clearTimeout:()=>{},setInterval:()=>0,clearInterval:()=>{},confirm:()=>true});
-for(let f of fs.readdirSync(__dirname+"/data").filter(x=>x.endsWith(".js")).sort())vm.runInContext(fs.readFileSync(__dirname+"/data/"+f,"utf8"),ctx);
+for(let m of html.matchAll(/<script src="([^"]+)"><\/script>/g))vm.runInContext(fs.readFileSync(__dirname+"/"+m[1],"utf8"),ctx);
 for(let s of scripts)vm.runInContext(s,ctx);
 const run=x=>vm.runInContext(x,ctx);
-assert.equal(run("lessons.length"),96);assert(run("allWords.length")>430);
+assert.equal(run("lessons.length"),131);assert(run("allWords.length")>430);
 assert(run("byId('main').innerHTML.includes('Tiếp tục học')"));
 run("activeLesson=1;renderLesson()");assert(run("byId('main').innerHTML.includes('Làm quen với Pinyin')"));run("completeLesson(1)");assert.equal(run("state.xp"),20);run("completeLesson(1)");assert.equal(run("state.xp"),20);
 run("setSaved(allWords[0].key)");assert.equal(run("state.saved.length"),1);
@@ -20,7 +20,7 @@ run("resetFlash();renderFlash();flipFlash();knownFlash(true)");assert.equal(run(
 run("renderRoadmap();renderLevel();renderPinyin();renderWords();renderPractice();renderProgress();renderSettings()");
 assert(run("JSON.parse(localStorage.getItem('hanlo-v1')).done.includes(1)"));
 assert.equal(run("levels.length"),10);assert.equal(run("levels[9].words"),11000);
-assert(run("clean({done:[1,1,100],saved:['bogus'],xp:-100}).done.length===1"));
+assert(run("clean({done:[1,1,999],saved:['bogus'],xp:-100}).done.length===1"));
 // v1.1 regression and integration tests
 assert.equal(run("foundation.length"),36);assert.equal(run("planDays.length"),180);
 assert.equal(run("planDays[0].lesson.id"),1);assert.equal(run("planDays[1].lesson.id"),2);
@@ -79,7 +79,7 @@ run("answerLessonDrill(77,0)");assert(run("byId('lesson-drill').innerHTML.includ
 assert.equal(run("hsk1Days.length"),30);assert(run("hsk1Days.filter(d=>d.step===2).length===10&&hsk1Days.every(d=>d.a&&d.b)"));
 run("renderHsk1();chooseHsk1Day(3);markHsk1Day(3)");assert(run("state.hsk1Done.includes(3)&&byId('main').innerHTML.includes('Ôn hai chủ đề')"));
 assert(run("foundation.every(l=>l.id<=76)"));
-assert.equal(run("strokeData.length"),70);
+assert.equal(run("strokeData.length"),130);
 assert(run("strokeData.every(d=>strokeGloss[d[0]]&&d[1].length===d[2].length&&d[2].every(m=>m.length>=2))"));
 assert(run("strokeData.every(d=>d[2].every(m=>traceScore(m,m).ok))"));
 assert(run("strokeData.filter(d=>d[2][0].length>=2&&traceResample(d[2][0]).total>200).every(d=>!traceScore([...d[2][0]].reverse(),d[2][0]).ok)"));
@@ -99,4 +99,21 @@ assert(run("byId('main').innerHTML.includes('Kết quả đề luyện')&&byId('
 assert.equal(run("clean(state).mockHistory.length"),1);
 run("renderProgress()");assert(run("byId('main').innerHTML.includes('Tiến độ chuyên sâu')"));
 run("mockSession=null;mockMinutes=15;startMock();mockSession.deadline=Date.now()-1;syncMockClock()");assert(run("mockSession.finished&&mockSession.timeout&&mockSession.result.score===0"));
-console.log('PASS: 20 HSK1 lessons and quizzes, 30-day track, 70 licensed glyphs, all reference strokes pass trace scoring, wrong directions rejected, repeat XP safe, mock tests in 7 bands with and without audio, submit/timeout, history sanitation.');
+console.log('PASS: 20 HSK1 lessons and quizzes, 30-day track, 130 licensed glyphs, all reference strokes pass trace scoring, wrong directions rejected, repeat XP safe, mock tests in 7 bands with and without audio, submit/timeout, history sanitation.');
+// v1.4 integration and privacy/compatibility.
+assert.equal(run("course23.length"),35);assert.equal(run("courseDays(2).length"),45);assert.equal(run("courseDays(3).length"),60);
+assert(run("course23.every(l=>l.id>=97&&l.drill[1].length===3&&l.drill[2]>=0&&l.drill[2]<3&&l.pinyin&&l.translation)"));
+run("view='hsk2';renderCourse23();markCourseDay(2,2)");assert(run("state.hsk2Done.includes(2)&&byId('main').innerHTML.includes('45 ngày')"));
+run("view='hsk3';renderCourse23();markCourseDay(3,3)");assert(run("state.hsk3Done.includes(3)&&byId('main').innerHTML.includes('60 ngày')"));
+run("readingBand='2';readingIndex=0;readingReveal=false;renderReading()");assert(!run("byId('main').innerHTML.includes('Tôi đang làm bài tập')"));
+run("answerReading(97,1)");assert(run("state.mistakes.some(x=>x.skill==='read'&&x.prompt==='妈妈在做什么？')&&byId('main').innerHTML.includes('Tôi đang làm bài tập')"));
+run("wrongFilter='read';wrongIndex=0;wrongAnswer=null;renderMistakes();answerWrong(wrongList()[0].correct)");assert(run("state.mistakes.some(x=>x.skill==='read'&&x.mastered)"));
+run("speechBand='1';speechIndex=0;speechText=speechList()[0].chinese;speechCheck(true)");assert.equal(run("speechResult.score"),100);assert(run("Object.keys(state.speechBest).length===1"));
+assert.equal(run("textSimilarity('你好！','你好')"),100);assert.equal(run("textSimilarity('你好','再见')"),0);assert(run("textSimilarity('你好','你')===50"));
+run("startRecognition()");assert(run("byId('main').innerHTML.includes('Trình duyệt chưa hỗ trợ')"));
+run("state.bankSaved=[1];renderNotebook();byId('bank-note-1').value='Câu mẫu cá nhân';saveBankNote(1)");assert.equal(run("state.bankNotes[1]"),"Câu mẫu cá nhân");
+assert(run("clean({hsk2Done:[1,1,46],hsk3Done:[60,61],bankNotes:{1:'ok',11001:'no'},speechBest:{1:100,999:12}}).hsk2Done.length===1"));
+assert(run("clean(state).mistakes.length===state.mistakes.length&&clean(state).bankNotes[1]==='Câu mẫu cá nhân'"));
+assert(run("strokeData.every(d=>strokeGloss[d[0]])"));assert.equal(run("strokeData.length"),130);
+run("renderProgress()");assert(run("byId('main').innerHTML.includes('Câu sai cần ôn')&&byId('main').innerHTML.includes('HSK 3 · 60 ngày')"));
+console.log("PASS: 35 lessons, 45/60-day tracks, reading, speech text similarity & fallback, notebook, mistake capture/review, 130 glyphs and migration.");

@@ -72,3 +72,6 @@ Ngày 2026-12-17, chọn thêm 60 chữ từ cùng Hanzi Writer Data; chỉ chuy
 
 ### Bổ sung 2.4
 `lessons-v24.js`: 50 bài tự soạn với ví dụ, từ/cụm từ, Pinyin và câu kiểm tra; phân nhóm theo chủ đề và cấp sư phạm, không phải giáo trình chính thức. Mạng từ là quan hệ cùng bài, không khẳng định đồng nghĩa. Dịch và sổ tay hỗ trợ tự đánh giá.
+
+### Bổ sung 2.5
+`lessons-v25.js`: 50 bài mới tự soạn, ví dụ/Pinyin/nghĩa, câu kiểm tra và thực hành. Phân cấp sư phạm, không phải đề thi chính thức. 30 câu khảo sát tái sử dụng câu kiểm tra; 45 bài thực hành tích hợp dùng TTS và tự đối chiếu.

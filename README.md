@@ -110,3 +110,11 @@ Dữ liệu mới: `data/lessons-hsk23.js` (35 bài tự soạn), `data/strokes-
 - Từ vựng chủ đề từ 50 bài mới, lọc cấp và tìm kiếm, mạng từ cùng xuất hiện trong bài (không phải quan hệ đồng nghĩa), lưu từ về SRS.
 - 45 bài mới dịch hai chiều (90 lượt), từ khóa và tiêu chí tự đối chiếu; sổ tay ngữ pháp theo ID bài, ghi chú và sao quan trọng. Không dùng API trả phí.
 - Giữ nguyên ID 1–450, lịch chuyên đề, nghĩa của mục từ bài cũ, localStorage hanlo-v1. PWA cache 2.4.0.
+
+## Hán Lộ 2.5
+- 550 bài tự soạn (50 ID 501–550, 5 bài mỗi cấp Pinyin/HSK 1–9), tổng 440 đoạn ngắn trong kho đọc bài học; 45 câu mới cũng có bài dịch và luyện kỹ năng. Không phải đề cương hoặc đề thi chính thức.
+- Lịch cá nhân 180 buổi: phân bổ bài thuộc chặng đã chọn vào 150 buổi học và 30 buổi ôn; chặng nhỏ có buổi dự phòng. Tiến độ buổi học dựa vào ID hoàn thành; buổi ôn tự đánh dấu theo chặng. Lịch nền tảng 180 ngày cũ giữ nguyên. Không bảo đảm đạt HSK 9 sau 180 ngày.
+- Khảo sát đầu vào 30 câu (3 mỗi cấp, tái sử dụng câu kiểm tra mới), gợi ý cấp đầu tiên dưới 2/3. Cần chủ động áp dụng gợi ý, không đánh dấu bài cũ.
+- Luyện tích hợp 45 câu: nghe TTS và chép chính tả (độ khớp ký tự, không chấm phát âm), đọc, nhắc lại, viết/dịch tự đánh giá với liên kết đến bài gốc. TTS phụ thuộc trình duyệt; bài nghe không phải giọng thu âm bản ngữ.
+- Hàng đợi ôn theo số mục đến hạn; giữ 11.000 mục từ, ID 1–500, lịch cũ và khóa hanlo-v1. Thêm trường plan25, placement25 và studio25.
+- PWA cache 2.5.0, tái dùng dữ liệu bất biến; không API trả phí. Kiểm thử node check.cjs và node check-sw.cjs.

@@ -84,3 +84,6 @@ Ngày 2026-12-17, chọn thêm 60 chữ từ cùng Hanzi Writer Data; chỉ chuy
 
 ## Nội dung tự soạn phiên bản 2.8
 100 bài và 100 ghi chú cấu trúc/phát âm (ID 701–800) được biên soạn mới; phần nghe dùng TTS của thiết bị, câu hỏi chọn nghĩa và từ vựng tự soạn. Dữ liệu nguồn nội dung: lessons28.tsv và data/lessons-v28.js. Đề ôn dùng lại câu hỏi từ các bài 2.7 và 2.8. Phân cấp phục vụ tự học, chưa được thẩm định chính thức; không sao chép đề HSK thật.
+
+## Nội dung tự soạn 2.9
+Bổ sung 100 bài mẫu (ID 801–900), 9 hội thoại 6 lượt và 9 câu đáp tham khảo, 90 đề viết theo cấu trúc dựa trên bài mới. Dữ liệu gốc: lessons29.tsv, dialogues29.json; dữ liệu chạy: data/lessons-v29.js và data/dialogues-v29.js. Câu hỏi, hội thoại và bài mẫu tự soạn, phân cấp phục vụ học tập; chưa thẩm định chính thức. Âm thanh dùng công nghệ TTS của thiết bị, không phải thu âm người bản xứ.

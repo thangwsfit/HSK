@@ -145,3 +145,12 @@ Dữ liệu mới: `data/lessons-hsk23.js` (35 bài tự soạn), `data/strokes-
 - Đề ôn HSK 1–9: mỗi cấp một bộ 20 câu lấy ngẫu nhiên cân bằng từ 2.7 và 2.8; 10 câu từ vựng, 10 câu kiến thức/đọc, hiển thị đáp án sau khi hoàn thành, lịch sử 50 lần gần nhất. Không phải đề thi chính thức, không quy đổi điểm thi.
 - Dashboard hiển thị số bài nghe đã luyện, tỷ lệ đúng, tiến độ củng cố và kết quả đề ôn từng cấp. Giữ nguyên 700 ID bài cũ, kho từ 11.000 mục, 1.000 chữ luyện nét, kế hoạch 180 buổi và khóa localStorage hanlo-v1. Thêm listen28, exam28. 100 bài mới nằm trong lộ trình từng cấp.
 - PWA 2.8.0, không dùng API trả phí. Kiểm thử node check.cjs và node check-sw.cjs. Nội dung tự học phân cấp sư phạm, chưa được chuyên gia HSK thẩm định.
+
+## Hán Lộ 2.9
+- 900 bài học tự soạn, 100 ID 801–900 (10 mỗi chặng Pinyin/HSK 1–9); 755 ví dụ/đoạn ngắn trong kho đọc theo bài. 100 ghi chú phát âm/cấu trúc mới, lọc cấp và từ khóa, phân trang 10 mục.
+- Ngân hàng 600 câu (60 mỗi cấp, 30 kiến thức/đọc hiểu và 30 từ vựng), giữ nguyên 400 ID câu 2.8 và lịch SRS. Đề ôn 2.8 vẫn lấy từ đúng kho 2.7–2.8.
+- 9 hội thoại HSK 1–9, 54 lượt có Pinyin và nghĩa, nghe toàn bộ ở 3 tốc độ hoặc từng lượt; 9 câu nghe hiểu và tình huống phản xạ có câu đáp tham khảo. TTS dùng giọng thiết bị; tự đánh dấu luyện nói, không chấm giọng tự động.
+- 90 bài viết theo cấu trúc HSK 1–9, gợi ý tiếng Việt, lưu bản nháp theo ID, mở câu tham khảo và tự kiểm tra. Dashboard theo dõi nghe, nói tự đánh dấu và viết.
+- Giữ nguyên dữ liệu 800 bài, từ theo bài đã có, 400 câu hỏi cũ, 11.000 mục từ, 1.000 mẫu nét, khóa hanlo-v1 và lịch 180 buổi; thêm dialog29 và write29. Data cũ giữ nguyên byte, 100 bài mới nằm trong lộ trình theo cấp.
+- Tối ưu đánh số bài và tra thứ hạng khi sắp xếp từ, giảm việc quét lặp; giới hạn 10 mục trong trang tra cứu mới, nút/ô nhập dễ dùng hơn trên màn hình nhỏ. Không khẳng định tốc độ tải mạng thực tế.
+- PWA 2.9.0; không dùng API trả phí. Kiểm thử node check.cjs, node check-sw.cjs và so sánh dữ liệu với 2.8. Nội dung phân cấp sư phạm chưa được chuyên gia HSK thẩm định, không phải tài liệu thi chính thức.

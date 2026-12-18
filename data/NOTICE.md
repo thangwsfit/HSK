@@ -75,3 +75,6 @@ Ngày 2026-12-17, chọn thêm 60 chữ từ cùng Hanzi Writer Data; chỉ chuy
 
 ### Bổ sung 2.5
 `lessons-v25.js`: 50 bài mới tự soạn, ví dụ/Pinyin/nghĩa, câu kiểm tra và thực hành. Phân cấp sư phạm, không phải đề thi chính thức. 30 câu khảo sát tái sử dụng câu kiểm tra; 45 bài thực hành tích hợp dùng TTS và tự đối chiếu.
+
+### Bổ sung 2.6
+`lessons-v26.js`: 50 bài tự soạn, gồm quy tắc, ví dụ, Pinyin, nghĩa, kiểm tra nhanh và bài luyện. Phân chặng sư phạm, không phải giáo trình/đề thi chính thức. Khóa nhập môn, luyện nghe, phản xạ và kiểm tra định kỳ tái sử dụng bài học có sẵn hoặc nội dung tình huống mới tự soạn. TTS thiết bị không phải giọng thu âm.

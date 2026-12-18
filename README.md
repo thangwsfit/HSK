@@ -118,3 +118,12 @@ Dữ liệu mới: `data/lessons-hsk23.js` (35 bài tự soạn), `data/strokes-
 - Luyện tích hợp 45 câu: nghe TTS và chép chính tả (độ khớp ký tự, không chấm phát âm), đọc, nhắc lại, viết/dịch tự đánh giá với liên kết đến bài gốc. TTS phụ thuộc trình duyệt; bài nghe không phải giọng thu âm bản ngữ.
 - Hàng đợi ôn theo số mục đến hạn; giữ 11.000 mục từ, ID 1–500, lịch cũ và khóa hanlo-v1. Thêm trường plan25, placement25 và studio25.
 - PWA cache 2.5.0, tái dùng dữ liệu bất biến; không API trả phí. Kiểm thử node check.cjs và node check-sw.cjs.
+
+## Hán Lộ 2.6
+- 600 bài học tự soạn: 50 ID 551–600 (5 bài mỗi chặng Pinyin/HSK 1–9), 485 đoạn ngắn trong kho đọc bài học. Giáo trình tự soạn, phân cấp sư phạm.
+- 12 chặng nhập môn từ số 0 với mục tiêu, cách luyện, 36 bài học liên kết và bài tự luyện; tiến độ dựa trên ID bài đã hoàn thành.
+- 50 bài nghe dùng giọng TTS thiết bị, chọn 0,6× / 0,8× / 1×, ẩn/hiện câu mẫu. 9 tình huống hội thoại phản xạ có lựa chọn, câu đáp mẫu, Pinyin và nghĩa. Không chấm phát âm chuyên nghiệp.
+- Luyện chữ theo bài: lọc chữ chưa luyện đạt trong kho 1.000 mẫu nét, liên kết trực tiếp từ từng bài và từ màn hình tập nét.
+- 26 tuần và 6 tháng kiểm tra theo lịch 180 buổi 2.5 (tối đa 8/12 câu mỗi kỳ, tùy số bài); tái sử dụng câu kiến thức và từ vựng của các bài trong kỳ. Lưu lần gần nhất, giải thích và ghi lỗi vào sổ sai cũ. Dashboard hiển thị tiến độ nhập môn, phản xạ và kiểm tra định kỳ.
+- Lịch cũ (gồm 180 buổi 2.5) không phân bổ lại để bảo toàn tiến độ cũ; 50 bài mới có trong lộ trình theo cấp. Giữ ID 1–550, 11.000 mục từ, khóa hanlo-v1; thêm check26 và reflex26.
+- PWA 2.6.0, không dùng API trả phí. Kiểm thử node check.cjs và node check-sw.cjs.

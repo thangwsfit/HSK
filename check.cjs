@@ -250,7 +250,7 @@ run("state=clean(JSON.parse(JSON.stringify(state)));view='drills';drillSession19
 assert(run("state.exercise19['"+first+"'].attempts===1&&state.done.includes(1)&&state.bankNotes[1]==='Câu mẫu cá nhân'"));
 console.log('PASS v1.9: 117 unique tasks in 9 grades, all solution sequences, tile selection/undo, single submission, right/wrong feedback, due schedule, grammar mistake logging, vocabulary, skipped tasks, difficult-word analysis and local migration.');
 // 2.0 curriculum, dictation, production tasks, responsive navigation.
-assert(run("topics20.length===30&&new Set(topics20.map(t=>t.id)).size===30&&levels.every(l=>topics20.filter(t=>t.level===l.id).length===3)"));
+assert(run("topics20.length===40&&new Set(topics20.map(t=>t.id)).size===40&&levels.every(l=>topics20.filter(t=>t.level===l.id).length===4)"));
 assert(run("topics20.every(t=>t.lessons.length===3&&t.lessons.every(id=>lessons.some(l=>l.id===id&&l.level===t.level))&&t.questions.length===2&&t.questions.every(q=>q.options.length===3&&new Set(q.options).size===3&&q.correct===0))"));
 assert(run("dictation20.length===54&&new Set(dictation20.map(x=>x.zh)).size===54&&scenarios20.length===18&&new Set(scenarios20.map(x=>x.id)).size===18"));
 assert(run("levels.slice(1).every(l=>dictation20.filter(x=>x.level===l.id).length===6&&scenarios20.filter(x=>x.level===l.id).length===2)"));
@@ -267,6 +267,26 @@ run("view='scenarios';render();openScenario20('sc01');byId('scenario-input20').v
 assert(run("state.scenario20.sc01.score===3&&state.scenarioDraft20.sc01.includes('你好')&&clean(state).scenario20.sc01.best===3"));
 assert(run("Object.keys(clean({topic20:{k01:{score:3,best:3,attempts:1,date:'2027-01-01'},fake:{score:1,best:2,attempts:1,date:'2027-01-01'}},scenarioDraft20:{sc01:'ok',fake:'bad'}}).topic20).length===0"));
 assert(run("clean(state).scenarioDraft20.sc01&&clean(state).dictation20[dictSession20.items[0].id].best===1&&Object.keys(clean(state).exercise19).length>0"));
-run("view='home';render()");assert(run("byId('main').innerHTML.includes('Tiếp tục học')&&byId('main').innerHTML.includes('Phiên bản 2.0')&&byId('main').innerHTML.includes('54 câu theo cấp')"));
+run("view='home';render()");assert(run("byId('main').innerHTML.includes('Tiếp tục học')&&byId('main').innerHTML.includes('Phiên bản 2.1')&&byId('main').innerHTML.includes('54 câu theo cấp')"));
 assert(html.includes('mobile-nav20')&&html.includes('nav-group20'));
-console.log('PASS v2.0: 30 topics, 60 quiz questions, correct linked lesson levels, 54 hidden dictation prompts, normalized scoring, 18 scenario drafts/self grades, legacy migration, dashboard and navigation.');
+console.log('PASS v2.0–2.1: 40 topics, 80 quiz questions, correct linked lesson levels, 54 hidden dictation prompts, normalized scoring, 18 scenario drafts/self grades, legacy migration, dashboard and navigation.');
+assert(run("extra21.pinyin.length===12&&extra21.pinyin.every(p=>p.lessons.every(id=>validIds.has(id))&&p.questions.length===3&&p.questions.every(q=>q.prompt&&new Set(q.options).size===3))"));
+assert(run("extra21.sounds.length===30&&extra21.sounds.every(p=>p.a!==p.b&&p.pyA!==p.pyB)&&extra21.sentences.length===18&&extra21.sentences.every(s=>s.chunks.map(x=>x[0]).join('')===s.zh&&s.questions[0].prompt)"));
+run("view='pinyinlab';render();answer21(0,0);answer21(1,0);answer21(2,0);submit21()");
+assert(run("state.pinyin21.p01.score===3&&byId('main').innerHTML.includes('3/3')"));
+run("retry21();answer21(0,1);answer21(1,1);answer21(2,1);submit21()");
+assert(run("state.pinyin21.p01.score===0&&state.pinyin21.p01.best===3&&state.pinyin21.p01.attempts===2"));
+run("view='sounds';render();startSounds21()");
+assert(run("soundRun21.items.length===10&&!byId('main').innerHTML.includes(soundRun21.items[0].p.hint)"));
+run("answerSound21(soundRun21.items[0].side);answerSound21(soundRun21.items[0].side);nextSound21()");
+assert(run("soundRun21.score===1&&soundRun21.index===1&&Object.keys(state.sound21).length===1"));
+run("view='sentences';render();answer21(0,0);submit21()");
+assert(run("state.sentence21.s01.score===1&&byId('main').innerHTML.includes('在家')"));
+assert(run("validDate21('2028-02-29')&&!validDate21('2026-02-29')&&shift21('2026-12-31',1)==='2027-01-01'"));
+assert(run("scheduleDays21({days:[1],rate:2,start:'2026-12-21'},15,[1,2,3,4,5],'2026-12-20').filter(x=>x.items.length).map(r=>r.date+':'+r.items.join(',')).join('|')==='2026-12-21:1,2|2026-12-28:3,4|2027-01-04:5'"));
+run("state.schedule21=cleanSchedule21({days:[1,1,3,8],rate:2,start:'2026-12-21',target:'2027-01-01'});save();view='calendar';render()");
+assert(run("byId('main').innerHTML.includes('Dự kiến hoàn tất')&&clean(JSON.parse(localStorage.getItem('hanlo-v1'))).schedule21.days.join(',')==='1,3'"));
+assert(run("clean(state).pinyin21.p01.best===3&&clean(state).sentence21.s01.score===1&&Object.keys(clean(state).sound21).length===1&&cleanSchedule21({days:[],rate:2,start:'2026-12-21'})===null"));
+run("view='knowledge';openTopic20('k31');pickTopic20(0,0);pickTopic20(1,0);submitTopic20()");
+assert(run("clean(state).topic20.k31.score===2&&clean(state).done.includes(1)"));
+console.log('PASS v2.1: 12 Pinyin units, 36 questions, 30 sound pairs, 18 parsed sentences, 10 additional topics, all new views, score persistence, date validation and schedule forecast.');

@@ -1,4 +1,4 @@
-# Hán Lộ · HSK 3.0 (v2.0)
+# Hán Lộ · HSK 3.0 (v2.1)
 
 Website miễn phí học tiếng Trung bằng tiếng Việt, từ Pinyin đến HSK 7–9. Truy cập https://thangwsfit.github.io/HSK/ .
 
@@ -84,3 +84,9 @@ Dữ liệu mới: `data/lessons-hsk23.js` (35 bài tự soạn), `data/strokes-
 - Theo dõi số chuyên đề đạt, câu chép chính tả từng đạt và tình huống đã tự chấm; dữ liệu khác giữ nguyên. Mục cần ôn trên dashboard cộng các hàng đợi theo loại, không phải số mục từ duy nhất.
 - PWA cache 2.0.0: nếu có cache 1.9, tái sử dụng các tệp data JS cũ đã xác minh không thay đổi, tải lại tài nguyên giao diện và dữ liệu mới. Không thay đổi khóa hanlo-v1. Không dùng API trả phí.
 - Dữ liệu mới: topics20.tsv, dictation20.tsv, scenarios20.tsv và data/curriculum-v20.js. Kiểm thử: node check.cjs và node check-sw.cjs, gồm kiểm thử cập nhật cache giả lập.
+
+## Hán Lộ 2.1
+- 12 chuyên đề Pinyin chuyên sâu (36 câu kiểm tra), 30 cặp âm dễ nhầm và bài nhận diện âm ngẫu nhiên (TTS tùy thiết bị, không chấm phát âm người học).
+- 18 câu mẫu phân tích theo cụm từ, Pinyin, nghĩa, cấu trúc và 18 câu hỏi, trải đều HSK 1–9. Thêm 10 chuyên đề và 20 câu hỏi vào bản đồ kiến thức (tổng 40 chuyên đề, 80 câu hỏi).
+- Lịch 7/30 ngày, chọn ngày học trong tuần, số bài/ngày và ngày mục tiêu; dự báo dựa trên các bài chưa hoàn thành trong lộ trình cá nhân. Không dự đoán điểm thi.
+- Giữ nguyên 450 bài mẫu, ID, lịch chuyên đề cũ và hanlo-v1; bổ sung trường tiến độ có kiểm tra dữ liệu. PWA 2.1.0 tái sử dụng data JS bất biến từ 2.0. Không dùng API trả phí.

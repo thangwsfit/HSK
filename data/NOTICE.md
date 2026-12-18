@@ -60,3 +60,6 @@ Ngày 2026-12-17, chọn thêm 60 chữ từ cùng Hanzi Writer Data; chỉ chuy
 
 ### Bổ sung 2.0
 `curriculum-v20.js` chứa 30 chuyên đề trọng tâm, 60 câu kiểm tra, 54 câu chính tả và 18 tình huống dịch tự soạn, có ví dụ/bản dịch tham khảo. Liên kết 90 bài mẫu đã có (không đổi ID hay nội dung). Không sử dụng đề thi chính thức; phân chặng mang tính sư phạm, không phải chứng nhận trình độ.
+
+### Bổ sung 2.1
+`learning-v21.js` chứa 12 bài Pinyin, 30 cặp đối chiếu âm, 18 câu phân tích và 10 chuyên đề gắn với bài mẫu, tự soạn phục vụ học tập. Âm thanh dùng TTS trên thiết bị; không phải giọng thu chuẩn và không đánh giá phát âm. Phân chặng là gợi ý sư phạm, không phải giáo trình chính thức.

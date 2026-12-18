@@ -1,4 +1,4 @@
-# Hán Lộ · HSK 3.0 (v1.9)
+# Hán Lộ · HSK 3.0 (v2.0)
 
 Website miễn phí học tiếng Trung bằng tiếng Việt, từ Pinyin đến HSK 7–9. Truy cập https://thangwsfit.github.io/HSK/ .
 
@@ -75,3 +75,12 @@ Dữ liệu mới: `data/lessons-hsk23.js` (35 bài tự soạn), `data/strokes-
 - Từ khó của tôi: từ trong bài từng quên (lapses > 0) hoặc mục kho HSK ở hộp 0. Ưu tiên từ đến hạn, có phát âm, Pinyin, nghĩa, liên kết bài gốc hoặc kho tra cứu; hiển thị tối đa 60 mục đầu theo bộ lọc. Hộp 0 có thể là từ mới, không nhất thiết đã làm sai.
 - Tiến độ mới lưu trong trường exercise19 thuộc khóa hanlo-v1. Không dùng API trả phí. PWA cache 1.9.0, thêm data/interactive-v19.js. Dữ liệu gốc mới: sentence19.tsv, repair19.tsv, contrast19.tsv.
 - Kiểm thử: node check.cjs, node check-sw.cjs. Học liệu tự soạn, không phải câu hỏi hay đề thi chính thức.
+
+## Hán Lộ 2.0
+- Làm mới dashboard, điều hướng theo nhóm, thanh điều hướng dưới màn hình điện thoại; giữ mọi URL/hash và chức năng cũ. Tổng quan tiếp tục bài theo lộ trình cá nhân, hiển thị mục cần ôn, tiến độ và buổi học hôm nay.
+- Bản đồ 30 chuyên đề trọng tâm, ba chuyên đề mỗi chặng Pinyin/HSK 1–9, có mục tiêu, quy tắc, ví dụ song ngữ, ba bài gốc liên kết và hai câu tự kiểm tra (60 câu). Chuyên đề đạt khi các bài liên kết hoàn thành và lần kiểm tra gần nhất đúng 2/2. Các chuyên đề chỉ bao quát kiến thức trọng tâm, không phải toàn bộ giáo trình HSK; mọi 450 bài cũ vẫn truy cập theo cấp.
+- 54 câu nghe chép chính tả tự soạn (6 mỗi cấp HSK 1–9), giọng TTS thiết bị, không lộ câu mẫu trước kiểm tra; độ khớp ký tự theo khoảng cách chỉnh sửa sau bỏ dấu câu/khoảng trắng, không đánh giá ngữ pháp hoặc phát âm. Chữ phồn thể/đồng âm có thể không khớp mẫu giản thể.
+- 18 tình huống dịch Việt–Trung, lời đáp mẫu, Pinyin, nghĩa Việt, ba tiêu chí tự chấm, lưu bản nháp. Không có chấm dịch bằng AI.
+- Theo dõi số chuyên đề đạt, câu chép chính tả từng đạt và tình huống đã tự chấm; dữ liệu khác giữ nguyên. Mục cần ôn trên dashboard cộng các hàng đợi theo loại, không phải số mục từ duy nhất.
+- PWA cache 2.0.0: nếu có cache 1.9, tái sử dụng các tệp data JS cũ đã xác minh không thay đổi, tải lại tài nguyên giao diện và dữ liệu mới. Không thay đổi khóa hanlo-v1. Không dùng API trả phí.
+- Dữ liệu mới: topics20.tsv, dictation20.tsv, scenarios20.tsv và data/curriculum-v20.js. Kiểm thử: node check.cjs và node check-sw.cjs, gồm kiểm thử cập nhật cache giả lập.

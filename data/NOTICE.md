@@ -57,3 +57,6 @@ Ngày 2026-12-17, chọn thêm 60 chữ từ cùng Hanzi Writer Data; chỉ chuy
 
 ### Bổ sung 1.9
 `interactive-v19.js` chứa 117 bài tập ghép câu, sửa lỗi, từ vựng trong ngữ cảnh và giải thích tiếng Việt tự soạn; không sao chép đề thi chính thức. Có thể có cách diễn đạt đúng khác ngoài mẫu chấm của ứng dụng.
+
+### Bổ sung 2.0
+`curriculum-v20.js` chứa 30 chuyên đề trọng tâm, 60 câu kiểm tra, 54 câu chính tả và 18 tình huống dịch tự soạn, có ví dụ/bản dịch tham khảo. Liên kết 90 bài mẫu đã có (không đổi ID hay nội dung). Không sử dụng đề thi chính thức; phân chặng mang tính sư phạm, không phải chứng nhận trình độ.

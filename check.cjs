@@ -249,3 +249,24 @@ assert(run("Object.keys(clean({exercise19:{s01:{attempts:2,correct:1,box:1,due:'
 run("state=clean(JSON.parse(JSON.stringify(state)));view='drills';drillSession19=null;render()");
 assert(run("state.exercise19['"+first+"'].attempts===1&&state.done.includes(1)&&state.bankNotes[1]==='Câu mẫu cá nhân'"));
 console.log('PASS v1.9: 117 unique tasks in 9 grades, all solution sequences, tile selection/undo, single submission, right/wrong feedback, due schedule, grammar mistake logging, vocabulary, skipped tasks, difficult-word analysis and local migration.');
+// 2.0 curriculum, dictation, production tasks, responsive navigation.
+assert(run("topics20.length===30&&new Set(topics20.map(t=>t.id)).size===30&&levels.every(l=>topics20.filter(t=>t.level===l.id).length===3)"));
+assert(run("topics20.every(t=>t.lessons.length===3&&t.lessons.every(id=>lessons.some(l=>l.id===id&&l.level===t.level))&&t.questions.length===2&&t.questions.every(q=>q.options.length===3&&new Set(q.options).size===3&&q.correct===0))"));
+assert(run("dictation20.length===54&&new Set(dictation20.map(x=>x.zh)).size===54&&scenarios20.length===18&&new Set(scenarios20.map(x=>x.id)).size===18"));
+assert(run("levels.slice(1).every(l=>dictation20.filter(x=>x.level===l.id).length===6&&scenarios20.filter(x=>x.level===l.id).length===2)"));
+run("view='knowledge';render();openTopic20('k01');pickTopic20(0,0);pickTopic20(1,0);submitTopic20()");
+assert(run("state.topic20.k01.score===2&&state.topic20.k01.attempts===1&&!topicStatus20(topics20[0]).master"));
+run("submitTopic20()");assert(run("state.topic20.k01.attempts===1"));
+run("topics20[0].lessons.forEach(id=>{if(!state.done.includes(id))state.done.push(id)})");assert(run("topicStatus20(topics20[0]).master&&masteryCount20()===1"));
+run("openTopic20('k01');pickTopic20(0,1);pickTopic20(1,1);submitTopic20()");assert(run("state.topic20.k01.score===0&&state.topic20.k01.best===2&&!topicStatus20(topics20[0]).master"));
+assert(run("dictScore20('我，叫 小安！','我叫小安。')===100&&dictScore20('我','你')===0&&dictScore20('我叫安','我叫小安')===75"));
+run("view='dictation';dictLevel20='1';render();startDict20()");assert(run("dictSession20.items.length===6&&!byId('main').innerHTML.includes(dictSession20.items[0].zh)"));
+run("byId('dict-input20').value=dictSession20.items[0].zh;checkDict20()");assert(run("dictSession20.result.ok&&state.dictation20[dictSession20.items[0].id].best===1"));
+run("nextDict20();byId('dict-input20').value='错误';checkDict20(true)");assert(run("dictSession20.revealed&&!dictSession20.result.ok&&state.dictation20[dictSession20.items[1].id].score===0"));
+run("view='scenarios';render();openScenario20('sc01');byId('scenario-input20').value='你好！我叫安。我是越南人。';revealScenario20();toggleScenario20(0);toggleScenario20(1);toggleScenario20(2);gradeScenario20()");
+assert(run("state.scenario20.sc01.score===3&&state.scenarioDraft20.sc01.includes('你好')&&clean(state).scenario20.sc01.best===3"));
+assert(run("Object.keys(clean({topic20:{k01:{score:3,best:3,attempts:1,date:'2027-01-01'},fake:{score:1,best:2,attempts:1,date:'2027-01-01'}},scenarioDraft20:{sc01:'ok',fake:'bad'}}).topic20).length===0"));
+assert(run("clean(state).scenarioDraft20.sc01&&clean(state).dictation20[dictSession20.items[0].id].best===1&&Object.keys(clean(state).exercise19).length>0"));
+run("view='home';render()");assert(run("byId('main').innerHTML.includes('Tiếp tục học')&&byId('main').innerHTML.includes('Phiên bản 2.0')&&byId('main').innerHTML.includes('54 câu theo cấp')"));
+assert(html.includes('mobile-nav20')&&html.includes('nav-group20'));
+console.log('PASS v2.0: 30 topics, 60 quiz questions, correct linked lesson levels, 54 hidden dictation prompts, normalized scoring, 18 scenario drafts/self grades, legacy migration, dashboard and navigation.');

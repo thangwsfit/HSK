@@ -1,7 +1,16 @@
 // Cache only Hán Lộ app assets. Progress remains in localStorage.
-const CACHE='hanlo-app-v1.9.0';
-const ASSETS=["./", "index.html", "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png", "data/NOTICE.md", "data/ARPHICPL.TXT", "data/hsk-01.js", "data/hsk-02.js", "data/hsk-03.js", "data/hsk-04.js", "data/hsk-05.js", "data/hsk-06.js", "data/hsk-07.js", "data/hsk-08.js", "data/hsk-09.js", "data/hsk-10.js", "data/hsk-11.js", "data/practice.js", "data/lessons-hsk1.js", "data/strokes.js", "data/assessments.js", "data/lessons-hsk23.js", "data/strokes-extra.js", "data/lessons-v15.js", "data/practice-v15.js", "data/strokes-v15-1.js", "data/strokes-v15-2.js", "data/strokes-v15-3.js", "data/strokes-v15-4.js", "data/lessons-v16.js", "data/practice-v16.js", "data/strokes-v16-1.js", "data/strokes-v16-2.js", "data/strokes-v16-3.js", "data/strokes-v16-4.js", "data/strokes-v16-5.js", "data/strokes-v16-6.js", "data/strokes-v16-7.js", "data/strokes-v16-8.js", "data/lessons-v17.js", "data/practice-v17.js", "data/strokes-v17-1.js", "data/strokes-v17-2.js", "data/strokes-v17-3.js", "data/strokes-v17-4.js", "data/strokes-v17-5.js", "data/strokes-v17-6.js", "data/strokes-v17-7.js", "data/strokes-v17-8.js", "data/strokes-v17-9.js", "data/strokes-v17-10.js", "data/strokes-v17-11.js", "data/strokes-v17-12.js", "data/placement-v18.js", "data/interactive-v19.js"];
-self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS.map(p=>new Request(p,{cache:"reload"})))).then(()=>self.skipWaiting())));
+const CACHE='hanlo-app-v2.0.0';
+const ASSETS=["./", "index.html", "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png", "data/NOTICE.md", "data/ARPHICPL.TXT", "data/hsk-01.js", "data/hsk-02.js", "data/hsk-03.js", "data/hsk-04.js", "data/hsk-05.js", "data/hsk-06.js", "data/hsk-07.js", "data/hsk-08.js", "data/hsk-09.js", "data/hsk-10.js", "data/hsk-11.js", "data/practice.js", "data/lessons-hsk1.js", "data/strokes.js", "data/assessments.js", "data/lessons-hsk23.js", "data/strokes-extra.js", "data/lessons-v15.js", "data/practice-v15.js", "data/strokes-v15-1.js", "data/strokes-v15-2.js", "data/strokes-v15-3.js", "data/strokes-v15-4.js", "data/lessons-v16.js", "data/practice-v16.js", "data/strokes-v16-1.js", "data/strokes-v16-2.js", "data/strokes-v16-3.js", "data/strokes-v16-4.js", "data/strokes-v16-5.js", "data/strokes-v16-6.js", "data/strokes-v16-7.js", "data/strokes-v16-8.js", "data/lessons-v17.js", "data/practice-v17.js", "data/strokes-v17-1.js", "data/strokes-v17-2.js", "data/strokes-v17-3.js", "data/strokes-v17-4.js", "data/strokes-v17-5.js", "data/strokes-v17-6.js", "data/strokes-v17-7.js", "data/strokes-v17-8.js", "data/strokes-v17-9.js", "data/strokes-v17-10.js", "data/strokes-v17-11.js", "data/strokes-v17-12.js", "data/placement-v18.js", "data/interactive-v19.js", "data/curriculum-v20.js"];
+// 1.9 data scripts are byte-identical in 2.0; reuse them during an upgrade.
+const PRIOR='hanlo-app-v1.9.0';
+async function installAssets(){
+ const target=await caches.open(CACHE),keys=await caches.keys(),prior=keys.includes(PRIOR)?await caches.open(PRIOR):null,missing=[];
+ try{
+  for(const p of ASSETS){let cached=prior&&p.startsWith('data/')&&p.endsWith('.js')&&p!=='data/curriculum-v20.js'?await prior.match(p):null;if(cached&&cached.ok)await target.put(p,cached);else missing.push(new Request(p,{cache:'reload'}))}
+  await target.addAll(missing);await self.skipWaiting();
+ }catch(e){await caches.delete(CACHE);throw e}
+}
+self.addEventListener('install',e=>e.waitUntil(installAssets()));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('hanlo-app-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',e=>{
  const req=e.request,url=new URL(req.url),scope=new URL(self.registration.scope);

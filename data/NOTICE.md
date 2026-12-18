@@ -69,3 +69,6 @@ Ngày 2026-12-17, chọn thêm 60 chữ từ cùng Hanzi Writer Data; chỉ chuy
 
 ### Bổ sung 2.3
 `learning-v23.js`: 9 hội thoại dài, 9 đoạn đọc, 18 đề viết và mẫu trả lời tự soạn. Đề nhanh kết hợp câu hỏi nghe/đọc mới với bài từ vựng/kiến thức đã có. Phân chặng là gợi ý học tập, không phải giáo trình hay đề thi chính thức. TTS phụ thuộc thiết bị; tự đánh giá viết không phải chấm tự động.
+
+### Bổ sung 2.4
+`lessons-v24.js`: 50 bài tự soạn với ví dụ, từ/cụm từ, Pinyin và câu kiểm tra; phân nhóm theo chủ đề và cấp sư phạm, không phải giáo trình chính thức. Mạng từ là quan hệ cùng bài, không khẳng định đồng nghĩa. Dịch và sổ tay hỗ trợ tự đánh giá.

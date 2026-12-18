@@ -66,3 +66,6 @@ Ngày 2026-12-17, chọn thêm 60 chữ từ cùng Hanzi Writer Data; chỉ chuy
 
 ### Bổ sung 2.2
 `learning-v22.js`: 18 hội thoại ba lượt, 36 bài điền từ tiếng Trung do dự án tự soạn theo chặng sư phạm. Câu trả lời lựa chọn theo tình huống và nghĩa yêu cầu, có thể có cách diễn đạt tự nhiên khác ngoài mẫu. TTS không thay thế giọng bản xứ hoặc chấm phát âm. Không phải đề thi chính thức.
+
+### Bổ sung 2.3
+`learning-v23.js`: 9 hội thoại dài, 9 đoạn đọc, 18 đề viết và mẫu trả lời tự soạn. Đề nhanh kết hợp câu hỏi nghe/đọc mới với bài từ vựng/kiến thức đã có. Phân chặng là gợi ý học tập, không phải giáo trình hay đề thi chính thức. TTS phụ thuộc thiết bị; tự đánh giá viết không phải chấm tự động.

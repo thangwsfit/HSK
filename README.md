@@ -1,4 +1,4 @@
-# Hán Lộ · HSK 3.0 (v2.2)
+# Hán Lộ · HSK 3.0 (v2.3)
 
 Website miễn phí học tiếng Trung bằng tiếng Việt, từ Pinyin đến HSK 7–9. Truy cập https://thangwsfit.github.io/HSK/ .
 
@@ -96,3 +96,10 @@ Dữ liệu mới: `data/lessons-hsk23.js` (35 bài tự soạn), `data/strokes-
 - Luyện riêng từng bài hoặc tối đa 8 câu trong phiên; ưu tiên lỗi sai đến hạn, bài chưa luyện, bài đúng đến hạn, sau đó bài trước hạn. Gợi ý từ thống kê đề luyện và có lối tắt tới sổ lỗi.
 - Tiến độ mới lưu trong practice22, lỗi cũng vào sổ lỗi cũ; đúng hẹn lại 1/3/7/14/30 ngày, sai hẹn hôm nay. Không đổi 450 bài mẫu, ID, các lịch cũ hoặc khóa hanlo-v1.
 - Giao diện đáp ứng điện thoại, vùng chạm lớn, liên kết bài học theo chặng, PWA cache 2.2.0. Không dùng API trả phí. TTS tùy thiết bị; nội dung tự soạn, không phải đề HSK chính thức.
+
+## Hán Lộ 2.3
+- 9 bài nghe dài (6 lượt thoại, 2 câu hỏi mỗi bài), 9 đoạn đọc mới có 2 câu hỏi/đoạn. Mỗi cấp HSK 1–9 có một bài nghe và một đoạn đọc. TTS thiết bị; xem bản chép lời trước khi nộp được ghi là có hỗ trợ.
+- 18 đề viết câu hoặc đoạn theo cấp, có gợi ý, mẫu, Pinyin, bản dịch và 3 tiêu chí tự đánh giá. Tự lưu bản nháp, thay đổi nội dung sẽ đặt lại tự đánh giá. Không tự chấm ngữ pháp.
+- 9 đề luyện nhanh 8 câu/cấp (2 nghe, 2 đọc, 2 từ vựng, 2 kiến thức), tái sử dụng phần từ vựng và kiến thức 2.1–2.2. Tự lưu đề đang làm, lịch sử 50 lượt, giải thích và sổ lỗi. Không mô phỏng đề thi chính thức.
+- Dashboard ghi nhớ kho HSK theo nhóm cấp, hộp SRS, số mục đến hạn và lịch 7 ngày tiếp theo; từ trong bài học hiển thị riêng để tránh cộng trùng. Không dự báo tỷ lệ ghi nhớ.
+- Giữ nguyên 450 bài, dữ liệu/ID, khóa hanlo-v1; PWA 2.3.0, không dùng API trả phí.

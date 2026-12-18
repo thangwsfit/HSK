@@ -1,14 +1,14 @@
 const fs=require('fs'),vm=require('vm'),assert=require('assert');
 let html=fs.readFileSync(__dirname+'/index.html','utf8');
 let scripts=[...html.matchAll(/<script>([\s\S]*?)<\/script>/g)].map(x=>x[1]);
-const elements=new Map(),make=()=>({innerHTML:'',textContent:'',value:'',classList:{add(){},remove(){},toggle(){},contains(){return false}},style:{},dataset:{},addEventListener(){},setAttribute(){},removeAttribute(){},getContext(){return {}},onclick:null,onchange:null});
+const elements=new Map(),make=()=>({innerHTML:'',insertAdjacentHTML(pos,s){this.innerHTML+=s},textContent:'',value:'',classList:{add(){},remove(){},toggle(){},contains(){return false}},style:{},dataset:{},addEventListener(){},setAttribute(){},removeAttribute(){},getContext(){return {}},onclick:null,onchange:null});
 const document={getElementById:id=>elements.get(id)||elements.set(id,make()).get(id),querySelectorAll:()=>[],querySelector:()=>make(),addEventListener(){},createElement:()=>make()};
 const data={};const localStorage={getItem:k=>data[k]||null,setItem:(k,v)=>data[k]=v};
 const ctx=vm.createContext({document,window:{addEventListener(){},scrollTo(){}},localStorage,location:{hash:"",replace(){}},console,Date,Intl,Math,JSON,setTimeout:()=>0,clearTimeout:()=>{},setInterval:()=>0,clearInterval:()=>{},confirm:()=>true});
 for(let m of html.matchAll(/<script src="([^"]+)"><\/script>/g))vm.runInContext(fs.readFileSync(__dirname+"/"+m[1],"utf8"),ctx);
 for(let s of scripts)vm.runInContext(s,ctx);
 const run=x=>vm.runInContext(x,ctx);
-assert.equal(run("lessons.length"),131);assert(run("allWords.length")>430);
+assert.equal(run("lessons.length"),200);assert(run("allWords.length")>430);
 assert(run("byId('main').innerHTML.includes('Tiếp tục học')"));
 run("activeLesson=1;renderLesson()");assert(run("byId('main').innerHTML.includes('Làm quen với Pinyin')"));run("completeLesson(1)");assert.equal(run("state.xp"),20);run("completeLesson(1)");assert.equal(run("state.xp"),20);
 run("setSaved(allWords[0].key)");assert.equal(run("state.saved.length"),1);
@@ -62,14 +62,14 @@ run("bankToggle(1,'known')");assert(run("state.bankKnown.includes(1)&&state.bank
 run("bankStatus='saved';startBankFlash()");assert.equal(run("bankSession.words.length"),1);
 run("bankSession.reveal=true;gradeBank(true)");assert.equal(run("bankSession.known"),1);
 assert.equal(run("state.bankReview[1].box"),2);run("bankSession=null;bankStatus='all'");
-assert.equal(run("grammarItems.length"),32);assert.equal(run("listeningItems.length"),14);
+assert.equal(run("grammarItems.length"),44);assert.equal(run("listeningItems.length"),26);
 assert(run("grammarItems.every(g=>g[8].length===3&&g[9]>=0&&g[9]<3)"));
 assert(run("listeningItems.every(g=>g[6].length===3&&g[7]>=0&&g[7]<3)"));
 run("renderGrammar();grammarOpen[0]=true;answerGrammar(0,0)");assert(run("byId('main').innerHTML.includes('Đúng!')"));
 run("renderListening()");assert(!run("byId('main').innerHTML.includes('Xin chào! Tôi tên')"));run("answerListening(0,1)");assert(run("byId('main').innerHTML.includes('Chính xác!')&&byId('main').innerHTML.includes('Xin chào! Tôi tên')"));
 run("renderProgress()");assert(run("byId('main').innerHTML.includes('Kho từ HSK 3.0')"));
 assert(run("clean({bankSaved:[1,1,11001,-1],bankKnown:[11000],bankReview:{1:{due:'2027-01-01',box:2},99999:{due:'2027-01-01',box:2}}}).bankSaved.length===1"));
-console.log("PASS: 11000 entries, 7 band counts, new/cumulative search, saved/known, SRS, 32 grammar, 14 listening, import compatibility.");
+console.log("PASS: 11000 entries, 7 band counts, new/cumulative search, saved/known, SRS, 44 grammar, 26 listening, import compatibility.");
 // v1.3 regressions: scope, lesson drill, fixed 180-day plan, writing practice & mock.
 assert.equal(run("extraLessons.length"),20);assert.equal(run("levelLessons(1).length"),34);
 assert.equal(run("extraLessons[0].id"),77);assert.equal(run("extraLessons.at(-1).id"),96);
@@ -79,7 +79,7 @@ run("answerLessonDrill(77,0)");assert(run("byId('lesson-drill').innerHTML.includ
 assert.equal(run("hsk1Days.length"),30);assert(run("hsk1Days.filter(d=>d.step===2).length===10&&hsk1Days.every(d=>d.a&&d.b)"));
 run("renderHsk1();chooseHsk1Day(3);markHsk1Day(3)");assert(run("state.hsk1Done.includes(3)&&byId('main').innerHTML.includes('Ôn hai chủ đề')"));
 assert(run("foundation.every(l=>l.id<=76)"));
-assert.equal(run("strokeData.length"),130);
+assert.equal(run("strokeData.length"),300);
 assert(run("strokeData.every(d=>strokeGloss[d[0]]&&d[1].length===d[2].length&&d[2].every(m=>m.length>=2))"));
 assert(run("strokeData.every(d=>d[2].every(m=>traceScore(m,m).ok))"));
 assert(run("strokeData.filter(d=>d[2][0].length>=2&&traceResample(d[2][0]).total>200).every(d=>!traceScore([...d[2][0]].reverse(),d[2][0]).ok)"));
@@ -99,7 +99,7 @@ assert(run("byId('main').innerHTML.includes('Kết quả đề luyện')&&byId('
 assert.equal(run("clean(state).mockHistory.length"),1);
 run("renderProgress()");assert(run("byId('main').innerHTML.includes('Tiến độ chuyên sâu')"));
 run("mockSession=null;mockMinutes=15;startMock();mockSession.deadline=Date.now()-1;syncMockClock()");assert(run("mockSession.finished&&mockSession.timeout&&mockSession.result.score===0"));
-console.log('PASS: 20 HSK1 lessons and quizzes, 30-day track, 130 licensed glyphs, all reference strokes pass trace scoring, wrong directions rejected, repeat XP safe, mock tests in 7 bands with and without audio, submit/timeout, history sanitation.');
+console.log('PASS: 20 HSK1 lessons and quizzes, 30-day track, 300 licensed glyphs, all reference strokes pass trace scoring, wrong directions rejected, repeat XP safe, mock tests in 7 bands with and without audio, submit/timeout, history sanitation.');
 // v1.4 integration and privacy/compatibility.
 assert.equal(run("course23.length"),35);assert.equal(run("courseDays(2).length"),45);assert.equal(run("courseDays(3).length"),60);
 assert(run("course23.every(l=>l.id>=97&&l.drill[1].length===3&&l.drill[2]>=0&&l.drill[2]<3&&l.pinyin&&l.translation)"));
@@ -114,6 +114,36 @@ run("startRecognition()");assert(run("byId('main').innerHTML.includes('Trình du
 run("state.bankSaved=[1];renderNotebook();byId('bank-note-1').value='Câu mẫu cá nhân';saveBankNote(1)");assert.equal(run("state.bankNotes[1]"),"Câu mẫu cá nhân");
 assert(run("clean({hsk2Done:[1,1,46],hsk3Done:[60,61],bankNotes:{1:'ok',11001:'no'},speechBest:{1:100,999:12}}).hsk2Done.length===1"));
 assert(run("clean(state).mistakes.length===state.mistakes.length&&clean(state).bankNotes[1]==='Câu mẫu cá nhân'"));
-assert(run("strokeData.every(d=>strokeGloss[d[0]])"));assert.equal(run("strokeData.length"),130);
+assert(run("strokeData.every(d=>strokeGloss[d[0]])"));assert.equal(run("strokeData.length"),300);
 run("renderProgress()");assert(run("byId('main').innerHTML.includes('Câu sai cần ôn')&&byId('main').innerHTML.includes('HSK 3 · 60 ngày')"));
-console.log("PASS: 35 lessons, 45/60-day tracks, reading, speech text similarity & fallback, notebook, mistake capture/review, 130 glyphs and migration.");
+console.log("PASS: 35 lessons, 45/60-day tracks, reading, speech text similarity & fallback, notebook, mistake capture/review, 300 glyphs and migration.");
+// v1.5 regression and integration.
+assert.equal(run('advancedLessons.length'),69);
+assert.deepEqual(JSON.parse(run('JSON.stringify([4,5,6].map(n=>advancedDays(n).length))')),[90,120,150]);
+assert(run('lessons.every((l,i)=>l.id===i+1)&&advancedLessons.every(l=>l.words.length===4&&l.drill[1].length===3&&l.pinyin&&l.translation)'));
+assert.equal(run('readingLessons.length'),104);
+for(let lv of [4,5,6]){
+ run("view='hsk"+lv+"';render();chooseAdv("+lv+",2);markAdv("+lv+",2)");
+ assert(run("state.hsk"+lv+"Done.includes(2)"));
+ assert(run("byId('main').innerHTML.includes('"+[90,120,150][lv-4]+" ngày')"));
+}
+run("view='advanced';render()");assert(run("byId('main').innerHTML.includes('Chặng HSK 9')"));
+run("readingBand='9';readingIndex=0;readingReveal=false;renderReading()");assert(run("byId('main').innerHTML.includes('Suy luận và bằng chứng')"));
+run("view='translation';translationId=132;translationMode='zh-vi';render();byId('translation-draft').value='Bản dịch của tôi';revealTranslation();byId('translation-draft').value='Bản dịch của tôi';gradeTranslation(false)");
+assert(run("state.translationDraft['132:zh-vi']==='Bản dịch của tôi'&&!state.translationDone['132:zh-vi'].ok"));
+run("chooseTranslation(132,'vi-zh');byId('translation-draft').value='我学习中文。';revealTranslation();byId('translation-draft').value='我学习中文。';gradeTranslation(true)");
+assert(run("clean(state).translationDone['132:vi-zh'].ok&&clean(state).translationDraft['132:zh-vi']==='Bản dịch của tôi'"));
+run("chooseTranslation(200,'write');renderTranslation()");assert(run("byId('main').innerHTML.includes('Phản biện học thuật')"));
+assert(run("clean({hsk4Done:[1,1,91],hsk5Done:[120,121],hsk6Done:[150,151],translationDraft:{'132:zh-vi':'ok','1:write':'bad'},translationDone:{'200:write':{ok:true,date:'2026-12-18'}}}).hsk4Done.length===1"));
+assert(run("Object.keys(clean({translationDraft:{'132:zh-vi':'ok','1:write':'bad'}}).translationDraft).length===1"));
+run("view='smart';render()");assert(run("byId('main').innerHTML.includes('Ôn thông minh')&&smartCounts()[3]===1"));
+run("bankBand='all';bankMode='new';bankStatus='all';bankQuery='ni3hao3'");assert(run("bankFiltered().some(w=>w.hanzi==='你好')"));
+run("view='strokes';selectStroke(299)");assert(run("byId('main').innerHTML.includes('300 / 300')"));
+run("view='settings';render()");assert(run("byId('main').innerHTML.includes('ngoại tuyến')"));
+const manifest=JSON.parse(fs.readFileSync(__dirname+'/manifest.webmanifest','utf8'));
+assert.equal(manifest.scope,'./');assert.equal(manifest.start_url,'./');
+for(const icon of manifest.icons)assert(fs.existsSync(__dirname+'/'+icon.src));
+let sw=fs.readFileSync(__dirname+'/sw.js','utf8');new vm.Script(sw);
+let precache=JSON.parse(sw.match(/const ASSETS=(\[.*?\]);/)[1]);for(let m of html.matchAll(/<script src="([^"]+)"><\/script>/g)){assert(precache.includes(m[1]));assert(fs.existsSync(__dirname+'/'+m[1]))}
+for(let f of precache)assert(fs.existsSync(__dirname+'/'+f));
+console.log('PASS v1.5: 69 new IDs, 360 advanced plan days, 104 reading texts, translation drafts and self assessment, smart queue, tone-number search, 300 strokes, PWA manifest and cache asset inventory.');

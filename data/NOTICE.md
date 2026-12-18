@@ -42,3 +42,6 @@ SOFTWARE.
 
 ## Bổ sung nét chữ (v1.4)
 Ngày 2026-12-17, chọn thêm 60 chữ từ cùng Hanzi Writer Data; chỉ chuyển định dạng thành mảng JavaScript trong `strokes-extra.js`, giữ nguyên đường nét và đường tâm. Phân phối theo Arphic Public License, bản nguyên văn [ARPHICPL.TXT](ARPHICPL.TXT). Tổng 130 chữ; không bảo hành.
+
+### Bổ sung 1.5
+`strokes-v15-1.js` đến `strokes-v15-4.js`: 170 chữ bổ sung từ Hanzi Writer Data (Arphic Public License, cùng nguồn và điều khoản nêu trên; giữ nguyên hình nét và đường tâm). Từ khóa trong `lessons-v15.js` tham khảo kho từ HSK/CVDICT (tuân theo CC BY-SA 4.0 đối với nghĩa trích xuất hoặc chuyển thể); bài đọc, câu hỏi, hội thoại, bản dịch tự soạn. Không phải tài liệu chính thức của đơn vị thi HSK.

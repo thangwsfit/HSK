@@ -30,3 +30,12 @@ Repository `thangwsfit/HSK`. GitHub Pages → Deploy from a branch → main → 
 `LESSON_DATA` chứa bài học; thêm bài mới cuối mảng để giữ ID cũ. `data/hsk-01.js`–`data/hsk-11.js` là 11 phần dữ liệu; mỗi mục [id, cấp gốc, chữ Hán, Pinyin, từ loại, nghĩa, nguồn]. `data/practice.js` chứa cấu trúc ngữ pháp và bài nghe tự soạn. `data/lessons-hsk1.js` chứa 20 bài bổ sung (ID 77–96); `data/strokes.js` chứa 70 bộ nét gốc có giấy phép Arphic; `data/assessments.js` chứa 28 đoạn/câu hỏi đọc và nghe tự soạn. Có kiểm thử bằng Node: `node check.cjs`.
 
 Dữ liệu mới: `data/lessons-hsk23.js` (35 bài tự soạn), `data/strokes-extra.js` (60 chữ theo Arphic Public License). Hướng dẫn nhận diện trình duyệt: https://developer.mozilla.org/en-US/docs/Web/API/SpeechRecognition .
+
+## Hán Lộ 1.5
+- Giữ ID 1–131, khóa localStorage `hanlo-v1`, lịch 180 ngày và các lịch 30/45/60 ngày. ID mới 132–200: 15 bài HSK 4, 20 bài HSK 5, 25 bài HSK 6, 9 bài chặng HSK 7–9.
+- Lộ trình bổ sung 90/120/150 ngày (6 ngày/bài); bài mẫu không phải giáo trình HSK đầy đủ hay đề thi chính thức.
+- 104 đoạn đọc, 44 mục ngữ pháp, 26 bài nghe (bao gồm hội thoại); 300 chữ luyện nét. Tốc độ nghe 0,6–1,2×.
+- Dịch hai chiều, viết theo tiêu chí, lưu bản nháp và tự đánh giá; ôn thông minh gồm từ đến hạn, câu sai và bài dịch cần luyện. Không chấm dịch tự động.
+- Tra Pinyin không dấu hoặc có số thanh (bỏ số khi tìm, không lọc chính xác thanh).
+- PWA cài được trên trình duyệt hỗ trợ. Sau lần tải trực tuyến thành công có thể học nội dung ngoại tuyến; âm thanh/nhận diện phụ thuộc thiết bị và có thể cần mạng. Không thu phí API, không yêu cầu máy chủ.
+- Kiểm thử: `node check.cjs`.

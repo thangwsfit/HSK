@@ -154,3 +154,13 @@ Dữ liệu mới: `data/lessons-hsk23.js` (35 bài tự soạn), `data/strokes-
 - Giữ nguyên dữ liệu 800 bài, từ theo bài đã có, 400 câu hỏi cũ, 11.000 mục từ, 1.000 mẫu nét, khóa hanlo-v1 và lịch 180 buổi; thêm dialog29 và write29. Data cũ giữ nguyên byte, 100 bài mới nằm trong lộ trình theo cấp.
 - Tối ưu đánh số bài và tra thứ hạng khi sắp xếp từ, giảm việc quét lặp; giới hạn 10 mục trong trang tra cứu mới, nút/ô nhập dễ dùng hơn trên màn hình nhỏ. Không khẳng định tốc độ tải mạng thực tế.
 - PWA 2.9.0; không dùng API trả phí. Kiểm thử node check.cjs, node check-sw.cjs và so sánh dữ liệu với 2.8. Nội dung phân cấp sư phạm chưa được chuyên gia HSK thẩm định, không phải tài liệu thi chính thức.
+
+## Hán Lộ 3.0
+- 1.000 bài học từ Pinyin tới chặng tự học HSK 9; 100 bài tự soạn mới ID 901–1000, 10 mỗi chặng; 845 ví dụ/đoạn ngắn trong kho đọc theo bài. Giữ nguyên các ID 1–900 và toàn bộ nội dung 2.9.
+- Ngân hàng 1.000 câu: 600 ID cũ, 200 câu kiến thức/đọc và từ vựng từ bài mới, 200 câu nhận diện từ theo nghĩa từ bài 801–1000. Mỗi cấp 100 câu, giữ nguyên lịch SRS và dữ liệu lần làm cũ.
+- Khóa tự học 180 ngày riêng cho người bắt đầu từ số 0: 150 ngày học (30 Pinyin, 60 HSK 1, 40 HSK 2, 20 HSK 3) và 30 ngày ôn sau mỗi 5 bài. Mỗi ngày khoảng 30 phút, tự đánh dấu ngày học và mở bài gốc. Không đảm bảo đạt HSK 3 hay HSK 9 trong sáu tháng. Giữ nguyên các lịch cũ.
+- 100 bài luyện tích hợp nghe/đọc chọn nghĩa, nói/viết theo gợi ý và tự đối chiếu; giọng TTS của thiết bị, lưu nháp viết và trạng thái kỹ năng. Không chấm phát âm hoặc ngữ pháp chuyên nghiệp.
+- Dashboard mới tập trung vào tiếp tục học, ôn đến hạn, 4 kỹ năng, tiến độ theo cấp và sao lưu; giữ toàn bộ chức năng cũ trong menu và mục mở rộng. Bổ sung màn hình tiến độ khóa mới.
+- Sao lưu 3.0 JSON có định dạng, đọc tệp cũ hoặc mới, xem trước, xác nhận thay thế, lưu một bản phục hồi trước khi nhập để hoàn tác. Giữ khóa hanlo-v1; thêm course30, work30 và khóa dự phòng hanlo-recovery30. Không đồng bộ đám mây; tệp tự tải về. Không ghi đè tiến độ nếu không tạo được bản phục hồi.
+- Màn hình kiểm tra dữ liệu: ID, cấu trúc câu hỏi, trường nội dung, lịch 180 ngày; chưa thay cho thẩm định giáo trình bởi chuyên gia. Giữ 11.000 mục từ và 1.000 mẫu chữ luyện nét. PWA 3.0.0, tái sử dụng bộ dữ liệu bất biến, không dùng API trả phí.
+- Kiểm thử node check.cjs và node check-sw.cjs, so sánh bài học, từ theo bài, câu hỏi, lịch, hội thoại và viết cũ với 2.9.

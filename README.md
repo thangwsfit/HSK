@@ -213,3 +213,14 @@ Dữ liệu mới: `data/lessons-hsk23.js` (35 bài tự soạn), `data/strokes-
 - Giữ nguyên dữ liệu và 1.000 ID bài học, 1.000 câu hỏi; bổ sung `hanlo-v1.intermediate36` và `hanlo-v1.exam36`. Sử dụng chung cơ chế sao lưu/khôi phục.
 - Không dùng API trả phí; nghe bằng giọng thiết bị. Học liệu bổ trợ tự soạn, không tuyên bố đã bao phủ toàn bộ HSK 5 chính thức; phần viết chỉ đối chiếu mẫu.
 - Kiểm thử: `node check.cjs`, `node check-sw.cjs`, `node compare36.cjs /path/to/3.5`.
+
+## Hán Lộ 3.7 — HSK 6 nâng cao
+
+- 80 chuyên đề ngữ pháp và sửa câu với mẫu, nghĩa, quy tắc và giải thích; 50 đoạn văn tự soạn, 50 câu nghe và 50 câu đọc theo cùng văn bản; 30 hội thoại hai lượt.
+- Lộ trình 120 ngày (10 chặng × 12 ngày: 8 chuyên đề, 3 ngày thực hành, 1 ngày ôn).
+- 150 bài luyện dịch Việt–Trung, Trung–Việt và tóm tắt (50 chủ đề × 3 dạng); lưu nháp riêng, hiển thị tham khảo hoặc ý chính, tự xác nhận đối chiếu. Không chấm tự động bài viết mở.
+- Đánh giá HSK 5: 30 câu từ 3.6 (10 ngữ pháp, 10 nghe, 10 đọc), xáo trộn đáp án, lưu 20 kết quả, giải thích và ôn lại; không phải đề thi chính thức.
+- Ôn theo lỗi và lịch đến hạn HSK 1–6, tổng hợp các bản ghi thực hành HSK 1–3 và HSK 4–6. Không thay đổi dữ liệu cũ.
+- Giữ nguyên 1.000 bài học, 1.000 câu hỏi, ID, kho từ và toàn bộ trạng thái v3.6; bổ sung ba khóa trong `hanlo-v1`: `intermediate37`, `exam37`, `writing37`; hỗ trợ xuất/nhập backup. PWA cập nhật cache mới, tái sử dụng dữ liệu không đổi.
+- Không API trả phí; nghe bằng giọng hệ thống nếu có. Nội dung tự soạn bổ trợ, không tuyên bố bao phủ chính thức toàn bộ HSK 6; chưa kiểm thử thiết bị di động thật.
+- Kiểm thử: `node check.cjs`, `node check-sw.cjs`, `node compare37.cjs /path/to/3.6`.

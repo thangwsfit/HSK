@@ -267,7 +267,7 @@ run("view='scenarios';render();openScenario20('sc01');byId('scenario-input20').v
 assert(run("state.scenario20.sc01.score===3&&state.scenarioDraft20.sc01.includes('你好')&&clean(state).scenario20.sc01.best===3"));
 assert(run("Object.keys(clean({topic20:{k01:{score:3,best:3,attempts:1,date:'2027-01-01'},fake:{score:1,best:2,attempts:1,date:'2027-01-01'}},scenarioDraft20:{sc01:'ok',fake:'bad'}}).topic20).length===0"));
 assert(run("clean(state).scenarioDraft20.sc01&&clean(state).dictation20[dictSession20.items[0].id].best===1&&Object.keys(clean(state).exercise19).length>0"));
-run("view='home';render()");assert(run("byId('main').innerHTML.includes('Tiếp tục học')&&byId('main').innerHTML.includes('Phiên bản 3.6')&&byId('main').innerHTML.includes('54 câu theo cấp')"));
+run("view='home';render()");assert(run("byId('main').innerHTML.includes('Tiếp tục học')&&byId('main').innerHTML.includes('Phiên bản 3.7')&&byId('main').innerHTML.includes('54 câu theo cấp')"));
 assert(html.includes('mobile-nav20')&&html.includes('nav-group20'));
 console.log('PASS v2.0–2.1: 40 topics, 80 quiz questions, correct linked lesson levels, 54 hidden dictation prompts, normalized scoring, 18 scenario drafts/self grades, legacy migration, dashboard and navigation.');
 assert(run("extra21.pinyin.length===12&&extra21.pinyin.every(p=>p.lessons.every(id=>validIds.has(id))&&p.questions.length===3&&p.questions.every(q=>q.prompt&&new Set(q.options).size===3))"));
@@ -306,7 +306,7 @@ run("view='coach';grade22='all';mode22='mix';render();start22()");
 assert(run("run22.items.length===8&&new Set(run22.items.map(x=>x.item.id)).size===8"));
 assert(run("clean(JSON.parse(localStorage.getItem('hanlo-v1'))).practice22[id22].attempts===2&&cleanPractice22({bogus:{attempts:1}}).bogus===undefined&&clean(state).done.includes(1)&&clean(state).pinyin21.p01.best===3"));
 run("view='home';render()");
-assert(run("byId('main').innerHTML.includes('Phiên bản 3.6')&&byId('main').innerHTML.includes('18 tình huống')&&byId('main').innerHTML.includes('36 bài điền từ')"));
+assert(run("byId('main').innerHTML.includes('Phiên bản 3.7')&&byId('main').innerHTML.includes('18 tình huống')&&byId('main').innerHTML.includes('36 bài điền từ')"));
 console.log('PASS v2.2: 18 dialogues, 36 contextual items, 9 levels, unique answers, reveal, repeat guard, mistakes and SRS, prioritized retry, import preservation, navigation.');
 assert(run("data23.listening.length===9&&data23.reading.length===9&&data23.writing.length===18&&levels.slice(1).every(l=>data23.listening.filter(x=>x.level===l.id).length===1&&data23.reading.filter(x=>x.level===l.id).length===1&&data23.writing.filter(x=>x.level===l.id).length===2)"));
 assert(run("data23.listening.every(x=>x.lines.length===6&&x.lines.every(a=>a.zh&&a.py&&a.vi)&&x.questions.length===2)&&data23.writing.every(x=>x.model&&x.py&&x.vi&&x.checks.length===3)"));
@@ -327,7 +327,7 @@ run("state.bankReview[1]={box:0,due:dateKey()};state.bankReview[2]={box:3,due:ad
 assert(run("memoryStats23('1').total===300&&memoryStats23('1').boxes[0]>=1&&memoryStats23('1').boxes[2]>=1&&memoryStats23('1').due>=1&&memoryStats23('1').future[0].count>=1&&memoryStats23('all').total===11000&&memoryStats23('7–9').total===5600"));
 assert(run("clean(state).listen23['l23-01'].score===1&&clean(state).writing23['w23-01'].draft.includes('河内')&&clean(state).miniHistory23[0].score===8&&clean(state).practice22[id22].attempts===2&&clean(state).done.includes(1)"));
 assert(run("cleanMiniDraft23({level:1,orders:[],answers:{},index:0})===null&&Object.keys(cleanWriting23({unknown:{draft:'x'}})).length===0"));
-run("view='home';render()");assert(run("byId('main').innerHTML.includes('Phiên bản 3.6')&&byId('main').innerHTML.includes('9 bài nghe')&&byId('main').innerHTML.includes('18 đề viết')"));
+run("view='home';render()");assert(run("byId('main').innerHTML.includes('Phiên bản 3.7')&&byId('main').innerHTML.includes('9 bài nghe')&&byId('main').innerHTML.includes('18 đề viết')"));
 console.log('PASS v2.3: 9 long dialogues, 54 turns, 18 listen questions, 9 reading texts and 18 read questions, 18 writing prompts, 9 mini exams (72 question slots), draft resume, score, assistance flag, self-review reset, memory stats and legacy migration.');
 assert(run("newLessons24.length===50&&newLessons24.every((l,i)=>l.id===451+i&&l.words.length>=3&&l.drill.length===4&&l.drill[1].length===3&&new Set(l.drill[1]).size===3&&l.drill[3]&&l.chinese&&l.pinyin&&l.translation&&l.practice)&&levels.every(l=>newLessons24.filter(x=>x.level===l.id).length===5)"));
 assert(run("levels.every(l=>reviewQuestions24(l.id).length===9&&reviewQuestions24(l.id).every(q=>q.prompt&&q.explain&&validIds.has(q.lesson)&&q.options.length===3))"));
@@ -343,7 +343,7 @@ assert(run("state.grammar24[500].note==='Ví dụ cá nhân'&&state.grammar24[50
 run("view='translate24';translateLevel24=9;render();translationMode='vi-zh';translationId=500;view='translation';render();byId('translation-draft').value='我的翻译';saveTranslation();revealTranslation();gradeTranslation(true)");
 assert(run("clean(state).translationDraft['500:vi-zh']==='我的翻译'&&state.translationDone['500:vi-zh'].ok&&translationLessons.includes(lessons[499])"));
 assert(run("clean(JSON.parse(localStorage.getItem('hanlo-v1'))).review24[9].score===9&&clean(state).done.includes(1)&&clean(state).pinyin21.p01.best===3&&cleanGrammar24({1001:{note:'x',date:'2026-12-18'}})[1001]===undefined"));
-run("view='home';render()");assert(run("byId('main').innerHTML.includes('Phiên bản 3.6')&&byId('main').innerHTML.includes('/1000')&&byId('main').innerHTML.includes('Sổ tay ngữ pháp')"));
+run("view='home';render()");assert(run("byId('main').innerHTML.includes('Phiên bản 3.7')&&byId('main').innerHTML.includes('/1000')&&byId('main').innerHTML.includes('Sổ tay ngữ pháp')"));
 console.log('PASS v2.4: 500 lesson IDs, 50 new authored lessons, 10 review sets, 90 question slots, thematic vocabulary, co-occurrence, 45 translation lessons, grammar notebook and migration.');
 // 2.5: new content, plan, assessment, studio and legacy identity.
 assert(run("newLessons25.length===50&&newLessons25.every((l,i)=>l.id===501+i&&l.words.length===3&&l.drill[1].length===3&&new Set(l.drill[1]).size===3&&l.chinese&&l.pinyin&&l.translation&&l.practice)&&levels.every(l=>newLessons25.filter(x=>x.level===l.id).length===5)"));
@@ -504,12 +504,12 @@ run("advanceWeek31()");assert(run("state.week31[1].attempts===1"));
 run("view='coach31';render()");assert(run("weakLessons31().some(x=>x[0]===1)&&byId('main').innerHTML.includes('Ôn tập cá nhân hóa')"));
 run("view='week31';startWeek31();while(!weekRun31.finished){answerWeek31(weekRun31.qs[weekRun31.i].correct);advanceWeek31()}");
 assert(run("state.week31[1].score===weekRun31.qs.length&&state.week31[1].best===weekRun31.qs.length&&state.week31[1].attempts===2&&state.week31[1].wrong.length===0"));
-assert(run("Object.keys(cleanWeek31({27:state.week31[1],1:{...state.week31[1],score:99}})).length===0&&decodeBackup30(JSON.stringify(backupEnvelope30())).week31[1].attempts===2&&decodeBackup30(JSON.stringify({done:[1,2],saved:[],days:[]})).week31&&backupEnvelope30().version==='3.6'"));
+assert(run("Object.keys(cleanWeek31({27:state.week31[1],1:{...state.week31[1],score:99}})).length===0&&decodeBackup30(JSON.stringify(backupEnvelope30())).week31[1].attempts===2&&decodeBackup30(JSON.stringify({done:[1,2],saved:[],days:[]})).week31&&backupEnvelope30().version==='3.7'"));
 run("scheduleQuestion27(questions27[0],false);scheduleQuestion27(questions27[1],true)");
 assert(run("priority31().some(q=>q.id===questions27[0].id)&&!priority31().some(q=>q.id===questions27[1].id)"));
 run("startCoach31()");assert(run("qRun27.qs.some(q=>q.id===questions27[0].id)&&qRun27.qs.length<=10"));
 run("view='detail31';render()");assert(run("byId('detail-results32').innerHTML.includes('6 vận mẫu đơn')")); // paginated list
-run("view='home';render()");assert(run("byId('main').innerHTML.includes('Phiên bản 3.6')&&byId('main').innerHTML.includes('150 bài giảng chuyên sâu')"));
+run("view='home';render()");assert(run("byId('main').innerHTML.includes('Phiên bản 3.7')&&byId('main').innerHTML.includes('150 bài giảng chuyên sâu')"));
 console.log('PASS v3.1: 50 supplemental lessons, full 180-day weekly coverage, answer locking, grading, retry, storage, backup migration, personalization and screens.');
 // 3.2: complete foundation detail, searchable pages and separate grammar retrieval.
 assert(run("Object.keys(detail31).length===150&&courseIds30.slice(0,90).every(id=>detail31[id])&&practiceIds32.join(',')===courseIds30.slice(50,90).join(',')&&practiceIds32.every(id=>{let p=practice32[id];return lessons[id-1].level===1&&detail31[id].length===8&&p[1].length===3&&new Set(p[1]).size===3&&p[1][p[2]]&&p[3]})"));
@@ -556,7 +556,7 @@ run("markDialog33();dialogShow33=true;dialogModel33=true;renderDialog33();markDi
 assert(run("state.dialog33.includes(1)&&byId('main').innerHTML.includes(dialogs33[0].model[0])"));
 assert(run("decodeBackup30(JSON.stringify(backupEnvelope30())).sentence33[13].zhVi.done&&decodeBackup30(JSON.stringify(backupEnvelope30())).dialog33.includes(1)&&JSON.parse(localStorage.getItem('hanlo-v1')).sentence33[13].assembly.last&&Object.keys(cleanSentence33({1:state.sentence33[13],13:{assembly:{attempts:1,correct:2,last:true,date:dateKey()}}})).length===0&&cleanDialog33([1,1,6,7]).join(',')==='1,6'"));
 run("view='progress';render()");assert(run("byId('main').innerHTML.includes('Tiến độ 3.3')"));
-run("view='home';render()");assert(run("byId('main').innerHTML.includes('Phiên bản 3.6')&&byId('main').innerHTML.includes('150 bài giảng chuyên sâu')"));
+run("view='home';render()");assert(run("byId('main').innerHTML.includes('Phiên bản 3.7')&&byId('main').innerHTML.includes('150 bài giảng chuyên sâu')"));
 console.log('PASS v3.3: 130 detailed lessons, all 40 HSK 2 course lessons, 40 assembly prompts, both translation modes with self-check, 6 dialogues, state sanitation, backup and navigation.');
 // 3.4: complete course detail, comprehension, balanced course-end assessment.
 assert(run("Object.keys(detail31).length===150&&courseIds30.every(id=>detail31[id])&&understandIds34.join(',')===courseIds30.slice(130).join(',')&&understandIds34.every(id=>{let d=understand34[id];return lessons[id-1].level===3&&detail31[id].length===8&&d.zh&&d.py&&d.vi&&['listen','read'].every(m=>d[m][0]&&new Set(d[m][1]).size===3&&d[m][1][d[m][2]])})"));
@@ -575,7 +575,7 @@ run("advanceFinal34();startFinal34();while(!finalRun34.finished){answerFinal34((
 assert(run("decodeBackup30(JSON.stringify(backupEnvelope30())).final34.length===2&&decodeBackup30(JSON.stringify(backupEnvelope30())).understand34[17].read.last&&JSON.parse(localStorage.getItem('hanlo-v1')).final34[0].score===30&&cleanFinal34([{...state.final34[0],score:99}]).length===0&&Object.keys(cleanUnderstand34({1:state.understand34[17],17:{listen:{attempts:1,correct:2,last:true,date:dateKey()}}})).length===0"));
 run("view='course30';courseDay30=180;render()");assert(run("byId('main').innerHTML.includes('Ngày cuối: tổng kết')"));
 run("view='progress';render()");assert(run("byId('main').innerHTML.includes('Tổng kết khóa 180 ngày')"));
-run("view='home';render()");assert(run("byId('main').innerHTML.includes('Phiên bản 3.6')&&byId('main').innerHTML.includes('150 bài giảng chuyên sâu')"));
+run("view='home';render()");assert(run("byId('main').innerHTML.includes('Phiên bản 3.7')&&byId('main').innerHTML.includes('150 bài giảng chuyên sâu')"));
 console.log('PASS v3.4: all 150 detailed course lessons, 20 separate comprehension passages, 40 checks, 30 final questions across 5 groups, grading, history, backup, and course summary.');
 // 3.5: independent content and state, exercise grading, continuation plan, and backups.
 assert(run("grammar35.length===50&&new Set(grammar35.map(g=>g[0])).size===50&&grammar35.every(g=>g.length===7&&g.every(Boolean)&&norm35(g[3])!==norm35(g[5]))"));
@@ -592,7 +592,7 @@ run("answerComprehension35(0);changeDay35(60);markDay35()");assert(run("stats35(
 run("dialog35Index=10;renderDialog35();markDialog35();dialogReveal35=true;renderDialog35()");assert(run("state.intermediate35.dialog.includes(10)&&byId('main').innerHTML.includes(dialogues35[9][2])"));
 assert(run("decodeBackup30(JSON.stringify(backupEnvelope30())).intermediate35.records['read:1'].last&&JSON.parse(localStorage.getItem('hanlo-v1')).intermediate35.day===60&&Object.keys(cleanIntermediate35({records:{'write:51':state.intermediate35.records['write:1'],'read:2':{attempts:1,correct:2,last:true,date:dateKey()}}}).records).length===0"));
 run("view='progress';render()");assert(run("byId('main').innerHTML.includes('Tiến độ HSK 4')"));
-run("view='home';render()");assert(run("byId('main').innerHTML.includes('Phiên bản 3.6')&&byId('main').innerHTML.includes('60 ngày HSK 4')"));
+run("view='home';render()");assert(run("byId('main').innerHTML.includes('Phiên bản 3.7')&&byId('main').innerHTML.includes('60 ngày HSK 4')"));
 console.log('PASS 3.5: 50 grammar lessons, 50 sentence corrections, 30 paired listening/reading passages, 10 dialogues, 60 daily sessions, error notebook, progress and backup.');
 // 3.6 new content, plan, assessment and adaptive review.
 assert(run("grammar36.length===60&&new Set(grammar36.map(g=>g[0])).size===60&&grammar36.every(g=>g.length===7&&g.every(Boolean)&&norm36(g[3])!==norm36(g[5]))"));
@@ -616,5 +616,24 @@ run("nextExam36();startExam36();while(!exam36.finished){chooseExam36(1);nextExam
 assert(run("cleanExam36([{...state.exam36[0],score:31}]).length===0&&Object.keys(cleanIntermediate36({records:{'write:61':state.intermediate36.records['write:60']}}).records).length===0"));
 assert(run("decodeBackup30(JSON.stringify(backupEnvelope30())).intermediate36.records['read:40'].last&&decodeBackup30(JSON.stringify(backupEnvelope30())).exam36.length===2&&JSON.parse(localStorage.getItem('hanlo-v1')).intermediate36.day===90&&reviewItems36().some(x=>x.level===4)"));
 run("view='progress';render()");assert(run("byId('main').innerHTML.includes('Tiến độ HSK 5')"));
-run("view='home';render()");assert(run("byId('main').innerHTML.includes('Phiên bản 3.6')&&byId('main').innerHTML.includes('90 ngày HSK 5')"));
+run("view='home';render()");assert(run("byId('main').innerHTML.includes('Phiên bản 3.7')&&byId('main').innerHTML.includes('90 ngày HSK 5')"));
 console.log('PASS 3.6: 60 grammar lessons, 40 paired passages, 20 dialogues, 90-day plan, HSK 4 exam grading and history, HSK 4/5 review scheduling and backup.');
+assert(run("grammar37.length===80&&new Set(grammar37.map(d=>d[0])).size===80&&grammar37.every(d=>d.length===7&&d.every(Boolean)&&d[3]!==d[5])"));
+assert(run("comprehension37.length===50&&new Set(comprehension37.map(d=>d[1])).size===50&&comprehension37.every(d=>d.length===11&&d.every(Boolean)&&new Set(d.slice(4,7)).size===3&&new Set(d.slice(8,11)).size===3)&&dialogues37.length===30&&new Set(dialogues37.map(d=>d[0])).size===30&&dialogues37.every(d=>d.length===6&&d.every(Boolean))"));
+assert(run("Array.from({length:120},(_,i)=>day37(i+1)).filter(d=>d.review).length===10&&Array.from({length:120},(_,i)=>day37(i+1)).filter(d=>d.practice).length===30&&new Set(Array.from({length:120},(_,i)=>day37(i+1)).filter(d=>!d.review&&!d.practice).map(d=>d.lesson)).size===80&&new Set(Array.from({length:120},(_,i)=>day37(i+1)).flatMap(d=>d.passages)).size===50&&new Set(Array.from({length:120},(_,i)=>day37(i+1)).flatMap(d=>d.dialogs)).size===30"));
+run("view='intermediate37';select37(80,'lesson');byId('write37').value=grammar37[79][5];checkWrite37();checkWrite37()");assert(run("state.intermediate37.records['write:80'].attempts===1&&!state.intermediate37.records['write:80'].last"));
+run("select37(80,'lesson');byId('write37').value=grammar37[79][3];checkWrite37();select37(50,'listen')");assert(run("!byId('main').innerHTML.includes(comprehension37[49][1])"));
+run("answerComprehension37(0);select37(50,'read');answerComprehension37(0);changeDay37(120);markDay37()");assert(run("stats37().join(',')==='1,1,1'&&state.intermediate37.done.includes(120)&&byId('main').innerHTML.includes('Ôn tập tổng hợp')&&byId('main').innerHTML.includes('Luyện viết tóm tắt')"));
+run("dialog37Index=30;renderDialog37();markDialog37();dialogReveal37=true;renderDialog37()");assert(run("state.intermediate37.dialog.includes(30)&&byId('main').innerHTML.includes(dialogues37[29][2])"));
+run("view='writing37';writingId37=50;writingMode37='viZh';renderWriting37();byId('draft37').value='我的译文';saveWriting37();finishWriting37()");assert(run("state.writing37['viZh:50'].draft==='我的译文'&&!state.writing37['viZh:50'].done"));
+run("writingReveal37=true;finishWriting37()");assert(run("writingStats37()===1&&state.writing37['viZh:50'].done"));
+run("byId('draft37').value='修改译文';saveWriting37();changeWriting37(50,'summary');byId('draft37').value='这是一段摘要。';saveWriting37();writingReveal37=true;finishWriting37()");assert(run("writingStats37()===1&&!state.writing37['viZh:50'].done&&state.writing37['summary:50'].done"));
+assert(run("Object.keys(cleanWriting37({'viZh:51':state.writing37['viZh:50'],'summary:50':state.writing37['summary:50']})).join()==='summary:50'"));
+assert(run("Array.from(new Set(reviewItems37().map(x=>x.level))).sort().join()==='1,2,3,4,5,6'"));run("reviewLevel37=6;reviewFilter37='all';renderAdaptive37()");assert(run("byId('main').innerHTML.includes('HSK 6 ·')&&byId('main').innerHTML.includes('3 đã luyện')"));
+assert(run("questionsExam37().length===30&&Object.keys(examLabels37).every(k=>questionsExam37().filter(q=>q.skill===k).length===10)&&questionsExam37().every(q=>new Set(q.options).size===q.options.length&&q.explain)"));
+run("view='exam37';startExam37();nextExam37();while(!exam37.finished){chooseExam37(0);nextExam37()}");assert(run("state.exam37[0].score===30&&Object.values(state.exam37[0].skills).every(v=>v===10)"));
+run("startExam37();while(!exam37.finished){chooseExam37(1);nextExam37()}");assert(run("state.exam37[1].score===0&&cleanExam37([{...state.exam37[0],score:31}]).length===0"));
+assert(run("decodeBackup30(JSON.stringify(backupEnvelope30())).writing37['summary:50'].done&&decodeBackup30(JSON.stringify(backupEnvelope30())).exam37.length===2&&JSON.parse(localStorage.getItem('hanlo-v1')).intermediate37.day===120"));
+run("view='progress';render()");assert(run("byId('main').innerHTML.includes('Tiến độ HSK 6')"));
+run("view='home';render()");assert(run("byId('main').innerHTML.includes('Phiên bản 3.7')&&byId('main').innerHTML.includes('120 ngày HSK 6')"));
+console.log('PASS 3.7: 80 grammar lessons, 50 paired passages, 30 dialogs, 120-day plan, writing drafts and self-review, HSK 5 assessment, all 6 review levels, backup and dashboard.');

@@ -183,3 +183,10 @@ Dữ liệu mới: `data/lessons-hsk23.js` (35 bài tự soạn), `data/strokes-
 - 6 tình huống HSK 2, 24 lượt thoại, nghe TTS toàn bộ/từng lượt, ẩn hiện Pinyin và nghĩa, bài phản xạ có mẫu. Giọng phụ thuộc trình duyệt và thiết bị; không chấm phát âm tự động.
 - Lưu sentence33 và dialog33 trong khóa hanlo-v1, bảo toàn 1.000 bài học, 1.000 câu hỏi, 26 kết quả tuần, 40 bài luyện HSK 1, từ điển và dữ liệu cũ. PWA 3.3.0, không dùng API trả phí.
 - Kiểm thử node check.cjs, node check-sw.cjs, node compare33.cjs /đường/dẫn/checkout-3.2. Nội dung tự soạn chưa được giáo viên HSK thẩm định độc lập.
+
+## Hán Lộ 3.4
+- Hoàn thiện 20 bài giảng HSK 3 còn lại của khóa 180 ngày, tổng 150 bài chuyên sâu (30 Pinyin, 60 HSK 1, 40 HSK 2, 20 HSK 3), không đổi 1.000 bài gốc. 30 ngày ôn vẫn giữ nguyên. Tìm kiếm, lọc và nút luyện theo bài.
+- 20 đoạn tự soạn, mỗi đoạn có câu nghe và câu đọc khác nhau (40 bài luyện), xáo lựa chọn, ẩn bản chữ khi nghe, 3 tốc độ TTS, giải thích và theo dõi kết quả. Nội dung nghe/đọc chia sẻ đoạn mẫu; âm thanh phụ thuộc giọng thiết bị.
+- Đánh giá cuối khóa 30 câu gồm 6 Pinyin, 6 cấu trúc HSK 1, 6 cấu trúc HSK 2, 6 nghe HSK 3, 6 đọc HSK 3. Một phần câu được chọn từ học liệu luyện tập, không phải đề thi chính thức hay đánh giá độc lập. Có nút quay lại, đổi đáp án, xem lời giải sau khi nộp, điểm từng nhóm, lịch sử 20 lượt. Không chấm nói/viết và không lưu lượt chưa nộp khi tải lại.
+- Tổng kết khóa hiển thị ngày đã đánh dấu, bài gốc hoàn thành, kiểm tra tuần, nghe/đọc và kết quả đánh giá; liên kết ngày 180 và dashboard. Bảo toàn toàn bộ dữ liệu 3.3, thêm trường understand34 và final34 trong hanlo-v1. PWA 3.4.0; không dùng API trả phí.
+- Kiểm thử node check.cjs, node check-sw.cjs và node compare34.cjs /đường/dẫn/checkout-3.3. Học liệu tự soạn chưa được giáo viên HSK thẩm định độc lập.

@@ -235,3 +235,15 @@ Dữ liệu mới: `data/lessons-hsk23.js` (35 bài tự soạn), `data/strokes-
 - Giữ nguyên 1.000 bài học, 1.000 câu hỏi, ID, mọi dữ liệu 3.7; thêm `hanlo-v1.intermediate38`, `hanlo-v1.exam38`, `hanlo-v1.writing38`, tương thích sao lưu/khôi phục. PWA cập nhật bộ nhớ và tái sử dụng tài nguyên cũ không đổi.
 - Sử dụng giọng đọc hệ thống nếu có, không API trả phí; không tuyên bố đây là giáo trình hoặc đề HSK 7–9 chính thức. Học liệu tự soạn chưa có kiểm định độc lập của giáo viên bản ngữ.
 - Kiểm thử: `node check.cjs`, `node check-sw.cjs`, `node compare38.cjs /path/to/3.7`.
+
+## Hán Lộ 3.9 — Trung tâm học tập hợp nhất
+
+- Trang chủ mới, điều hướng theo nhóm Pinyin–HSK 3 / HSK 4–6 / HSK 7–9, công cụ và cài đặt; thanh điều hướng mobile 5 mục. Giữ mọi 110 đích điều hướng cũ và giao diện tổng quan 3.8 ở mục Tổng quan cũ.
+- Trung tâm học tập liên kết 5 khóa bổ trợ (630 ngày tự đánh dấu) và 1.000 bài theo cấp; chọn cấp tập trung hoặc tự động theo tiến độ. Gợi ý việc tiếp theo theo lỗi gần nhất, hạn ôn từ vựng và nhóm câu yếu trong tối đa 10 lượt đề 3.9 của cấp đang chọn.
+- Từ điển 11.000 mục theo kho hiện có, ưu tiên chữ/Pinyin khớp chính xác, lọc cấp, từ loại, trạng thái và chế độ khớp; 18 mục/trang, ví dụ/từ gần nghĩa khi mở chi tiết. Kế thừa nhóm quan hệ từ cũ và bổ sung 24 cặp so sánh sắc thái; dùng nguyên ID từ và sổ tay.
+- Tra cứu ngữ pháp tập trung 1.490 mục tham khảo gồm 1.000 ghi chú bài gốc, 180 mẫu ngữ pháp, 310 chuyên đề bổ trợ. Tìm theo từ khóa, cấp, chủ đề gợi ý bằng quy tắc và nguồn; giữ các mục có cùng cấu trúc nhưng khác ví dụ.
+- 18 đề A/B HSK 1–9, mỗi đề 30 câu, giới hạn 35 phút: 10 từ vựng, 10 hiểu câu/cấu trúc, 5 nghe, 5 đọc. 40 đoạn/câu hỏi mới HSK 1–2; các câu khác lấy từ học liệu cũ. Câu ID cũ không đổi, không phải đề chính thức. Lưu lượt đang làm và mốc bắt đầu; đồng hồ tiếp tục khi điều hướng/tải lại, tự nộp nếu hết giờ trong đề hoặc khi mở lại. Lưu tối đa 100 kết quả mới; phân tích 4 nhóm câu và đối chiếu từng đáp án.
+- Dashboard mục tiêu phút học (tự đặt, không đo thời gian), cấp tập trung, hoạt động 7 ngày, tiến độ từng khóa, kết quả đề. Hai khóa mới trong `hanlo-v1`: `study39` và `exam39`; cơ chế backup cũ vẫn hoạt động.
+- Rà soát tự động cả kho và 18 đề, phát hiện 4 nhóm câu ví dụ trùng nguyên văn trong bài gốc, đã xem lại cặp nghĩa Việt; giữ ID vì mục đích bài có thể khác. Không tuyên bố kiểm định toàn bộ bản dịch hoặc chuẩn chính thức HSK.
+- Tối ưu việc render trang chủ (không dựng cả tổng quan cũ trừ khi mở), phân trang tìm kiếm, chỉ dựng ngữ cảnh từ khi mở chi tiết; PWA tải lại giao diện mới và tái sử dụng tài nguyên dữ liệu bất biến. Chưa đo benchmark tốc độ hoặc kiểm thử thiết bị di động thật.
+- Không sử dụng API trả phí. Kiểm thử: `node check.cjs`, `node check-sw.cjs`, `node compare39.cjs /path/to/3.8`.

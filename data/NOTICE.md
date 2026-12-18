@@ -45,3 +45,6 @@ Ngày 2026-12-17, chọn thêm 60 chữ từ cùng Hanzi Writer Data; chỉ chuy
 
 ### Bổ sung 1.5
 `strokes-v15-1.js` đến `strokes-v15-4.js`: 170 chữ bổ sung từ Hanzi Writer Data (Arphic Public License, cùng nguồn và điều khoản nêu trên; giữ nguyên hình nét và đường tâm). Từ khóa trong `lessons-v15.js` tham khảo kho từ HSK/CVDICT (tuân theo CC BY-SA 4.0 đối với nghĩa trích xuất hoặc chuyển thể); bài đọc, câu hỏi, hội thoại, bản dịch tự soạn. Không phải tài liệu chính thức của đơn vị thi HSK.
+
+### Bổ sung 1.6
+`strokes-v16-1.js` đến `strokes-v16-8.js`: 300 chữ bổ sung từ Hanzi Writer Data, Arphic Public License (hình nét và đường tâm chưa chỉnh sửa, cùng điều khoản trên). `lessons-v16.js` chứa bài mẫu và câu luyện tự soạn, từ khóa chọn theo nội dung đoạn đọc từ kho HSK/CVDICT, giữ ghi nhận CC BY-SA 4.0 đối với nghĩa trích xuất/chuyển thể. `practice-v16.js` chứa mục luyện ngữ pháp và nghe từ các ví dụ tự soạn.

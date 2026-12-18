@@ -39,3 +39,13 @@ Dữ liệu mới: `data/lessons-hsk23.js` (35 bài tự soạn), `data/strokes-
 - Tra Pinyin không dấu hoặc có số thanh (bỏ số khi tìm, không lọc chính xác thanh).
 - PWA cài được trên trình duyệt hỗ trợ. Sau lần tải trực tuyến thành công có thể học nội dung ngoại tuyến; âm thanh/nhận diện phụ thuộc thiết bị và có thể cần mạng. Không thu phí API, không yêu cầu máy chủ.
 - Kiểm thử: `node check.cjs`.
+
+## Hán Lộ 1.6
+- 300 bài mẫu, thêm ID 201–300 (4 Pinyin, 96 bài HSK 1–9). Giữ nguyên ID 1–200 và các lịch chuyên đề cũ; 200 đoạn đọc ngắn, 100 mục ngữ pháp, 60 bài nghe (một số bài nghe dùng lại đoạn đọc để luyện kỹ năng nghe riêng).
+- 600 chữ có hình nét được cấp phép, phân trang 60 chữ, tìm chữ/Pinyin/nghĩa. Từ khóa và nghĩa tham khảo CVDICT; chữ không có mục từ độc lập có thể chưa có Pinyin/giải nghĩa riêng.
+- Kho 11.000 mục từ: mở ví dụ từ giáo trình khi có. Liên kết theo chữ và Pinyin hoặc theo chuỗi chữ (được ghi rõ là ngữ cảnh tham khảo, không đảm bảo cùng nghĩa). Không tự sinh câu cho các mục chưa có ví dụ.
+- Đề luyện theo HSK 1–6 và nhóm HSK 7–9 chung: 20/30/40/50 câu, thời gian 0/15/20/30/45/60 phút; chấm theo nhóm kỹ năng, không phải định dạng hoặc thang điểm thi chính thức.
+- Luyện nghe nhận biết thanh 1–4, nhắc lại với TTS; nhận diện giọng nói đối chiếu văn bản như 1.5, không đánh giá cao độ thực tế. Micro chỉ khi người dùng yêu cầu, không lưu bản ghi.
+- Tổng hợp kết quả tối đa 10 đề gần nhất, hoạt động 14 ngày, gợi ý ôn theo mục tiêu và kỹ năng thấp nhất có dữ liệu. Giữ khóa `hanlo-v1`, thêm lịch sử thanh điệu.
+- PWA cache version 1.6.0, tải lại tài nguyên khi cài worker, fallback ngoại tuyến và cải thiện bố cục màn hình nhỏ. Vẫn cần giọng Trung của thiết bị cho âm thanh, có thể cần mạng.
+- Kiểm thử: `node check.cjs`. Các bài học là tài liệu tự học bổ trợ, không phải toàn bộ giáo trình chính thức.

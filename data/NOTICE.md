@@ -48,3 +48,6 @@ Ngày 2026-12-17, chọn thêm 60 chữ từ cùng Hanzi Writer Data; chỉ chuy
 
 ### Bổ sung 1.6
 `strokes-v16-1.js` đến `strokes-v16-8.js`: 300 chữ bổ sung từ Hanzi Writer Data, Arphic Public License (hình nét và đường tâm chưa chỉnh sửa, cùng điều khoản trên). `lessons-v16.js` chứa bài mẫu và câu luyện tự soạn, từ khóa chọn theo nội dung đoạn đọc từ kho HSK/CVDICT, giữ ghi nhận CC BY-SA 4.0 đối với nghĩa trích xuất/chuyển thể. `practice-v16.js` chứa mục luyện ngữ pháp và nghe từ các ví dụ tự soạn.
+
+### Bổ sung 1.7
+`strokes-v17-1.js` đến `strokes-v17-12.js`: 400 chữ bổ sung từ cùng Hanzi Writer Data, Arphic Public License; giữ nguyên hình nét và đường tâm. Tổng kho 1.000 chữ. `lessons-v17.js`, `practice-v17.js`: bài cấu trúc, hội thoại, Pinyin, bản dịch và câu hỏi tự soạn; từ khóa tham khảo kho HSK/CVDICT, nghĩa trích xuất hoặc chuyển thể theo CC BY-SA 4.0. Các bài nghe có thể dùng lại văn bản bài đọc. Không phải tài liệu thi chính thức.

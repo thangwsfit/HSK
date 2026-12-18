@@ -1,4 +1,4 @@
-# Hán Lộ · HSK 3.0 (v1.4)
+# Hán Lộ · HSK 3.0 (v1.7)
 
 Website miễn phí học tiếng Trung bằng tiếng Việt, từ Pinyin đến HSK 7–9. Truy cập https://thangwsfit.github.io/HSK/ .
 
@@ -49,3 +49,12 @@ Dữ liệu mới: `data/lessons-hsk23.js` (35 bài tự soạn), `data/strokes-
 - Tổng hợp kết quả tối đa 10 đề gần nhất, hoạt động 14 ngày, gợi ý ôn theo mục tiêu và kỹ năng thấp nhất có dữ liệu. Giữ khóa `hanlo-v1`, thêm lịch sử thanh điệu.
 - PWA cache version 1.6.0, tải lại tài nguyên khi cài worker, fallback ngoại tuyến và cải thiện bố cục màn hình nhỏ. Vẫn cần giọng Trung của thiết bị cho âm thanh, có thể cần mạng.
 - Kiểm thử: `node check.cjs`. Các bài học là tài liệu tự học bổ trợ, không phải toàn bộ giáo trình chính thức.
+
+## Hán Lộ 1.7
+- 450 bài mẫu (ID 301–450 mới), 350 đoạn đọc, 180 chuyên đề ngữ pháp, 120 bài nghe, 1.000 chữ luyện theo nét và kho 11.000 mục từ giữ nguyên. Thêm 80 bài cấu trúc và 70 biến thể hội thoại (35 tình huống); bài đọc và bài nghe có thể dùng chung nội dung để luyện kỹ năng khác nhau. Dữ liệu tự soạn, không phải tài liệu thi chính thức.
+- Hội thoại phản xạ theo chặng, nghe mẫu, ẩn/hiện lời đáp, tự đánh giá, thu âm tối đa 30 giây trong RAM để nghe lại. Bản thu được xóa khi chuyển bài/chức năng, không gửi lên máy chủ. Nhận diện văn bản bằng dịch vụ trình duyệt vẫn là lựa chọn riêng, không chấm phát âm chuyên nghiệp.
+- Kho từ bổ sung ngữ cảnh bài học và 70 nhóm quan hệ từ gần/trái nghĩa có chọn lọc; không phải toàn bộ 11.000 từ đều có ví dụ hay từ liên quan. Nghĩa CVDICT có thể sai.
+- Lộ trình cá nhân cho phép chọn chặng bắt đầu và mục tiêu, ưu tiên câu sai/từ đến hạn/dịch/hội thoại, không tự hoàn thành bài đã bỏ qua. Dashboard năng lực theo đề luyện và tự đánh giá.
+- Đề luyện thích ứng tùy chọn dựa vào kỹ năng yếu ở cùng nhóm cấp, vẫn có chế độ tổng hợp; HSK 7–9 chung. Không đồng nhất với đề hoặc điểm thi chính thức.
+- PWA cache 1.7.0, precache toàn bộ 54 tài nguyên (xem sw.js), dữ liệu JS bất biến ưu tiên cache. Không đổi khóa localStorage hanlo-v1, không đổi các 300 bài cũ hay lịch chuyên đề trước đây.
+- Kiểm thử: node check.cjs và node check-sw.cjs (mô phỏng service worker). Tạo lại dữ liệu bài mới bằng node generate17.cjs từ grammar17.tsv và dialogs17.tsv, cùng kho từ hiện có.

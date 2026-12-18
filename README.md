@@ -190,3 +190,14 @@ Dữ liệu mới: `data/lessons-hsk23.js` (35 bài tự soạn), `data/strokes-
 - Đánh giá cuối khóa 30 câu gồm 6 Pinyin, 6 cấu trúc HSK 1, 6 cấu trúc HSK 2, 6 nghe HSK 3, 6 đọc HSK 3. Một phần câu được chọn từ học liệu luyện tập, không phải đề thi chính thức hay đánh giá độc lập. Có nút quay lại, đổi đáp án, xem lời giải sau khi nộp, điểm từng nhóm, lịch sử 20 lượt. Không chấm nói/viết và không lưu lượt chưa nộp khi tải lại.
 - Tổng kết khóa hiển thị ngày đã đánh dấu, bài gốc hoàn thành, kiểm tra tuần, nghe/đọc và kết quả đánh giá; liên kết ngày 180 và dashboard. Bảo toàn toàn bộ dữ liệu 3.3, thêm trường understand34 và final34 trong hanlo-v1. PWA 3.4.0; không dùng API trả phí.
 - Kiểm thử node check.cjs, node check-sw.cjs và node compare34.cjs /đường/dẫn/checkout-3.3. Học liệu tự soạn chưa được giáo viên HSK thẩm định độc lập.
+
+## Hán Lộ 3.5 — HSK 4 trung cấp
+
+- 50 chuyên đề ngữ pháp và bài giảng bổ trợ, mỗi chuyên đề có quy tắc, ví dụ, bản dịch, câu cần chỉnh sửa và giải thích.
+- 30 đoạn văn tự soạn với 30 câu nghe và 30 câu đọc khác nhau; hai kỹ năng dùng chung văn bản. TTS của thiết bị, không có API trả phí.
+- 10 hội thoại hai lượt theo tình huống, có bản dịch ẩn/hiện và nhiệm vụ phản xạ tự luyện.
+- Lộ trình 60 ngày tiếp nối 180 ngày: 10 chặng, mỗi chặng 5 bài + 1 ngày ôn.
+- Sổ lỗi theo lần làm gần nhất, tự rời danh sách khi trả lời đúng; trạng thái và chỉ số lưu trong `hanlo-v1.intermediate35`, đưa vào sao lưu JSON.
+- Không thay đổi 1.000 ID bài học và 1.000 câu hỏi, không sửa 150 bài chi tiết cũ. Chuyên đề mới có thứ tự độc lập 1–50.
+- Sửa câu chỉ đối chiếu mẫu (bỏ khoảng trắng, dấu câu); không đánh giá ngữ pháp tự do hoặc phát âm. Học liệu tự soạn chưa được đối chiếu đầy đủ với danh mục HSK 4 chính thức.
+- CSS cho màn hình nhỏ; kiểm thử tự động `node check.cjs`, `node compare35.cjs /path/to/3.4`, `node check-sw.cjs`. Kiểm thử Chromium tùy chọn: `node check-mobile35.cjs` (cần Chromium và Playwright); môi trường triển khai hiện không có binary Chromium chạy được.

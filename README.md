@@ -247,3 +247,14 @@ Dữ liệu mới: `data/lessons-hsk23.js` (35 bài tự soạn), `data/strokes-
 - Rà soát tự động cả kho và 18 đề, phát hiện 4 nhóm câu ví dụ trùng nguyên văn trong bài gốc, đã xem lại cặp nghĩa Việt; giữ ID vì mục đích bài có thể khác. Không tuyên bố kiểm định toàn bộ bản dịch hoặc chuẩn chính thức HSK.
 - Tối ưu việc render trang chủ (không dựng cả tổng quan cũ trừ khi mở), phân trang tìm kiếm, chỉ dựng ngữ cảnh từ khi mở chi tiết; PWA tải lại giao diện mới và tái sử dụng tài nguyên dữ liệu bất biến. Chưa đo benchmark tốc độ hoặc kiểm thử thiết bị di động thật.
 - Không sử dụng API trả phí. Kiểm thử: `node check.cjs`, `node check-sw.cjs`, `node compare39.cjs /path/to/3.8`.
+
+## Hán Lộ 4.0 — Học có hướng dẫn và luyện thích ứng
+
+- Giáo trình 180 ngày giữ nguyên thứ tự/ID của khóa 3.0–3.9: 150 ngày mới và 30 ngày ôn, với mục tiêu, ví dụ có Pinyin và dịch, lỗi thường gặp, từ vựng và kiểm tra. Có 480 lượt câu hỏi dựa trên học liệu hiện hữu và 30 kiểm tra Pinyin tự soạn; đáp án ngẫu nhiên, phản hồi tức thì, lưu điểm gần nhất/tốt nhất.
+- Chế độ luyện nói tự đánh dấu (không chấm âm học); chép câu so khớp chữ Hán sau khi chuẩn hóa khoảng trắng/dấu câu. Trả lời đúng tất cả và lưu mới tự đánh dấu ngày; không hủy ngày đã đánh dấu ở bản cũ.
+- Lịch ôn cho câu đã làm theo ID bài + kỹ năng: sai đến hạn ngay; đúng tăng khoảng cách 1, 2, 4, 7, 14, 30 ngày. Mỗi lượt tối đa 15 mục. Lịch ôn cũ HSK 1–9 vẫn độc lập, có lối mở.
+- Phòng phát âm 20 cặp âm/thanh điệu, hướng dẫn vị trí lưỡi/môi, mẫu giọng đọc hệ thống, nghe nhận diện ngẫu nhiên, thống kê; không nhận dạng âm học, không đảm bảo giọng máy có đủ biến điệu.
+- Trang chủ và trung tâm học tập liên kết các tính năng mới, bảng tiến độ ghi nhận kết quả 4.0, PWA 4.0 tái sử dụng tài nguyên dữ liệu 3.9, không API trả phí.
+- Giữ nguyên toàn bộ tệp data 3.9, 1.000 bài, 1.000 câu hỏi gốc, 18 đề 3.9, 11.000 mục từ, các route nội bộ và mọi trường storage cũ. Bổ sung `hanlo-v1.learning40`; backup cùng format 1 tương thích bản cũ.
+- Phạm vi: học liệu tham khảo, chưa kiểm định ngôn ngữ độc lập toàn bộ và không phải giáo trình/đề thi chính thức HSK 3.0. Giọng đọc cần thiết bị hỗ trợ tiếng Trung. Không đo/chấm phát âm tự động.
+- Kiểm thử: `node check.cjs`, `node check-sw.cjs`, `node compare40.cjs /path/to/3.9`, `node check-mobile40.cjs`.

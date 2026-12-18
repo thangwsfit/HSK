@@ -274,3 +274,13 @@ Dữ liệu mới: `data/lessons-hsk23.js` (35 bài tự soạn), `data/strokes-
 - Lưu nháp khi rời ô nhập hoặc bấm lưu; lịch sử gồm lượt làm, điểm gần nhất, tốt nhất chưa xem mẫu, đánh dấu có hỗ trợ. Mở mẫu trước khi kiểm tra không nâng điểm tốt nhất độc lập; bộ lọc câu chưa kiểm tra và cần luyện lại.
 - Giữ nguyên toàn bộ dữ liệu cũ 4.1; thêm `hanlo-v1.learning42`, không sửa ID cũ và tương thích sao lưu format 1. Trang chủ, dashboard, điều hướng và kiểm tra học liệu liên kết tính năng mới. Worker 4.2 tái sử dụng tệp data cũ và tải tệp mới.
 - Kiểm thử: `node check.cjs`, `node compare42.cjs /path/to/4.1`, `node check-sw.cjs`. Cần kiểm tra thêm giao diện/giọng đọc thực tế và thẩm định độc lập học liệu; mức HSK là phân loại thực hành tham khảo.
+
+## Hán Lộ 4.3 — Sửa lỗi, tối ưu và dọn dẹp giao diện
+
+- HTML chỉ còn khung giao diện và tham chiếu tài nguyên; CSS chuẩn nằm ở `assets/app-v43.css`, JavaScript ở `assets/app-v43.js`, học liệu nền đã chuyển nguyên nội dung sang `data/lessons-base.js`. Không cần build hoặc backend. Các tệp mã nguồn theo phiên bản trước được giữ làm lịch sử, không được tải vào trình duyệt.
+- Một bộ dựng trang chủ thay cho chuỗi chèn lại HTML của 3.9–4.2. Menu nhóm chức năng; nút Tìm nhanh và Ctrl/Cmd+K tìm tên chức năng, số hoặc tên của 1.000 bài, tiếng Việt có/không dấu. Bảng tiến độ gộp thống kê luyện tập. Cấp độ tự động bám theo ngày học thực tế; tiếp tục giáo trình theo cấp đang tập trung.
+- Hàng đợi ôn tách rõ câu hỏi, thẻ đến hạn, câu chép/dịch cần luyện lại và bài theo cấp. Đây là các nhóm độc lập có thể chứa học liệu liên quan; không cộng các nhóm thành số người học hay số bài riêng biệt.
+- Từ điển lưu bộ đệm chuẩn hóa mục từ bất biến; khớp nghĩa chính xác đứng trước khớp tiền tố. Route dùng cùng danh mục và bảng renderer được tái sử dụng. Lưu bản nháp ngay khi nhập, bỏ cập nhật chỉ số header không cần thiết, giữ dấu đã mở mẫu qua tải lại và chuyển bộ lọc.
+- Không đổi khóa localStorage `hanlo-v1`, ID bài, câu hỏi, từ vựng, học liệu hoặc URL cũ. Trường tùy chọn `learning42.records[*].revealed` chỉ lưu trạng thái mở mẫu của lượt chưa chấm. Backup format 1 vẫn tương thích.
+- PWA 4.3 cache tệp giao diện có tên phiên bản và học liệu nền, tái sử dụng các data script 4.2 bất biến. Không dùng API trả phí.
+- Kiểm thử: `node check.cjs`, `node compare43.cjs /path/to/4.2`, `node check-sw.cjs`, `node --check assets/app-v43.js`. Kiểm thử JavaScript và worker mô phỏng không thay cho xác minh trực quan bằng trình duyệt và thiết bị thật.

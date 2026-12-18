@@ -1,12 +1,10 @@
 const fs=require('fs'),vm=require('vm'),assert=require('assert');
 let html=fs.readFileSync(__dirname+'/index.html','utf8');
-let scripts=[...html.matchAll(/<script>([\s\S]*?)<\/script>/g)].map(x=>x[1]);
 const elements=new Map(),make=()=>({innerHTML:'',insertAdjacentHTML(pos,s){this.innerHTML+=s},textContent:'',value:'',classList:{add(){},remove(){},toggle(){},contains(){return false}},style:{},dataset:{},addEventListener(){},setAttribute(){},removeAttribute(){},getContext(){return {}},onclick:null,onchange:null});
 const document={getElementById:id=>elements.get(id)||elements.set(id,make()).get(id),querySelectorAll:()=>[],querySelector:()=>make(),addEventListener(){},createElement:()=>make()};
 const data={};const localStorage={getItem:k=>data[k]||null,setItem:(k,v)=>data[k]=v};
 const ctx=vm.createContext({document,window:{addEventListener(){},scrollTo(){}},localStorage,location:{hash:"",replace(){}},console,Date,Intl,Math,JSON,setTimeout:()=>0,clearTimeout:()=>{},setInterval:()=>0,clearInterval:()=>{},confirm:()=>true});
-for(let m of html.matchAll(/<script src="([^"]+)"><\/script>/g))vm.runInContext(fs.readFileSync(__dirname+"/"+m[1],"utf8"),ctx);
-for(let s of scripts)vm.runInContext(s,ctx);
+for(let m of html.matchAll(/<script(?: src="([^"]+)")?>([\s\S]*?)<\/script>/g))vm.runInContext(m[1]?fs.readFileSync(__dirname+"/"+m[1],"utf8"):m[2],ctx);
 const run=x=>vm.runInContext(x,ctx);
 assert.equal(run("lessons.length"),1000);assert(run("allWords.length")>430);
 assert(run("byId('main').innerHTML.includes('Tiếp tục học')"));
@@ -504,7 +502,7 @@ run("advanceWeek31()");assert(run("state.week31[1].attempts===1"));
 run("view='coach31';render()");assert(run("weakLessons31().some(x=>x[0]===1)&&byId('main').innerHTML.includes('Ôn tập cá nhân hóa')"));
 run("view='week31';startWeek31();while(!weekRun31.finished){answerWeek31(weekRun31.qs[weekRun31.i].correct);advanceWeek31()}");
 assert(run("state.week31[1].score===weekRun31.qs.length&&state.week31[1].best===weekRun31.qs.length&&state.week31[1].attempts===2&&state.week31[1].wrong.length===0"));
-assert(run("Object.keys(cleanWeek31({27:state.week31[1],1:{...state.week31[1],score:99}})).length===0&&decodeBackup30(JSON.stringify(backupEnvelope30())).week31[1].attempts===2&&decodeBackup30(JSON.stringify({done:[1,2],saved:[],days:[]})).week31&&backupEnvelope30().version==='4.2'"));
+assert(run("Object.keys(cleanWeek31({27:state.week31[1],1:{...state.week31[1],score:99}})).length===0&&decodeBackup30(JSON.stringify(backupEnvelope30())).week31[1].attempts===2&&decodeBackup30(JSON.stringify({done:[1,2],saved:[],days:[]})).week31&&backupEnvelope30().version==='4.3'"));
 run("scheduleQuestion27(questions27[0],false);scheduleQuestion27(questions27[1],true)");
 assert(run("priority31().some(q=>q.id===questions27[0].id)&&!priority31().some(q=>q.id===questions27[1].id)"));
 run("startCoach31()");assert(run("qRun27.qs.some(q=>q.id===questions27[0].id)&&qRun27.qs.length<=10"));
@@ -662,7 +660,7 @@ run("view='legacy39';render()");assert(run("byId('main').innerHTML.includes('Phi
 console.log('PASS 3.8: 120 advanced cloze lessons, 80 paired passages, 50 dialogs, full 180 days with 160 writing tasks, 60-question assessment, HSK 1–9 review, backup and dashboard.');
 // 3.9 regression tests, including preserved source data and new exam draft sanitation.
 assert(run("tracks39.reduce((n,t)=>n+t.total,0)===630&&grammarCatalog39.length===1490&&new Set(grammarCatalog39.map(r=>r.id)).size===1490"));
-run("view='home';render()");assert(run("byId('main').innerHTML.includes('Phiên bản 4.2')&&byId('main').innerHTML.includes('Tiếp tục học')&&byId('main').innerHTML.includes('Việc nên làm tiếp')&&!byId('main').innerHTML.includes('Toàn bộ chức năng và tổng quan phiên bản trước')"));
+run("view='home';render()");assert(run("byId('main').innerHTML.includes('Phiên bản 4.3')&&byId('main').innerHTML.includes('Tiếp tục học')&&byId('main').innerHTML.includes('Việc nên làm tiếp')&&!byId('main').innerHTML.includes('Toàn bộ chức năng và tổng quan phiên bản trước')"));
 run("view='hub39';render()");assert(run("byId('main').innerHTML.includes('Trung tâm học tập')&&byId('main').innerHTML.includes('120 chuyên đề HSK 7–9')&&byId('main').innerHTML.includes('180 ngày')"));
 assert(run("cleanStudy39({focus:10}).focus===-1&&cleanStudy39({focus:8}).focus===8"));
 run("state.study39.focus=6;view='dashboard39';render()");assert(run("byId('main').innerHTML.includes('Mục tiêu hiện tại')&&byId('main').innerHTML.includes('Lịch sử đề 3.9')&&byId('main').innerHTML.includes('/630')"));
@@ -695,7 +693,7 @@ run("view='guided40';startGuided40();while(!session40.finished){answer40('day',s
 assert(run("state.course30.includes(1)&&state.learning40.results[1].best===3&&state.learning40.results[1].attempts===2&&state.learning40.results[1].say&&state.learning40.results[1].write"));
 run("view='sounds40';selectSound40(20);soundTarget40=1;answerSound40(1);answerSound40(0)");assert(run("state.learning40.sounds[20].correct===1&&state.learning40.sounds[20].total===1&&byId('main').innerHTML.includes('lǜ')"));
 assert(run("decodeBackup30(JSON.stringify(backupEnvelope30())).learning40.results[1].best===3&&cleanLearning40({day:999,results:{999:{date:dateKey()}},reviews:{'1:fake':{due:dateKey(),box:2,attempts:1}}}).day===1"));
-run("view='home';render()");assert(run("byId('main').innerHTML.includes('Phiên bản 4.2')&&byId('main').innerHTML.includes('Học có hướng dẫn')"));
+run("view='home';render()");assert(run("byId('main').innerHTML.includes('Phiên bản 4.3')&&byId('main').innerHTML.includes('Học có hướng dẫn')"));
 console.log('PASS 4.0: 180 guided days, 30 Pinyin checks, 20 sound contrasts, answer locks, SRS scheduling, score and legacy progress, writing, backup, migration and routes.');
 // 4.1 vocabulary recall and contextual conversation
 assert(run("audit41().bad.length===0&&audit41().bankMissing===0&&audit41().dialogues===24&&audit41().questions===48"));
@@ -715,7 +713,7 @@ run("dialogMode41='read';startDialog41();answerDialog41(0);advanceDialog41();ans
 assert(run("state.learning41.dialogues[9].score===2&&state.learning41.dialogues[9].best===2&&state.learning41.dialogues[9].attempts===2"));
 assert(run("decodeBackup30(JSON.stringify(backupEnvelope30())).learning41.dialogues[9].score===2&&decodeBackup30(JSON.stringify(backupEnvelope30())).learning41.cards[firstCard41].box===1"));
 assert(run("Object.keys(cleanLearning41({cards:{11001:{box:0,due:dateKey(),date:dateKey(),total:1,correct:1,last:true}},dialogues:{25:state.learning41.dialogues[9]}}).cards).length===0"));
-run("view='home';render()");assert(run("byId('main').innerHTML.includes('Phiên bản 4.2')&&byId('main').innerHTML.includes('Thực hành theo tình huống')&&byId('main').innerHTML.includes('Học có hướng dẫn')"));
+run("view='home';render()");assert(run("byId('main').innerHTML.includes('Phiên bản 4.3')&&byId('main').innerHTML.includes('Thực hành theo tình huống')&&byId('main').innerHTML.includes('Học có hướng dẫn')"));
 console.log('PASS 4.1: 24 contextual conversations, 48 questions, all bank fields, flashcard reveal/ratings, filters, due scheduling, listening/reading result locks, best scores and backup.');
 run("view='dialog41';dialogMode41='listen';startDialog41();dialogRun41.assisted=true;answerDialog41(0);advanceDialog41();answerDialog41(0);advanceDialog41()");assert(run("state.learning41.dialogues[9].mode==='read'"));
 // 4.2 writing and dictation: stable IDs, independent mode records, edit alignment.
@@ -735,6 +733,27 @@ run("selectLab42('scope','wrong')");assert(run("pool42().length===1&&pool42()[0]
 run("selectLab42('scope','all');selectLab42('level','9');selectLab42('id','w36');byId('draft42').value='长远';saveDraft42()");
 assert(run("pool42().length===4&&record42().draft==='长远'&&decodeBackup30(JSON.stringify(backupEnvelope30())).learning42.records['write:w36'].draft==='长远'"));
 assert(run("Object.keys(cleanLearning42({records:{'bad:w1':{draft:'a'},'listen:w37':{draft:'b'}}}).records).length===0"));
-run("view='home';render()");assert(run("byId('main').innerHTML.includes('Phiên bản 4.2')&&byId('main').innerHTML.includes('Luyện chép và dịch · 4.2')"));
+run("view='home';render()");assert(run("byId('main').innerHTML.includes('Phiên bản 4.3')&&byId('main').innerHTML.includes('Luyện chép và dịch')"));
 console.log('PASS 4.2: 84 stable prompts, 36 original sentences, 9 levels, normalized edit-distance scoring, locks, separate drafts and modes, assisted scoring, review filters and backup.');
 assert(run("diff42('甲'.repeat(300),'甲'.repeat(299)+'乙').score===99"));
+// 4.3 regression: search, focus, exact ranking, draft autosave and pending assistance.
+assert(run("find43('phat am').routes.some(x=>x.route==='sounds40')&&find43('bai 100').items.some(x=>x.id===100)&&find43('1000').items.some(x=>x.id===1000)&&find43('khong-tim-thay-xyz').routes.length===0"));
+assert(run("catalogue43.every(x=>Object.hasOwn(routeTitles43,x.route))&&new Set(catalogue43.map(x=>x.route)).size===catalogue43.length"));
+run("view='find43';render();findQuery43='nghe';findResults43()");assert(run("byId('find-results43').innerHTML.includes('Luyện nghe')&&byId('find-status43').textContent.includes('chức năng')"));
+assert(run("rankWord39({hanzi:'甲',meaning:'xin chào',py:'jia',search:'xin chao'},'xin chao','xinchao')===1&&rankWord39({hanzi:'乙',meaning:'khác',py:'xinchaoabc',search:'khac'},'xin chao','xinchao')===2"));
+run("state.learning42=cleanLearning42(null);view='lab42';render();byId('draft42').oninput({target:{value:'你好'}})");
+assert(run("JSON.parse(localStorage.getItem('hanlo-v1')).learning42.records['listen:w1'].draft==='你好'"));
+run("byId('draft42').value='你好';showAnswer42();state.learning42=cleanLearning42(JSON.parse(localStorage.getItem('hanlo-v1')).learning42);show42=false;locked42=false;result42=null;renderLab42()");
+assert(run("show42&&record42().revealed&&byId('main').innerHTML.includes('Đã mở đáp án')"));
+run("byId('draft42').value=samplesById42.get('w1').zh;checkLab42()");
+assert(run("record42().assisted&&record42().best===null&&!record42().revealed"));
+run("state.study39.focus=2;view='home';render()");
+assert(run("course30[guidedDay43(2)-1].level===2&&byId('main').innerHTML.includes('Phiên bản 4.3')&&byId('main').innerHTML.includes('openGuided40('+guidedDay43(2)+')')"));
+run("openDueCards43()");assert(run("state.learning41.band==='all'&&state.learning41.scope==='due'&&cardsRun41===null"));
+assert(run("reviewPlan43().every(x=>x.count>0)"));
+assert(html.includes('assets/app-v43.css')&&precache.includes('assets/app-v43.css')&&!html.includes('<style>'));
+console.log('PASS 4.3: shared catalogue, accent-insensitive feature/lesson search, exact dictionary ordering, draft autosave, assistance across reload, level-aware resume, due-card shortcut and canonical assets.');
+assert(run("Object.keys(routeTitles43).length===Object.keys(routeRenderers43).length&&Object.keys(routeTitles43).every(k=>typeof routeRenderers43[k]==='function')"));
+assert(run("find43('bai 100').items.length===1&&find43('hsk 3').items.every(x=>x.level===3)"));
+run("view='dashboard39';render()");
+assert(run("byId('main').innerHTML.includes('Tiến độ thực hành')&&!byId('main').innerHTML.includes('Thực hành theo tình huống · 4.1')&&!byId('main').innerHTML.includes('Luyện chép và dịch · 4.2')"));

@@ -78,3 +78,6 @@ Ngày 2026-12-17, chọn thêm 60 chữ từ cùng Hanzi Writer Data; chỉ chuy
 
 ### Bổ sung 2.6
 `lessons-v26.js`: 50 bài tự soạn, gồm quy tắc, ví dụ, Pinyin, nghĩa, kiểm tra nhanh và bài luyện. Phân chặng sư phạm, không phải giáo trình/đề thi chính thức. Khóa nhập môn, luyện nghe, phản xạ và kiểm tra định kỳ tái sử dụng bài học có sẵn hoặc nội dung tình huống mới tự soạn. TTS thiết bị không phải giọng thu âm.
+
+### Bổ sung 2.7
+`lessons-v27.js`: 100 bài tự soạn, 90 câu tiếng Trung có cụm ghép, 10 bài Pinyin. Ngân hàng 200 câu tái sử dụng câu hỏi kiểm tra bài và nghĩa từ vựng mới. Phân chặng và điểm tự luyện không phải chuẩn đề thi chính thức; viết mở và phát âm tự đối chiếu.

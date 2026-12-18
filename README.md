@@ -127,3 +127,12 @@ Dữ liệu mới: `data/lessons-hsk23.js` (35 bài tự soạn), `data/strokes-
 - 26 tuần và 6 tháng kiểm tra theo lịch 180 buổi 2.5 (tối đa 8/12 câu mỗi kỳ, tùy số bài); tái sử dụng câu kiến thức và từ vựng của các bài trong kỳ. Lưu lần gần nhất, giải thích và ghi lỗi vào sổ sai cũ. Dashboard hiển thị tiến độ nhập môn, phản xạ và kiểm tra định kỳ.
 - Lịch cũ (gồm 180 buổi 2.5) không phân bổ lại để bảo toàn tiến độ cũ; 50 bài mới có trong lộ trình theo cấp. Giữ ID 1–550, 11.000 mục từ, khóa hanlo-v1; thêm check26 và reflex26.
 - PWA 2.6.0, không dùng API trả phí. Kiểm thử node check.cjs và node check-sw.cjs.
+
+## Hán Lộ 2.7
+- 700 bài học: 100 ID 601–700 (10 mỗi chặng Pinyin/HSK 1–9), 575 đoạn ngắn trong kho đọc bài học. Tài liệu tự soạn, phân cấp sư phạm.
+- Pinyin 30 buổi: 20 bài nền tảng và 10 bài mới, nghe ba tốc độ, hướng dẫn luyện và tự đánh dấu buổi, không chấm phát âm.
+- Ngân hàng 200 câu (20/cấp: 10 câu kiểm tra cấu trúc/vận dụng và 10 câu từ vựng từ bài mới), tối đa 10 câu/lượt. Lựa chọn ngẫu nhiên, giải thích, liên kết tới bài gốc, ôn ngắt quãng 1/3/7/14/30/60 ngày khi đúng; sai hẹn hôm nay. Ưu tiên đến hạn trước câu mới; lưu thống kê theo câu và ghi lỗi vào sổ cũ.
+- 90 câu ghép cụm và bài viết mở, cùng câu mẫu/Pinyin/nghĩa; lưu bản nháp và tự đánh giá, ghép câu chấm độ khớp mẫu nên có thể bỏ sót cách diễn đạt đúng khác.
+- Sổ tay mới theo ID bài, ghi từ vựng/ ngữ pháp, tìm kiếm và đánh dấu sao. Dashboard thống kê tỷ lệ đúng theo cấp, số câu sai gần nhất và đến hạn; không quy đổi điểm thi.
+- Giữ nguyên ID 1–600, 1.000 chữ luyện nét, 11.000 mục từ, toàn bộ lịch 180 buổi cũ và khóa hanlo-v1. Thêm question27, pinyin27, writing27, notebook27. Bài mới nằm trong lộ trình theo cấp.
+- PWA 2.7.0, không sử dụng API trả phí. Kiểm thử node check.cjs và node check-sw.cjs.

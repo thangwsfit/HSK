@@ -224,3 +224,14 @@ Dữ liệu mới: `data/lessons-hsk23.js` (35 bài tự soạn), `data/strokes-
 - Giữ nguyên 1.000 bài học, 1.000 câu hỏi, ID, kho từ và toàn bộ trạng thái v3.6; bổ sung ba khóa trong `hanlo-v1`: `intermediate37`, `exam37`, `writing37`; hỗ trợ xuất/nhập backup. PWA cập nhật cache mới, tái sử dụng dữ liệu không đổi.
 - Không API trả phí; nghe bằng giọng hệ thống nếu có. Nội dung tự soạn bổ trợ, không tuyên bố bao phủ chính thức toàn bộ HSK 6; chưa kiểm thử thiết bị di động thật.
 - Kiểm thử: `node check.cjs`, `node check-sw.cjs`, `node compare37.cjs /path/to/3.6`.
+
+## Hán Lộ 3.8 — HSK 7–9 nâng cao
+
+- Lộ trình bổ trợ 180 ngày, 15 chặng × 12 ngày: 120 ngày học chuyên đề (40 nội dung mỗi nhóm HSK 7, 8, 9 theo phân nhóm sư phạm của Hán Lộ, không phải phân cấp chính thức), 45 ngày thực hành và 15 ngày ôn.
+- 120 cấu trúc hoặc cụm diễn đạt học thuật, quy tắc sử dụng, ví dụ tiếng Trung và dịch Việt, điền từ khớp đáp án, nghe mẫu, tự vận dụng. 80 đoạn văn tự soạn dùng cho 80 bài nghe và 80 bài đọc, câu hỏi khác nhau; 50 hội thoại hai lượt với lời gợi ý phản xạ.
+- 100 bài dịch trên 50 văn bản (Việt–Trung và Trung–Việt) và 60 đề nghị luận 250–400 chữ Hán, có dẫn liệu, gợi ý dàn ý, tiêu chí tự rà soát; lưu nháp riêng từng bài và đánh dấu đã tự đối chiếu. Không chấm bài viết mở tự động.
+- Đánh giá cuối khóa HSK 6 gồm 60 câu lấy từ 3.7 (20 ngữ pháp, 20 nghe, 20 đọc), xáo trộn phương án, lưu tối đa 20 kết quả, đối chiếu và ôn lại bài liên quan. Không phải đề thi chính thức; không chấm nói/viết; lượt chưa nộp không lưu qua tải lại.
+- Ôn tập liên cấp HSK 1–9 dựa vào bản ghi của các mô-đun bổ trợ, lỗi gần nhất và hạn ôn; hỗ trợ lọc theo cấp độ. Không thay đổi cơ chế cũ.
+- Giữ nguyên 1.000 bài học, 1.000 câu hỏi, ID, mọi dữ liệu 3.7; thêm `hanlo-v1.intermediate38`, `hanlo-v1.exam38`, `hanlo-v1.writing38`, tương thích sao lưu/khôi phục. PWA cập nhật bộ nhớ và tái sử dụng tài nguyên cũ không đổi.
+- Sử dụng giọng đọc hệ thống nếu có, không API trả phí; không tuyên bố đây là giáo trình hoặc đề HSK 7–9 chính thức. Học liệu tự soạn chưa có kiểm định độc lập của giáo viên bản ngữ.
+- Kiểm thử: `node check.cjs`, `node check-sw.cjs`, `node compare38.cjs /path/to/3.7`.

@@ -54,3 +54,6 @@ Ngày 2026-12-17, chọn thêm 60 chữ từ cùng Hanzi Writer Data; chỉ chuy
 
 ### Bổ sung 1.8
 `placement-v18.js` gồm 48 câu hỏi sàng lọc tự soạn, phương án, giải thích và phân chặng tham khảo; không lấy đề thi chính thức hoặc quy đổi sang điểm chứng chỉ.
+
+### Bổ sung 1.9
+`interactive-v19.js` chứa 117 bài tập ghép câu, sửa lỗi, từ vựng trong ngữ cảnh và giải thích tiếng Việt tự soạn; không sao chép đề thi chính thức. Có thể có cách diễn đạt đúng khác ngoài mẫu chấm của ứng dụng.

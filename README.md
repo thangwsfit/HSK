@@ -1,4 +1,4 @@
-# Hán Lộ · HSK 3.0 (v1.8)
+# Hán Lộ · HSK 3.0 (v1.9)
 
 Website miễn phí học tiếng Trung bằng tiếng Việt, từ Pinyin đến HSK 7–9. Truy cập https://thangwsfit.github.io/HSK/ .
 
@@ -67,3 +67,11 @@ Dữ liệu mới: `data/lessons-hsk23.js` (35 bài tự soạn), `data/strokes-
 - Đề luyện đang làm lưu câu hỏi, lựa chọn, vị trí và hạn nộp vào localStorage; tải lại vẫn có thể tiếp tục. Hạn giờ không tạm dừng khi rời trang; khi trở lại đề quá hạn tự nộp. Hoàn thành hoặc hủy sẽ xóa bản nháp đề, không xóa lịch sử.
 - Khóa localStorage vẫn là hanlo-v1. PWA cache 1.8.0, thêm dữ liệu xếp lớp ngoại tuyến. Không dùng API trả phí.
 - Kiểm thử: node check.cjs và node check-sw.cjs. Bộ câu xếp lớp trong placement18.tsv và data/placement-v18.js.
+
+## Hán Lộ 1.9
+- Thêm 117 bài tập tương tác tự soạn, 13 bài mỗi chặng HSK 1–9: 45 ghép cụm từ thành câu, 45 chọn câu sửa lỗi và 27 chọn từ trong ngữ cảnh. Giữ nguyên 450 bài mẫu và ID 1–450; các bài tập có ID độc lập.
+- Ghép câu bằng nút có thể điều khiển bằng chuột, chạm hoặc bàn phím, trả cụm về khay, xóa rồi thử lại; chấm theo các mẫu đã khai báo, giải thích bằng tiếng Việt và nghe câu mẫu qua TTS. Cách diễn đạt đúng khác có thể không được máy chấp nhận; không coi kết quả là đánh giá ngữ pháp rộng.
+- Lọc bài tập theo cấp, dạng và trạng thái; mỗi lượt tối đa 10 bài. Bài tập có lịch ôn 1/3/7/14/30 ngày hoặc ngay hôm nay nếu chưa đạt; đáp án đã kiểm tra được lưu. Chọn câu sửa lỗi hoặc từ sai cũng ghi vào sổ lỗi hiện có. Có liên kết từ bài học, lộ trình, ngữ pháp, tổng quan và dashboard.
+- Từ khó của tôi: từ trong bài từng quên (lapses > 0) hoặc mục kho HSK ở hộp 0. Ưu tiên từ đến hạn, có phát âm, Pinyin, nghĩa, liên kết bài gốc hoặc kho tra cứu; hiển thị tối đa 60 mục đầu theo bộ lọc. Hộp 0 có thể là từ mới, không nhất thiết đã làm sai.
+- Tiến độ mới lưu trong trường exercise19 thuộc khóa hanlo-v1. Không dùng API trả phí. PWA cache 1.9.0, thêm data/interactive-v19.js. Dữ liệu gốc mới: sentence19.tsv, repair19.tsv, contrast19.tsv.
+- Kiểm thử: node check.cjs, node check-sw.cjs. Học liệu tự soạn, không phải câu hỏi hay đề thi chính thức.

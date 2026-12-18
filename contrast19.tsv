@@ -1,0 +1,28 @@
+# level|prompt|correct|wrong 1|wrong 2|vi|explain
+1|我___一支笔。 Tôi có một cây bút.|有|是|在|Tôi có một cây bút.|有 chỉ sở hữu; 是 chỉ đồng nhất; 在 chỉ vị trí.
+1|他___学校。 Anh ấy ở trường.|在|是|叫|Anh ấy ở trường.|在 + nơi chốn; 是 không biểu thị vị trí.
+1|我___喜欢咖啡。 Tôi cũng thích cà phê.|也|很|都|Tôi cũng thích cà phê.|也 là “cũng”, 很 là “rất”, 都 là “đều”.
+2|他___会游泳了。 Anh ấy đã biết bơi rồi.|已经|正在|一起|Anh ấy đã biết bơi rồi.|已经 chỉ việc đã đạt; 正在 chỉ tiến hành; 一起 là cùng nhau.
+2|我___北京。 Tôi từng đi Bắc Kinh.|去过|去向|去掉|Tôi từng đi Bắc Kinh.|过 biểu thị trải nghiệm; 正在 đang, 要 dự định/sắp.
+2|他___坐地铁上班。 Anh ấy thường đi làm bằng tàu điện.|经常|一起|马上|Anh ấy thường đi làm bằng tàu điện.|经常 là thường xuyên; 马上 là ngay lập tức.
+3|这次___很宝贵，我学到了很多。 (trải nghiệm)|经历|经理|经常|Trải nghiệm này rất quý, tôi học được nhiều.|经历 có thể là danh từ “trải nghiệm”; 经理 là quản lý.
+3|我___他已经到家了。 Tôi cho rằng anh ấy đã về nhà.|以为|因为|为了|Tôi cho rằng anh ấy đã về nhà.|以为 nêu điều mình nghĩ, thường có thể khác thực tế; 因为 chỉ nguyên nhân.
+3|请___你明天是否有空。 Hãy xác nhận ngày mai bạn có rảnh không.|确认|认为|承认|Hãy xác nhận ngày mai bạn có rảnh không.|确认 là xác minh/xác nhận; 认为 là cho rằng; 承认 là thừa nhận.
+4|这种办法能够___工作效率。|提高|扩大|减少|Cách này có thể nâng cao hiệu suất làm việc.|提高 kết hợp tự nhiên với 效率; 增加 thường đi với số lượng.
+4|他___了同事的建议，修改了计划。|采纳|反驳|拒绝|Anh ấy tiếp thu đề xuất của đồng nghiệp và sửa kế hoạch.|采纳 thường dùng cho ý kiến, kiến nghị.
+4|因为临时有事，会议不得不___。|推迟|推广|推荐|Vì có việc đột xuất, cuộc họp phải hoãn.|推迟 là dời thời gian; 推广 là phổ biến; 推荐 là giới thiệu.
+5|医生建议适当运动以___压力。|缓解|增添|扩大|Bác sĩ khuyên vận động thích hợp để giảm áp lực.|缓解 thường kết hợp với 压力; 扩大 là mở rộng.
+5|应当___潜在风险，不能忽视它。|评估|评比|评选|Cần đánh giá rủi ro tiềm tàng, không được bỏ qua.|评估 là đánh giá định lượng/định tính; 评选 là bình chọn.
+5|为了保证结果可靠，研究人员___了原始数据。|核对|核算|核发|Để bảo đảm kết quả đáng tin, người nghiên cứu đối chiếu dữ liệu gốc.|核对 là kiểm tra đối chiếu; 核发 là xét và cấp.
+6|在作决定以前，必须___利弊。|权衡|维护|分配|Trước khi quyết định phải cân nhắc lợi hại.|权衡利弊 là kết hợp thường gặp.
+6|这个例子只能用来___观点，不能证明普遍规律。|说明|否认|批准|Ví dụ này chỉ minh họa quan điểm, không thể chứng minh quy luật phổ quát.|说明 có thể minh họa, khác chứng minh đầy đủ.
+6|现有证据还不足以___这一假设。|证实|证件|证书|Bằng chứng hiện tại chưa đủ xác thực giả thuyết.|证实 là xác thực; 证件 và 证书 là danh từ.
+7|证据存在矛盾，因此结论仍有待___。|商榷|商贸|商家|Bằng chứng mâu thuẫn nên kết luận còn cần bàn bạc.|有待商榷 là cách nói còn cần thảo luận.
+7|新的规则旨在___垄断行为。|遏制|抑郁|仰制|Quy định mới nhằm kiềm chế hành vi độc quyền.|遏制 là ngăn chặn/kiềm chế; 抑郁 là trầm uất.
+7|为避免职责重叠，需要___各部门的权限。|厘清|混淆|清洁|Để tránh chồng chéo, cần làm rõ quyền hạn các bộ phận.|厘清 thường dùng cho ranh giới, quan hệ, trách nhiệm; 清洁 là vệ sinh.
+8|不能因个别案例而___所有情形。|概括|慨叹|概论|Không thể vì trường hợp riêng mà khái quát mọi tình huống.|概括 là khái quát; 概论 là tổng luận; 慨叹 cảm thán.
+8|短期收益可能___长期成本。|掩盖|揭示|弥补|Lợi ích ngắn hạn có thể che khuất chi phí dài hạn.|掩盖 có thể che lấp vấn đề; 掩饰 thiên về giấu ý định/cảm xúc.
+8|研究者___了不同样本之间的差异。|辨析|辩驳|辩护|Người nghiên cứu phân tích và phân biệt khác biệt giữa các mẫu.|辨析 là phân biệt và phân tích; 辩护 biện hộ.
+9|该论证的___在于它将相关性当成了因果性。|漏洞|窟窿|孔洞|Lỗ hổng lập luận là coi tương quan là nhân quả.|漏洞 dùng nghĩa bóng chỉ thiếu sót trong lập luận, hệ thống.
+9|该措施能否奏效仍取决于制度___。 (ràng buộc)|约束|倡议|束手|Biện pháp có hiệu quả hay không còn phụ thuộc ràng buộc thể chế.|约束 là ràng buộc; 束手 là bó tay.
+9|作者强调不能以单一指标___复杂的社会价值。|简化|简洁|简历|Tác giả nhấn mạnh không được đơn giản hóa giá trị xã hội phức tạp bằng một chỉ số.|简化 là làm đơn giản; 简洁 là súc tích; 简历 là sơ yếu lý lịch.

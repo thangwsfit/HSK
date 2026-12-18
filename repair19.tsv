@@ -1,0 +1,46 @@
+# level|incorrect sentence|correct sentence|wrong alternative 1|wrong alternative 2|vi|explain
+1|我是很学生。|我是学生。|我学生是。|是我很学生。|Tôi là học sinh.|是 đi trực tiếp với danh từ; 很 không đặt trước danh từ 学生.
+1|你叫什么名子？|你叫什么名字？|你什么叫名字？|你叫名字什么？|Bạn tên gì?|名字 nghĩa là tên; 字 không phải 子.
+1|我有不钱。|我没有钱。|我不有钱。|我钱没有不。|Tôi không có tiền.|Phủ định của 有 là 没有.
+1|我在哪儿住吗？|我在哪儿住？|我哪儿在住吗？|我住吗在哪儿？|Tôi sống ở đâu?|Câu hỏi dùng từ nghi vấn 哪儿 thường không dùng thêm 吗.
+1|她去昨天学校。|她昨天去学校。|她去学校昨天了去。|昨天她学校去在。|Hôm qua cô ấy đi học.|Trạng ngữ thời gian thường đứng trước động từ.
+2|他比我很高。|他比我高。|他很比我高。|他高比我很。|Anh ấy cao hơn tôi.|Câu so sánh với 比 không dùng 很 trước tính từ ở mẫu này.
+2|我昨天不去商店。|我昨天没去商店。|我没昨天商店去。|昨天我去不商店。|Hôm qua tôi đã không đi cửa hàng.|没 phủ định hành động đã không xảy ra trong quá khứ.
+2|我买了三书。|我买了三本书。|我买了三条书。|我买了书三张。|Tôi mua ba quyển sách.|本 là lượng từ thông dụng của sách.
+2|她在正在做饭。|她正在做饭。|她做正在饭。|她饭在做正在。|Cô ấy đang nấu cơm.|正在 biểu thị tiến hành; không cần 在 lặp thêm.
+2|请我给一杯茶。|请给我一杯茶。|请一杯茶给我请。|请给茶我一杯了。|Vui lòng cho tôi một ly trà.|Trật tự 给 + người nhận + vật.
+3|我把看完了书。|我把书看完了。|我把书了看完。|我把完书看了。|Tôi đã đọc xong sách.|把 + đối tượng + động từ + bổ ngữ.
+3|他跑得很快了地。|他跑得很快。|他得跑很快。|他跑地很快得。|Anh ấy chạy rất nhanh.|得 nối động từ và bổ ngữ mức độ.
+3|她一边听音乐一边了写字。|她一边听音乐一边写字。|她一边了音乐一边听写字。|她听一边音乐写字一边。|Cô ấy vừa nghe nhạc vừa viết chữ.|一边 + động từ, cả hai vế song song.
+3|越我学越感兴趣。|我越学越感兴趣。|我学越感兴趣越。|越学我越兴趣感。|Tôi càng học càng hứng thú.|越 + hành động + 越 + kết quả.
+3|这本书是他借我给的。|这本书是他借给我的。|这本书是借我他给的。|这本书他给借我的了是。|Quyển sách này là anh ấy cho tôi mượn.|借给 + người nhận; 是…的 nhấn thông tin.
+4|只要努力，所以会进步。|只要努力，就会进步。|只要努力，却所以进步。|努力只要进步就会。|Chỉ cần nỗ lực thì sẽ tiến bộ.|只要 đi với 就 để nêu điều kiện đủ.
+4|不仅她会说，而且也会写但是。|她不仅会说，而且会写。|她而且不仅会说写。|不仅会说她，而且写会。|Cô ấy không chỉ biết nói mà còn biết viết.|不仅…而且… hai vế cùng chủ ngữ.
+4|他按照了地图走的路上。|他按照地图上的路线走。|他按照走地图路线的上。|他路线按照走地图的。|Anh ấy đi theo tuyến đường trên bản đồ.|按照 đứng trước căn cứ hành động.
+4|为了不迟到，所以他早到避免。|为了不迟到，他提前出发。|他提前为了出发迟到不。|为了他不提前迟到出发了为。|Để không đến muộn, anh ấy xuất phát sớm.|为了 nêu mục đích; vế sau là hành động.
+4|我对这个结果感到很满意地。|我对这个结果感到很满意。|我感到对这个满意很结果。|对我这个结果很满意感到。|Tôi thấy rất hài lòng với kết quả này.|感到 + tính từ; 对 chỉ đối tượng cảm xúc.
+5|与其抱怨，所以不去解决。|与其抱怨，不如想办法解决。|与其抱怨，何况想办法解决不。|不如抱怨与其解决的是。|Thay vì than phiền, chi bằng tìm cách giải quyết.|与其…不如… so sánh và ưu tiên.
+5|请戴好头盔，以便受伤。|请戴好头盔，以免受伤。|请戴好头盔，导致受伤。|请戴好头盔，因而受伤。|Hãy đội mũ bảo hiểm để tránh bị thương.|以免 diễn tả mục đích tránh một hệ quả xấu.
+5|这种设备有利于减少提高浪费。|这种设备有利于减少浪费。|这种设备有利于浪费减少了于。|有利于这种设备了减少浪费于。|Thiết bị này có lợi cho việc giảm lãng phí.|有利于 + hành động; 减少 và 提高 không cùng bổ nghĩa 浪费 trong ý này.
+5|即使失败，但是也要继续。|即使失败，也要继续。|即使失败，所以即使继续。|即使失败，要也继续。|Dù thất bại cũng phải tiếp tục.|即使…也… không cần thêm 但是.
+5|这个办法不但省钱，而是省时间。|这个办法不但省钱，而且省时间。|这个办法而且不但省钱省。|不但省钱这个办法，而就省时间。|Cách này không chỉ tiết kiệm tiền mà còn tiết kiệm thời gian.|不但…而且… bổ sung; 而是 dùng sau phủ định.
+6|鉴于问题复杂，所以由于暂缓。|鉴于问题复杂，我们决定暂缓实施。|鉴于复杂问题，我们暂缓决定于实施。|实施暂缓鉴于于问题复杂。|Xét thấy vấn đề phức tạp, chúng tôi quyết định tạm hoãn.|鉴于 nêu căn cứ; vế sau cần quyết định rõ.
+6|这一现象并不是由没有原因的。|这一现象并非毫无原因。|这一现象非并毫无原因。|这一现象原因并非无毫。|Hiện tượng này không phải hoàn toàn không có nguyên nhân.|并非 + cụm bị phủ định; 毫无原因 là hoàn toàn không có lý do.
+6|能否成功取决了于团队合作。|能否成功取决于团队合作。|能否成功取于决定团队合作。|能否成功取决团队于合作。|Thành công hay không phụ thuộc vào hợp tác nhóm.|取决于 là cấu trúc cố định.
+6|随着城市发展了，交通也更加变复杂。|随着城市发展，交通也变得更加复杂。|随着城市发展，交通更加得变复杂。|城市随着发展，交通变复杂得更加。|Cùng với phát triển đô thị, giao thông trở nên phức tạp hơn.|随着 nêu bối cảnh; 变得 + bổ ngữ.
+6|倘若缺乏证据，便所以不能下结论。|倘若缺乏证据，便不能下结论。|倘若缺乏证据，不能便下结论。|缺乏倘若证据，便结论不能下。|Nếu thiếu chứng cứ thì không thể kết luận.|倘若…便… không cần thêm 所以.
+7|在时间有限的情况之，先核对数据。|在时间有限的情况下，先核对数据。|在时间有限的情况下之，先数据核对。|在时间有限的情，先核对据数。|Trong điều kiện thời gian hạn chế, hãy kiểm tra dữ liệu trước.|在…的情况下 nêu tình huống.
+7|该政策旨在于旨保护环境。|该政策旨在保护环境。|该政策旨保护在环境。|该政策环境旨在护保。|Chính sách này nhằm bảo vệ môi trường.|旨在 trực tiếp với động từ.
+7|这项研究未能够未解释现象。|这项研究未能解释现象。|这项研究能未解释现象。|这项研究现象解释未能着。|Nghiên cứu này chưa giải thích được hiện tượng.|未能 + động từ.
+7|与其追求数量，还不由于注重质量。|与其追求数量，不如注重质量。|与其追求数量，不如质量注重之。|追求数量与其，注重质量由于。|Thay vì chạy theo số lượng, chi bằng chú trọng chất lượng.|与其…不如… lựa chọn ưu tiên.
+7|我们应加强对风险的意识到。|我们应增强风险意识。|我们应增强风险到意识。|我们应风险意识增强到。|Chúng ta nên nâng cao ý thức về rủi ro.|增强意识 là kết hợp tự nhiên; 意识到 là động từ.
+8|只有数据可信，就一定才可分析。|只有数据可信，才能进行可靠分析。|只有数据可信，才才能分析。|只有可信数据，能才进行分析。|Chỉ khi dữ liệu đáng tin mới có thể phân tích đáng tin cậy.|只有…才… nêu điều kiện cần.
+8|该证据不足以能支持这一推断。|该证据不足以支持这一推断。|该证据不足支持以这一推断。|该证据不足以这一推断支持着。|Bằng chứng này không đủ hỗ trợ suy luận ấy.|不足以 + động từ, không cần 能.
+8|尽管存在困难，仍然却坚持合作。|尽管存在困难，各方仍坚持合作。|尽管困难存在，各方坚持仍合作。|尽管存在困难，各方仍然坚持着合作却。|Dù có khó khăn, các bên vẫn kiên trì hợp tác.|尽管…仍… nêu nhượng bộ; tránh chồng từ liên kết.
+8|鉴于样本偏差，结论仍需于被验证。|鉴于样本偏差，结论仍需验证。|鉴于样本偏差，结论验证仍需于。|结论鉴于于样本偏差仍验证需。|Xét sai lệch mẫu, kết luận vẫn cần được kiểm chứng.|仍需 + động từ.
+8|有必要对现行标准重新再次审视看。|有必要重新审视现行标准。|有必要重新标准审视现行。|有必要现行重新标准审视于。|Cần xem xét lại tiêu chuẩn hiện hành.|重新审视 là đủ; tránh lặp nghĩa.
+9|无论采取何种方案，但是必须评估影响。|无论采取何种方案，都必须评估影响。|无论采取何种方案，所以必须评估影响无论。|何种方案采取无论，都评估必须影响。|Dù chọn phương án nào cũng phải đánh giá ảnh hưởng.|无论…都… 
+9|不能仅凭着单个指标就加以对价值判断。|不能仅凭单个指标判断价值。|不能仅凭单个指标判断于价值。|不能仅凭单个指标价值判断之。|Không thể chỉ dựa vào một chỉ số để đánh giá giá trị.|仅凭 + căn cứ, sau đó là hành động đánh giá.
+9|既要兼顾效率，反而又要兼顾公平但是。|既要兼顾效率，又要保障公平。|既要效率兼顾，又公平保障要。|既要兼顾效率，所以又要保障公平才。|Vừa phải quan tâm hiệu quả, vừa phải bảo đảm công bằng.|既要…又要… yêu cầu song song.
+9|若把相关性误判成因为因果关系，便错误结论得出。|若把相关性误判为因果关系，便可能得出错误结论。|若把相关性判误为因果关系，便得出结论错误地。|若把相关性误判为因果关系，得出便错误结论。|Nếu nhầm tương quan thành nhân quả thì có thể kết luận sai.|误判为 + đối tượng bị nhầm; 得出结论.
+9|制度信任有赖于于公开的以及问责。|制度信任有赖于持续的公开与问责。|制度信任有赖持续于公开与问责。|制度信任公开与问责有于赖。|Niềm tin thể chế phụ thuộc vào công khai và trách nhiệm giải trình liên tục.|有赖于 + yếu tố cần thiết.

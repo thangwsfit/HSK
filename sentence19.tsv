@@ -1,0 +1,46 @@
+# level|tokens (correct order)|vi|focus|alternate token order (optional)
+1|我/是/越南人|Tôi là người Việt Nam.|是 nối chủ ngữ và danh từ.
+1|你/叫/什么/名字|Bạn tên gì?|什么 đứng trước danh từ 名字.
+1|今天/我/不/上班|Hôm nay tôi không đi làm.|Thời gian có thể đứng trước hoặc sau chủ ngữ; 不 đứng trước động từ.|我/今天/不/上班
+1|这/是/我的/书|Đây là sách của tôi.|我的 biểu thị sở hữu.
+1|他/在/家|Anh ấy ở nhà.|在 đứng trước địa điểm.
+2|我/昨天/买了/一本/书|Hôm qua tôi đã mua một quyển sách.|了 sau động từ diễn tả hành động đã xảy ra; 一本 là lượng từ.|昨天/我/买了/一本/书
+2|她/比/我/高|Cô ấy cao hơn tôi.|Chủ ngữ + 比 + đối tượng + tính từ.
+2|我/从/河内/来|Tôi đến từ Hà Nội.|从…来 biểu thị điểm xuất phát.
+2|他们/正在/看/电视|Họ đang xem tivi.|正在 trước động từ.
+2|请/给/我/一杯/水|Vui lòng cho tôi một ly nước.|给 + người nhận + vật được nhận.
+3|我/把/作业/写完了|Tôi đã làm xong bài tập.|把 đưa đối tượng ra trước động từ, 写完 là bổ ngữ kết quả.
+3|他/虽然/很累/但是/还在/工作|Dù rất mệt, anh ấy vẫn đang làm việc.|虽然…但是… nêu quan hệ nhượng bộ.
+3|这个/问题/越来越/复杂|Vấn đề này ngày càng phức tạp.|越来越 đứng trước tính từ.
+3|她/学/汉语/学了/三年|Cô ấy đã học tiếng Trung ba năm.|Lặp động từ khi tân ngữ và bổ ngữ thời lượng cùng xuất hiện.
+3|我/一边/听歌/一边/做饭|Tôi vừa nghe nhạc vừa nấu ăn.|一边…一边… hai hành động đồng thời.|我/一边/做饭/一边/听歌
+4|只要/你/坚持练习/就/会进步|Chỉ cần bạn kiên trì luyện tập thì sẽ tiến bộ.|只要…就… nêu điều kiện đủ.
+4|我/不仅/喜欢/中国菜/还/喜欢/中国茶|Tôi không chỉ thích món Trung Quốc mà còn thích trà Trung Quốc.|不仅…还… mở rộng ý.
+4|比赛/因为/下雨/而/推迟了|Cuộc thi bị hoãn vì trời mưa.|因为…而… nêu nguyên nhân và kết quả.
+4|这件事/值得/我们/认真考虑|Việc này đáng để chúng ta cân nhắc kỹ.|值得 + hành động.
+4|他/按照/医生的建议/调整了/作息|Anh ấy điều chỉnh lịch sinh hoạt theo lời khuyên của bác sĩ.|按照 + căn cứ thực hiện.
+5|与其/继续争论/不如/先找证据|Thay vì tranh luận tiếp, chi bằng tìm bằng chứng trước.|与其…不如… ưu tiên lựa chọn sau.
+5|请/提前/备份文件/以免/数据丢失|Hãy sao lưu tệp trước để tránh mất dữ liệu.|以免 nêu kết quả không mong muốn cần tránh.
+5|这一措施/有助于/降低/运营成本|Biện pháp này giúp giảm chi phí hoạt động.|有助于 + mục tiêu tích cực.
+5|即使/条件有限/我们/也/应该/尝试|Ngay cả khi điều kiện hạn chế, chúng ta cũng nên thử.|即使…也… nêu nhượng bộ giả định.|我们/即使/条件有限/也/应该/尝试
+5|除了/价格/以外/还要/考虑/质量|Ngoài giá cả còn phải xét đến chất lượng.|除了…以外…还… bổ sung yếu tố.
+6|鉴于/情况复杂/我们/决定/暂缓实施|Xét thấy tình hình phức tạp, chúng tôi quyết định tạm hoãn thực hiện.|鉴于 nêu căn cứ cho quyết định.
+6|这一结论/并非/毫无根据|Kết luận này không phải hoàn toàn vô căn cứ.|并非 phủ định một nhận định.
+6|政策的效果/取决于/执行力度|Hiệu quả chính sách phụ thuộc vào mức độ thực thi.|取决于 + yếu tố quyết định.
+6|随着/技术的发展/生产方式/逐渐改变|Cùng với sự phát triển của công nghệ, phương thức sản xuất dần thay đổi.|随着 nêu bối cảnh biến đổi.
+6|倘若/缺乏沟通/误解/便/难以避免|Nếu thiếu giao tiếp, hiểu lầm sẽ khó tránh.|倘若…便… nêu giả định và hệ quả.
+7|在/资源有限的情况下/应当/优先/满足基本需求|Trong điều kiện nguồn lực hạn chế, nên ưu tiên đáp ứng nhu cầu cơ bản.|在…的情况下 đưa bối cảnh lên đầu.
+7|这一解释/忽略了/制度差异/可能造成的影响|Cách giải thích này đã bỏ qua ảnh hưởng có thể do khác biệt thể chế gây ra.|Cụm định ngữ 可能造成的 đứng trước 影响.
+7|与其/追求短期收益/不如/建立长期机制|Thay vì theo đuổi lợi ích ngắn hạn, chi bằng xây dựng cơ chế dài hạn.|Lựa chọn hai vế có tính đối lập.
+7|该研究/未能/充分解释/这一现象|Nghiên cứu ấy chưa giải thích đầy đủ hiện tượng này.|未能 + động từ nêu điều chưa làm được.
+7|这项改革/旨在/促进/公平竞争|Cải cách này nhằm thúc đẩy cạnh tranh công bằng.|旨在 giới thiệu mục đích.
+8|只有/厘清责任边界/才能/避免/相互推诿|Chỉ khi làm rõ ranh giới trách nhiệm mới tránh được đùn đẩy.|只有…才… biểu thị điều kiện cần.
+8|该指标/并不足以/全面衡量/实际成效|Chỉ số này không đủ để đánh giá toàn diện hiệu quả thực tế.|不足以 + động từ.
+8|由于/样本存在偏差/结论/尚需/进一步验证|Do mẫu có sai lệch, kết luận vẫn cần được kiểm chứng thêm.|由于 dẫn nguyên nhân; 尚需 biểu thị còn cần.
+8|即便/存在分歧/各方/仍/愿意/保持对话|Dù có bất đồng, các bên vẫn sẵn lòng duy trì đối thoại.|即便…仍… nêu nhượng bộ.|各方/即便/存在分歧/仍/愿意/保持对话
+8|我们/有必要/重新审视/现行的评估标准|Chúng ta cần xem xét lại tiêu chuẩn đánh giá hiện hành.|有必要 + hành động.
+9|无论/采用何种方法/都/必须/说明/其局限性|Dù dùng phương pháp nào cũng phải nêu hạn chế của nó.|无论…都… nêu điều kiện bất định.
+9|这一现象/无法/单凭/个体偏好/加以解释|Hiện tượng này không thể chỉ dựa vào sở thích cá nhân mà giải thích được.|单凭 + căn cứ; 加以解释.
+9|政策调整/既要/兼顾效率/又要/保障公平|Điều chỉnh chính sách vừa phải quan tâm hiệu quả vừa phải bảo đảm công bằng.|既要…又要… hai yêu cầu song song.
+9|若/将相关性/误判为因果关系/便/可能/得出错误结论|Nếu nhầm tương quan thành quan hệ nhân quả thì có thể rút ra kết luận sai.|若…便… nêu giả định.
+9|从长远来看/制度信任/有赖于/持续的公开与问责|Xét về lâu dài, niềm tin thể chế phụ thuộc vào công khai và trách nhiệm giải trình liên tục.|有赖于 nêu điều kiện làm nền cho kết quả.

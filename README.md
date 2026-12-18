@@ -201,3 +201,15 @@ Dữ liệu mới: `data/lessons-hsk23.js` (35 bài tự soạn), `data/strokes-
 - Không thay đổi 1.000 ID bài học và 1.000 câu hỏi, không sửa 150 bài chi tiết cũ. Chuyên đề mới có thứ tự độc lập 1–50.
 - Sửa câu chỉ đối chiếu mẫu (bỏ khoảng trắng, dấu câu); không đánh giá ngữ pháp tự do hoặc phát âm. Học liệu tự soạn chưa được đối chiếu đầy đủ với danh mục HSK 4 chính thức.
 - CSS cho màn hình nhỏ; kiểm thử tự động `node check.cjs`, `node compare35.cjs /path/to/3.4`, `node check-sw.cjs`. Kiểm thử Chromium tùy chọn: `node check-mobile35.cjs` (cần Chromium và Playwright); môi trường triển khai hiện không có binary Chromium chạy được.
+
+## Hán Lộ 3.6 — HSK 5 trung cao cấp
+
+- 60 chuyên đề độc lập, mỗi chuyên đề có quy tắc, câu mẫu, bản dịch, bài đối chiếu sửa câu và giải thích.
+- 40 đoạn văn tự soạn với 40 câu nghe và 40 câu đọc khác nhau trên cùng văn bản; 20 hội thoại hai lượt với gợi ý phản xạ và nghĩa ẩn/hiện.
+- 90 ngày tiếp nối: 10 chặng × 9 ngày gồm 6 chuyên đề, 2 buổi thực hành, 1 buổi ôn; đánh dấu tiến độ riêng.
+- Đánh giá HSK 4: 30 câu (10 ngữ pháp, 10 nghe, 10 đọc), lấy từ học liệu 3.5 với thứ tự đáp án xáo trộn, lưu 20 kết quả, có giải thích và liên kết ôn bài. Không phải đề thi chính thức, không chấm nói/viết, lượt chưa nộp không lưu khi tải lại.
+- Ôn cá nhân hóa HSK 4–5: bài sai đến hạn ngay; bài đúng dùng khoảng 1/3/7/14/30 ngày theo số lần đúng tích lũy, sắp xếp theo lỗi và hạn. Đây là lịch gợi ý, không phải mô hình SRS dự báo.
+- CSS tăng vùng chạm, xuống dòng, chọn bài và ô nhập phù hợp màn hình hẹp; chưa kiểm thử thiết bị di động thực vì Chromium cục bộ không chạy được.
+- Giữ nguyên dữ liệu và 1.000 ID bài học, 1.000 câu hỏi; bổ sung `hanlo-v1.intermediate36` và `hanlo-v1.exam36`. Sử dụng chung cơ chế sao lưu/khôi phục.
+- Không dùng API trả phí; nghe bằng giọng thiết bị. Học liệu bổ trợ tự soạn, không tuyên bố đã bao phủ toàn bộ HSK 5 chính thức; phần viết chỉ đối chiếu mẫu.
+- Kiểm thử: `node check.cjs`, `node check-sw.cjs`, `node compare36.cjs /path/to/3.5`.

@@ -266,3 +266,11 @@ Dữ liệu mới: `data/lessons-hsk23.js` (35 bài tự soạn), `data/strokes-
 - Trang chủ và bảng tiến độ liên kết các tính năng mới; kiểm tra cấu trúc 24 đoạn/48 câu và 11.000 mục chữ/Pinyin/nghĩa. Kiểm tra tự động không xác nhận mọi bản dịch hay cấp độ.
 - Bổ sung riêng `hanlo-v1.learning41` (thẻ, đánh giá và lịch ôn; điểm hội thoại), giữ nguyên các trường 4.0 và toàn bộ tệp dữ liệu cũ. Cùng định dạng sao lưu, PWA 4.1 tái sử dụng tài nguyên 4.0. Không API trả phí.
 - Kiểm thử: `node check.cjs`, `node compare41.cjs /path/to/4.0`, `node check-sw.cjs`. Cần kiểm tra thêm giao diện và giọng hệ thống trên thiết bị thật sau triển khai.
+
+## Hán Lộ 4.2 — Phòng luyện chép và dịch
+
+- 84 mẫu câu/đoạn lượt lời: 36 câu mới tự soạn (4 câu mỗi cấp HSK 1–9 tham khảo) và 48 lượt lời tái sử dụng từ 24 hội thoại 4.1. Mỗi mẫu có hai chế độ: nghe chép chữ Hán hoặc dịch Việt → Trung (168 tổ hợp mẫu/chế độ).
+- Đối chiếu bằng khoảng cách chỉnh sửa ký tự: bỏ khoảng trắng và dấu câu, phân biệt chữ khác, thiếu, thừa; điểm phần trăm chỉ là mức khớp câu mẫu, không phải chấm nghĩa hay ngữ pháp. Phồn thể/diễn đạt đồng nghĩa có thể không khớp. Không có API trả phí.
+- Lưu nháp khi rời ô nhập hoặc bấm lưu; lịch sử gồm lượt làm, điểm gần nhất, tốt nhất chưa xem mẫu, đánh dấu có hỗ trợ. Mở mẫu trước khi kiểm tra không nâng điểm tốt nhất độc lập; bộ lọc câu chưa kiểm tra và cần luyện lại.
+- Giữ nguyên toàn bộ dữ liệu cũ 4.1; thêm `hanlo-v1.learning42`, không sửa ID cũ và tương thích sao lưu format 1. Trang chủ, dashboard, điều hướng và kiểm tra học liệu liên kết tính năng mới. Worker 4.2 tái sử dụng tệp data cũ và tải tệp mới.
+- Kiểm thử: `node check.cjs`, `node compare42.cjs /path/to/4.1`, `node check-sw.cjs`. Cần kiểm tra thêm giao diện/giọng đọc thực tế và thẩm định độc lập học liệu; mức HSK là phân loại thực hành tham khảo.

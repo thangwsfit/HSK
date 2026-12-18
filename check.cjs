@@ -504,7 +504,7 @@ run("advanceWeek31()");assert(run("state.week31[1].attempts===1"));
 run("view='coach31';render()");assert(run("weakLessons31().some(x=>x[0]===1)&&byId('main').innerHTML.includes('Ôn tập cá nhân hóa')"));
 run("view='week31';startWeek31();while(!weekRun31.finished){answerWeek31(weekRun31.qs[weekRun31.i].correct);advanceWeek31()}");
 assert(run("state.week31[1].score===weekRun31.qs.length&&state.week31[1].best===weekRun31.qs.length&&state.week31[1].attempts===2&&state.week31[1].wrong.length===0"));
-assert(run("Object.keys(cleanWeek31({27:state.week31[1],1:{...state.week31[1],score:99}})).length===0&&decodeBackup30(JSON.stringify(backupEnvelope30())).week31[1].attempts===2&&decodeBackup30(JSON.stringify({done:[1,2],saved:[],days:[]})).week31&&backupEnvelope30().version==='4.1'"));
+assert(run("Object.keys(cleanWeek31({27:state.week31[1],1:{...state.week31[1],score:99}})).length===0&&decodeBackup30(JSON.stringify(backupEnvelope30())).week31[1].attempts===2&&decodeBackup30(JSON.stringify({done:[1,2],saved:[],days:[]})).week31&&backupEnvelope30().version==='4.2'"));
 run("scheduleQuestion27(questions27[0],false);scheduleQuestion27(questions27[1],true)");
 assert(run("priority31().some(q=>q.id===questions27[0].id)&&!priority31().some(q=>q.id===questions27[1].id)"));
 run("startCoach31()");assert(run("qRun27.qs.some(q=>q.id===questions27[0].id)&&qRun27.qs.length<=10"));
@@ -662,7 +662,7 @@ run("view='legacy39';render()");assert(run("byId('main').innerHTML.includes('Phi
 console.log('PASS 3.8: 120 advanced cloze lessons, 80 paired passages, 50 dialogs, full 180 days with 160 writing tasks, 60-question assessment, HSK 1–9 review, backup and dashboard.');
 // 3.9 regression tests, including preserved source data and new exam draft sanitation.
 assert(run("tracks39.reduce((n,t)=>n+t.total,0)===630&&grammarCatalog39.length===1490&&new Set(grammarCatalog39.map(r=>r.id)).size===1490"));
-run("view='home';render()");assert(run("byId('main').innerHTML.includes('Phiên bản 4.1')&&byId('main').innerHTML.includes('Tiếp tục học')&&byId('main').innerHTML.includes('Việc nên làm tiếp')&&!byId('main').innerHTML.includes('Toàn bộ chức năng và tổng quan phiên bản trước')"));
+run("view='home';render()");assert(run("byId('main').innerHTML.includes('Phiên bản 4.2')&&byId('main').innerHTML.includes('Tiếp tục học')&&byId('main').innerHTML.includes('Việc nên làm tiếp')&&!byId('main').innerHTML.includes('Toàn bộ chức năng và tổng quan phiên bản trước')"));
 run("view='hub39';render()");assert(run("byId('main').innerHTML.includes('Trung tâm học tập')&&byId('main').innerHTML.includes('120 chuyên đề HSK 7–9')&&byId('main').innerHTML.includes('180 ngày')"));
 assert(run("cleanStudy39({focus:10}).focus===-1&&cleanStudy39({focus:8}).focus===8"));
 run("state.study39.focus=6;view='dashboard39';render()");assert(run("byId('main').innerHTML.includes('Mục tiêu hiện tại')&&byId('main').innerHTML.includes('Lịch sử đề 3.9')&&byId('main').innerHTML.includes('/630')"));
@@ -695,7 +695,7 @@ run("view='guided40';startGuided40();while(!session40.finished){answer40('day',s
 assert(run("state.course30.includes(1)&&state.learning40.results[1].best===3&&state.learning40.results[1].attempts===2&&state.learning40.results[1].say&&state.learning40.results[1].write"));
 run("view='sounds40';selectSound40(20);soundTarget40=1;answerSound40(1);answerSound40(0)");assert(run("state.learning40.sounds[20].correct===1&&state.learning40.sounds[20].total===1&&byId('main').innerHTML.includes('lǜ')"));
 assert(run("decodeBackup30(JSON.stringify(backupEnvelope30())).learning40.results[1].best===3&&cleanLearning40({day:999,results:{999:{date:dateKey()}},reviews:{'1:fake':{due:dateKey(),box:2,attempts:1}}}).day===1"));
-run("view='home';render()");assert(run("byId('main').innerHTML.includes('Phiên bản 4.1')&&byId('main').innerHTML.includes('Học có hướng dẫn')"));
+run("view='home';render()");assert(run("byId('main').innerHTML.includes('Phiên bản 4.2')&&byId('main').innerHTML.includes('Học có hướng dẫn')"));
 console.log('PASS 4.0: 180 guided days, 30 Pinyin checks, 20 sound contrasts, answer locks, SRS scheduling, score and legacy progress, writing, backup, migration and routes.');
 // 4.1 vocabulary recall and contextual conversation
 assert(run("audit41().bad.length===0&&audit41().bankMissing===0&&audit41().dialogues===24&&audit41().questions===48"));
@@ -715,6 +715,26 @@ run("dialogMode41='read';startDialog41();answerDialog41(0);advanceDialog41();ans
 assert(run("state.learning41.dialogues[9].score===2&&state.learning41.dialogues[9].best===2&&state.learning41.dialogues[9].attempts===2"));
 assert(run("decodeBackup30(JSON.stringify(backupEnvelope30())).learning41.dialogues[9].score===2&&decodeBackup30(JSON.stringify(backupEnvelope30())).learning41.cards[firstCard41].box===1"));
 assert(run("Object.keys(cleanLearning41({cards:{11001:{box:0,due:dateKey(),date:dateKey(),total:1,correct:1,last:true}},dialogues:{25:state.learning41.dialogues[9]}}).cards).length===0"));
-run("view='home';render()");assert(run("byId('main').innerHTML.includes('Phiên bản 4.1')&&byId('main').innerHTML.includes('Thực hành theo tình huống')&&byId('main').innerHTML.includes('Học có hướng dẫn')"));
+run("view='home';render()");assert(run("byId('main').innerHTML.includes('Phiên bản 4.2')&&byId('main').innerHTML.includes('Thực hành theo tình huống')&&byId('main').innerHTML.includes('Học có hướng dẫn')"));
 console.log('PASS 4.1: 24 contextual conversations, 48 questions, all bank fields, flashcard reveal/ratings, filters, due scheduling, listening/reading result locks, best scores and backup.');
 run("view='dialog41';dialogMode41='listen';startDialog41();dialogRun41.assisted=true;answerDialog41(0);advanceDialog41();answerDialog41(0);advanceDialog41()");assert(run("state.learning41.dialogues[9].mode==='read'"));
+// 4.2 writing and dictation: stable IDs, independent mode records, edit alignment.
+assert(run("audit42().bad.length===0&&audit42().total===84&&audit42().original===36&&audit42().unique===84"));
+assert(run("Array.from({length:9},(_,i)=>writing42.filter(q=>q.level===i+1).length).every(n=>n===4)"));
+assert(run("diff42('你好！','你 好。').exact&&diff42('你好','你好吗').edits.some(e=>e.type==='missing'&&e.expected==='吗')&&diff42('你很好','你好').edits.some(e=>e.type==='extra'&&e.typed==='很')&&diff42('你好','你忙').edits.some(e=>e.type==='replace'&&e.expected==='忙')"));
+assert(run("diff42('甲'.repeat(351),'甲')===null&&diff42('甲','乙').score===0&&diff42('甲乙丙','甲乙丙丁').score===75"));
+run("state.learning42=cleanLearning42(null);view='lab42';render()");
+assert(run("byId('main').innerHTML.includes('Phòng luyện chép và dịch')&&pool42().length===84"));
+run("byId('draft42').value='我叫安';saveDraft42();checkLab42()");assert(run("record42().attempts===1&&record42().last<100&&stats42().wrong===1&&result42.edits.some(e=>e.type==='missing')"));
+run("checkLab42()");assert(run("record42().attempts===1"));
+run("retryLab42();byId('draft42').value=samplesById42.get('w1').zh;checkLab42()");
+assert(run("record42().best===100&&record42().attempts===2&&stats42().wrong===0"));
+run("selectLab42('mode','write');byId('draft42').value='我叫安';showAnswer42();byId('draft42').value=samplesById42.get('w1').zh;checkLab42()");
+assert(run("record42().assisted&&record42().best===null&&record42().last===100&&stats42().count===2&&stats42().wrong===1&&state.learning42.records['listen:w1'].best===100"));
+run("selectLab42('scope','wrong')");assert(run("pool42().length===1&&pool42()[0].id==='w1'"));
+run("selectLab42('scope','all');selectLab42('level','9');selectLab42('id','w36');byId('draft42').value='长远';saveDraft42()");
+assert(run("pool42().length===4&&record42().draft==='长远'&&decodeBackup30(JSON.stringify(backupEnvelope30())).learning42.records['write:w36'].draft==='长远'"));
+assert(run("Object.keys(cleanLearning42({records:{'bad:w1':{draft:'a'},'listen:w37':{draft:'b'}}}).records).length===0"));
+run("view='home';render()");assert(run("byId('main').innerHTML.includes('Phiên bản 4.2')&&byId('main').innerHTML.includes('Luyện chép và dịch · 4.2')"));
+console.log('PASS 4.2: 84 stable prompts, 36 original sentences, 9 levels, normalized edit-distance scoring, locks, separate drafts and modes, assisted scoring, review filters and backup.');
+assert(run("diff42('甲'.repeat(300),'甲'.repeat(299)+'乙').score===99"));

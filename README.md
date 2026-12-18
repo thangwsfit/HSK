@@ -170,3 +170,9 @@ Dữ liệu mới: `data/lessons-hsk23.js` (35 bài tự soạn), `data/strokes-
 - 26 kiểm tra tuần (tuần 26 gồm 5 ngày) theo lịch 180 ngày, mỗi bài học mới một câu ôn trên dữ liệu bài gốc, xáo thứ tự đáp án, khóa lựa chọn, giải thích, điểm gần nhất/tốt nhất/lần làm, tổng hợp lỗi và liên kết ôn bài. Các câu kiểm tra tuần không thêm vào ngân hàng 1.000 câu. Tiến độ lưu trường mới week31 trong khóa hanlo-v1; bản sao JSON 3.1 đọc được bản cũ.
 - Ôn cá nhân hóa dựa trên câu sai, số lần sai và hạn SRS; gợi ý tối đa 10 câu đã học cần ôn, kết hợp bài sai tuần và liên kết sổ lỗi/từ đến hạn. Không dùng AI từ xa hay API trả phí. Giao diện responsive, mục bài giảng/kiểm tra tuần/ôn điểm yếu trong dashboard và điều hướng.
 - PWA 3.1.0, thêm dữ liệu bất biến detail-v31.js; tái sử dụng cache dữ liệu 3.0. Kiểm thử node check.cjs, node check-sw.cjs và node compare31.cjs /đường/dẫn/checkout-3.0. Nội dung tự soạn và từ loại tham khảo chưa được giáo viên HSK thẩm định; TTS phụ thuộc thiết bị.
+
+## Hán Lộ 3.2
+- Bổ sung 40 bài giảng HSK 1 (đủ 60 bài của khóa 180 ngày) với mục tiêu, cấu trúc, lỗi thường gặp, ví dụ chữ Hán/Pinyin/nghĩa, từ loại và thực hành; 30 bài Pinyin cũ giữ nguyên. Tổng cộng 90 bài giảng chuyên sâu; tìm kiếm có bỏ dấu, lọc cấp và phân trang 15 bài.
+- 40 câu luyện cấu trúc HSK 1 tự soạn mới, tách khỏi ngân hàng 1.000 câu gốc. Giải thích sau mỗi lượt, xáo đáp án, lọc bài mới/sai/đến hạn/tất cả, SRS 1/3/7/14/30/60 ngày và gợi ý ôn cá nhân. Lưu riêng practice32 trong hanlo-v1; tích hợp bài giảng, dashboard, ôn điểm yếu và thống kê.
+- Bảo toàn 1.000 bài học, 1.000 câu hỏi, toàn bộ ID, lịch 180 ngày, 26 kiểm tra tuần, mục từ, trạng thái học và sao lưu từ 3.1. PWA 3.2.0 tái sử dụng data bất biến 3.1. Không API trả phí.
+- Kiểm thử node check.cjs, node check-sw.cjs, node compare32.cjs /đường/dẫn/checkout-3.1. Nội dung tự soạn chưa được giáo viên HSK thẩm định.

@@ -176,3 +176,10 @@ Dữ liệu mới: `data/lessons-hsk23.js` (35 bài tự soạn), `data/strokes-
 - 40 câu luyện cấu trúc HSK 1 tự soạn mới, tách khỏi ngân hàng 1.000 câu gốc. Giải thích sau mỗi lượt, xáo đáp án, lọc bài mới/sai/đến hạn/tất cả, SRS 1/3/7/14/30/60 ngày và gợi ý ôn cá nhân. Lưu riêng practice32 trong hanlo-v1; tích hợp bài giảng, dashboard, ôn điểm yếu và thống kê.
 - Bảo toàn 1.000 bài học, 1.000 câu hỏi, toàn bộ ID, lịch 180 ngày, 26 kiểm tra tuần, mục từ, trạng thái học và sao lưu từ 3.1. PWA 3.2.0 tái sử dụng data bất biến 3.1. Không API trả phí.
 - Kiểm thử node check.cjs, node check-sw.cjs, node compare32.cjs /đường/dẫn/checkout-3.1. Nội dung tự soạn chưa được giáo viên HSK thẩm định.
+
+## Hán Lộ 3.3
+- Bổ sung 40 bài giảng HSK 2 (toàn bộ phần HSK 2 trong khóa 180 ngày); 130 bài giảng chuyên sâu gồm 30 Pinyin, 60 HSK 1, 40 HSK 2. Giữ 90 bài chi tiết 3.1–3.2. Tìm kiếm và lọc thêm HSK 2.
+- 40 câu mẫu ghép cụm theo trật tự, xáo cụm, hoàn tác, khóa lượt chấm, so với câu mẫu, giải thích. Hai chiều dịch Việt–Trung/Trung–Việt dùng cùng 40 câu mẫu, lưu nháp và đánh dấu tự đối chiếu; không tuyên bố chấm bản dịch tự động và chấp nhận có nhiều cách diễn đạt đúng. Gợi ý học lại câu ghép chưa khớp.
+- 6 tình huống HSK 2, 24 lượt thoại, nghe TTS toàn bộ/từng lượt, ẩn hiện Pinyin và nghĩa, bài phản xạ có mẫu. Giọng phụ thuộc trình duyệt và thiết bị; không chấm phát âm tự động.
+- Lưu sentence33 và dialog33 trong khóa hanlo-v1, bảo toàn 1.000 bài học, 1.000 câu hỏi, 26 kết quả tuần, 40 bài luyện HSK 1, từ điển và dữ liệu cũ. PWA 3.3.0, không dùng API trả phí.
+- Kiểm thử node check.cjs, node check-sw.cjs, node compare33.cjs /đường/dẫn/checkout-3.2. Nội dung tự soạn chưa được giáo viên HSK thẩm định độc lập.

@@ -258,3 +258,11 @@ Dữ liệu mới: `data/lessons-hsk23.js` (35 bài tự soạn), `data/strokes-
 - Giữ nguyên toàn bộ tệp data 3.9, 1.000 bài, 1.000 câu hỏi gốc, 18 đề 3.9, 11.000 mục từ, các route nội bộ và mọi trường storage cũ. Bổ sung `hanlo-v1.learning40`; backup cùng format 1 tương thích bản cũ.
 - Phạm vi: học liệu tham khảo, chưa kiểm định ngôn ngữ độc lập toàn bộ và không phải giáo trình/đề thi chính thức HSK 3.0. Giọng đọc cần thiết bị hỗ trợ tiếng Trung. Không đo/chấm phát âm tự động.
 - Kiểm thử: `node check.cjs`, `node check-sw.cjs`, `node compare40.cjs /path/to/3.9`, `node check-mobile40.cjs`.
+
+## Hán Lộ 4.1 — Thẻ từ vựng và hội thoại tình huống
+
+- **Thẻ từ vựng:** dùng lại 11.000 ID của từ điển; chọn cấp, thẻ đến hạn/thẻ mới/từ đã lưu, hướng chữ Hán → nghĩa, nghĩa → chữ Hán hoặc nghe → nghĩa. Lượt tối đa 10 thẻ; mở đáp án trước khi tự đánh giá. Đúng tăng dần lịch 1/2/4/7/14/30 ngày, quên ôn lại ngay. Không tự sửa trạng thái đã nhớ của phiên bản cũ.
+- **Hội thoại tình huống:** 24 đoạn hai lượt tự soạn (8 đoạn mỗi nhóm HSK 1, 2, 3 tham khảo), 48 câu hỏi, chữ Hán, Pinyin, nghĩa Việt, nghe từng lượt/cả đoạn bằng giọng hệ thống và luyện nhại. Có chế độ đọc và nghe; mở transcript trong lượt nghe thì kết quả được lưu như đọc có hỗ trợ. Không chấm phát âm tự động, không phải phân cấp hoặc đề thi chính thức.
+- Trang chủ và bảng tiến độ liên kết các tính năng mới; kiểm tra cấu trúc 24 đoạn/48 câu và 11.000 mục chữ/Pinyin/nghĩa. Kiểm tra tự động không xác nhận mọi bản dịch hay cấp độ.
+- Bổ sung riêng `hanlo-v1.learning41` (thẻ, đánh giá và lịch ôn; điểm hội thoại), giữ nguyên các trường 4.0 và toàn bộ tệp dữ liệu cũ. Cùng định dạng sao lưu, PWA 4.1 tái sử dụng tài nguyên 4.0. Không API trả phí.
+- Kiểm thử: `node check.cjs`, `node compare41.cjs /path/to/4.0`, `node check-sw.cjs`. Cần kiểm tra thêm giao diện và giọng hệ thống trên thiết bị thật sau triển khai.

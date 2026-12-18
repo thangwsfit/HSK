@@ -63,3 +63,6 @@ Ngày 2026-12-17, chọn thêm 60 chữ từ cùng Hanzi Writer Data; chỉ chuy
 
 ### Bổ sung 2.1
 `learning-v21.js` chứa 12 bài Pinyin, 30 cặp đối chiếu âm, 18 câu phân tích và 10 chuyên đề gắn với bài mẫu, tự soạn phục vụ học tập. Âm thanh dùng TTS trên thiết bị; không phải giọng thu chuẩn và không đánh giá phát âm. Phân chặng là gợi ý sư phạm, không phải giáo trình chính thức.
+
+### Bổ sung 2.2
+`learning-v22.js`: 18 hội thoại ba lượt, 36 bài điền từ tiếng Trung do dự án tự soạn theo chặng sư phạm. Câu trả lời lựa chọn theo tình huống và nghĩa yêu cầu, có thể có cách diễn đạt tự nhiên khác ngoài mẫu. TTS không thay thế giọng bản xứ hoặc chấm phát âm. Không phải đề thi chính thức.

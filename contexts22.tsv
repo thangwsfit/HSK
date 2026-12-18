@@ -1,0 +1,37 @@
+#level|word|pinyin|meaning|sentence blank|complete py|vi|wrong1|wrong2|explanation
+1|杯|bēi|ly, cốc (lượng từ)|我想喝一___水。|Wǒ xiǎng hē yì bēi shuǐ.|Tôi muốn uống một ly nước.|本|张|杯 dùng với đồ uống trong ly; 本 đếm sách, 张 đếm vật phẳng.
+1|半|bàn|một nửa, rưỡi|现在九点___。|Xiànzài jiǔ diǎn bàn.|Bây giờ chín giờ rưỡi.|杯|本|点半 nghĩa là giờ và 30 phút.
+1|哪儿|nǎr|ở đâu|你去___？|Nǐ qù nǎr?|Bạn đi đâu?|几|谁|哪儿 hỏi nơi chốn sau động từ 去.
+1|想|xiǎng|muốn|我___喝点儿水。|Wǒ xiǎng hē diǎnr shuǐ.|Tôi muốn uống chút nước.|在|是|想 trước động từ biểu đạt mong muốn.
+2|张|zhāng|lượng từ cho vật phẳng|我买了两___票。|Wǒ mǎi le liǎng zhāng piào.|Tôi mua hai vé.|杯|件|张 đếm vé, giấy; 杯 đếm ly, 件 thường đếm sự việc, quần áo.
+2|空|kòng|thời gian rảnh|我今天没___，明天再说。|Wǒ jīntiān méi kòng, míngtiān zài shuō.|Tôi hôm nay không rảnh, mai nói tiếp.|票|茶|没空 nghĩa là không có thời gian rảnh.
+2|已经|yǐjīng|đã|他___到家了。|Tā yǐjīng dào jiā le.|Anh ấy đã về nhà.|几|吗|已经 đứng trước động từ để nêu việc đã xảy ra.
+2|一起|yìqǐ|cùng nhau|我们___去看电影吧。|Wǒmen yìqǐ qù kàn diànyǐng ba.|Chúng ta cùng đi xem phim nhé.|从|离|一起 bổ nghĩa hành động cùng thực hiện.
+3|拐|guǎi|rẽ|到路口向左___。|Dào lùkǒu xiàng zuǒ guǎi.|Đến ngã tư rẽ trái.|喝|写|向左拐 là rẽ sang trái.
+3|换|huàn|đổi|这件太小了，可以___一件大的吗？|Zhè jiàn tài xiǎo le, kěyǐ huàn yí jiàn dà de ma?|Cái này nhỏ quá, đổi cái lớn hơn được không?|关|走|换 + vật thay thế dùng khi đổi sản phẩm.
+3|然后|ránhòu|sau đó|先吃饭，___去图书馆。|Xiān chīfàn, ránhòu qù túshūguǎn.|Ăn cơm trước, sau đó đi thư viện.|虽然|由于|先…然后… nối các hành động theo trình tự.
+3|菜单|càidān|thực đơn|服务员，请给我看一下___。|Fúwùyuán, qǐng gěi wǒ kàn yíxià càidān.|Nhân viên ơi, cho tôi xem thực đơn.|地图|护照|Ở nhà hàng, 菜单 là danh sách món ăn.
+4|订单|dìngdān|đơn đặt hàng|请提供您的___号码，以便查询物流。|Qǐng tígōng nín de dìngdān hàomǎ, yǐbiàn cháxún wùliú.|Xin cung cấp mã đơn hàng để tra cứu vận chuyển.|菜谱|天气|订单号码 là mã đơn hàng dùng trong tra cứu giao dịch.
+4|整理|zhěnglǐ|sắp xếp, chỉnh lý|开会前请___好资料。|Kāihuì qián qǐng zhěnglǐ hǎo zīliào.|Trước cuộc họp hãy sắp xếp tài liệu cho tốt.|散步|起床|整理资料 là kết hợp thường dùng; 好 là bổ ngữ kết quả.
+4|分工|fēngōng|phân công|小组成员先明确___，再开始工作。|Xiǎozǔ chéngyuán xiān míngquè fēngōng, zài kāishǐ gōngzuò.|Các thành viên xác định phân công trước rồi bắt đầu làm việc.|天气|距离|明确分工 nghĩa là làm rõ nhiệm vụ từng người.
+4|提供|tígōng|cung cấp|申请时需要___身份证明。|Shēnqǐng shí xūyào tígōng shēnfèn zhèngmíng.|Khi đăng ký cần cung cấp giấy tờ chứng minh thân phận.|经过|散步|提供 + giấy tờ/dịch vụ biểu thị cung cấp.
+5|调整|tiáozhěng|điều chỉnh|根据实际情况___计划。|Gēnjù shíjì qíngkuàng tiáozhěng jìhuà.|Điều chỉnh kế hoạch theo tình hình thực tế.|品尝|乘坐|调整计划 là thay đổi cho phù hợp tình hình.
+5|核对|héduì|đối chiếu, kiểm tra|提交报表之前，请___每一项数据。|Tíjiāo bàobiǎo zhīqián, qǐng héduì měi yí xiàng shùjù.|Trước khi nộp báo cáo, hãy đối chiếu từng mục số liệu.|散步|庆祝|核对数据 là kiểm tra số liệu với căn cứ đối chiếu.
+5|推迟|tuīchí|trì hoãn, lùi lại|会议原定周一，现在___到周三。|Huìyì yuándìng zhōuyī, xiànzài tuīchí dào zhōusān.|Cuộc họp vốn định thứ Hai, giờ lùi đến thứ Tư.|提前|减少|Từ thứ Hai đến thứ Tư là lùi thời gian, không phải 提前 (sớm hơn).
+5|总体|zǒngtǐ|tổng thể|___来看，这个方案可行。|Zǒngtǐ lái kàn, zhège fāng'àn kěxíng.|Nhìn tổng thể, phương án này khả thi.|逐字|暂时|总体来看 đánh giá chung, không đánh giá từng chữ hoặc chỉ thời điểm tạm thời.
+6|试行|shìxíng|thử áp dụng|新制度先在两个部门___，再全面实施。|Xīn zhìdù xiān zài liǎng ge bùmén shìxíng, zài quánmiàn shíshī.|Chế độ mới thử ở hai phòng ban trước rồi triển khai toàn diện.|取消|隐藏|试行 là áp dụng thử trong phạm vi hạn chế trước khi thực hiện rộng.
+6|短缺|duǎnquē|thiếu hụt|由于原材料___，生产进度受到了影响。|Yóuyú yuáncáiliào duǎnquē, shēngchǎn jìndù shòudào le yǐngxiǎng.|Do thiếu nguyên liệu, tiến độ sản xuất bị ảnh hưởng.|充足|充裕|短缺 là thiếu; 充足/充裕 đều chỉ đủ hoặc dồi dào.
+6|稳妥|wěntuǒ|thỏa đáng, thận trọng|在风险较高的情况下，应采取较为___的办法。|Zài fēngxiǎn jiào gāo de qíngkuàng xià, yīng cǎiqǔ jiàowéi wěntuǒ de bànfǎ.|Khi rủi ro cao, nên chọn cách thận trọng hơn.|鲁莽|随意|稳妥 nghĩa là đáng tin, cẩn trọng; 鲁莽 và 随意 đi ngược ý.
+6|替代|tìdài|thay thế|如果原方案不可行，就寻找___方案。|Rúguǒ yuán fāng'àn bù kěxíng, jiù xúnzhǎo tìdài fāng'àn.|Nếu phương án cũ không khả thi thì tìm phương án thay thế.|原有|唯一|替代方案 là phương án dùng thay cho phương án ban đầu.
+7|样本|yàngběn|mẫu nghiên cứu|研究需要扩大___规模，才能提高代表性。|Yánjiū xūyào kuòdà yàngběn guīmó, cái néng tígāo dàibiǎoxìng.|Nghiên cứu cần mở rộng quy mô mẫu để tăng tính đại diện.|标题|目录|样本规模 là kích thước mẫu trong nghiên cứu.
+7|潜在|qiánzài|tiềm ẩn, tiềm năng|项目虽有___收益，但尚未实现。|Xiàngmù suī yǒu qiánzài shōuyì, dàn shàngwèi shíxiàn.|Dự án tuy có lợi ích tiềm năng nhưng chưa hiện thực hóa.|既得|实际|尚未实现 gợi lợi ích chưa thực hiện, nên dùng 潜在.
+7|鉴于|jiànyú|xét vì, xét đến|___天气恶劣，活动改期举行。|Jiànyú tiānqì èliè, huódòng gǎiqī jǔxíng.|Do xét thời tiết xấu, hoạt động chuyển ngày tổ chức.|否则|况且|鉴于 đứng trước căn cứ/lý do của quyết định.
+7|评估|pínggū|đánh giá|实施前必须___风险与成本。|Shíshī qián bìxū pínggū fēngxiǎn yǔ chéngběn.|Trước thực hiện phải đánh giá rủi ro và chi phí.|复制|装饰|评估风险与成本 là đánh giá có hệ thống.
+8|仅凭|jǐn píng|chỉ dựa vào|不能___一项指标作出全面判断。|Bù néng jǐn píng yí xiàng zhǐbiāo zuòchū quánmiàn pànduàn.|Không thể chỉ dựa một chỉ số mà đưa ra đánh giá toàn diện.|依据于|无视|仅凭 nhấn tính hạn chế của căn cứ duy nhất; 无视 mang nghĩa bỏ qua.
+8|差异|chāyì|sự khác biệt|政策设计应考虑地区之间的___。|Zhèngcè shèjì yīng kǎolǜ dìqū zhījiān de chāyì.|Thiết kế chính sách nên lưu ý khác biệt giữa các vùng.|一致|相同|地区之间的差异 là sự khác nhau giữa các địa phương.
+8|混淆|hùnxiáo|nhầm lẫn, đánh đồng|不能___事实陈述与价值判断。|Bù néng hùnxiáo shìshí chénshù yǔ jiàzhí pànduàn.|Không thể đánh đồng phát biểu sự thật với phán đoán giá trị.|区分|辨别|混淆 là làm lẫn hai khái niệm; 区分/辨别 là phân biệt, ngược nghĩa.
+8|灵活|línghuó|linh hoạt|面对需求变化，方案必须保持___。|Miànduì xūqiú biànhuà, fāng'àn bìxū bǎochí línghuó.|Trước thay đổi nhu cầu, phương án phải giữ tính linh hoạt.|僵化|固定|灵活 là có thể điều chỉnh; 僵化/固定 đối lập với khả năng thích ứng.
+9|未必|wèibì|chưa chắc|成本下降___意味着质量提高。|Chéngběn xiàjiàng wèibì yìwèizhe zhìliàng tígāo.|Chi phí giảm chưa chắc có nghĩa chất lượng tăng.|必然|肯定|未必 bác bỏ tính tất yếu, không phủ định hoàn toàn khả năng.
+9|边界|biānjiè|ranh giới, giới hạn|应用新技术时，需要明确其适用___。|Yìngyòng xīn jìshù shí, xūyào míngquè qí shìyòng biānjiè.|Khi ứng dụng công nghệ mới cần làm rõ giới hạn áp dụng.|颜色|重量|适用边界 chỉ phạm vi có thể áp dụng hợp lý.
+9|诚然|chéngrán|quả thật (thừa nhận)|___已有进展，但关键问题仍未解决。|Chéngrán yǐ yǒu jìnzhǎn, dàn guānjiàn wèntí réng wèi jiějué.|Quả thật đã có tiến triển nhưng vấn đề then chốt vẫn chưa được giải quyết.|否则|唯独|诚然…但… thừa nhận một điểm rồi nêu hạn chế.
+9|情境|qíngjìng|tình huống, bối cảnh|同一原则在不同___下可能有不同的应用方式。|Tóng yī yuánzé zài bùtóng qíngjìng xià kěnéng yǒu bùtóng de yìngyòng fāngshì.|Cùng nguyên tắc có thể có cách áp dụng khác nhau trong các bối cảnh khác nhau.|数字|封面|不同情境下 là trong các tình huống khác nhau, nhấn điều kiện áp dụng.

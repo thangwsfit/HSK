@@ -1,4 +1,4 @@
-# Hán Lộ · HSK 3.0 (v1.7)
+# Hán Lộ · HSK 3.0 (v1.8)
 
 Website miễn phí học tiếng Trung bằng tiếng Việt, từ Pinyin đến HSK 7–9. Truy cập https://thangwsfit.github.io/HSK/ .
 
@@ -58,3 +58,12 @@ Dữ liệu mới: `data/lessons-hsk23.js` (35 bài tự soạn), `data/strokes-
 - Đề luyện thích ứng tùy chọn dựa vào kỹ năng yếu ở cùng nhóm cấp, vẫn có chế độ tổng hợp; HSK 7–9 chung. Không đồng nhất với đề hoặc điểm thi chính thức.
 - PWA cache 1.7.0, precache toàn bộ 54 tài nguyên (xem sw.js), dữ liệu JS bất biến ưu tiên cache. Không đổi khóa localStorage hanlo-v1, không đổi các 300 bài cũ hay lịch chuyên đề trước đây.
 - Kiểm thử: node check.cjs và node check-sw.cjs (mô phỏng service worker). Tạo lại dữ liệu bài mới bằng node generate17.cjs từ grammar17.tsv và dialogs17.tsv, cùng kho từ hiện có.
+
+## Hán Lộ 1.8
+- Giữ nguyên 450 bài mẫu, 1.000 chữ luyện nét, 180 chuyên đề ngữ pháp, 120 bài nghe, 350 bài đọc và 11.000 mục từ. Không bổ sung bài đếm trùng để tăng số lượng.
+- Kiểm tra đầu vào với 48 câu tự soạn (8 chặng, mỗi chặng 6 câu). Đạt 5/6 thì chuyển chặng tiếp; không đạt thì gợi ý bắt đầu ở chặng đó. HSK 7–9 có một nhóm chung; bài xếp lớp chỉ là tham khảo kiến thức chữ/Pinyin, từ vựng, ngữ pháp và đọc, không đánh giá toàn bộ năng lực. Lịch sử tối đa 10 lần. Áp dụng gợi ý không tự đánh dấu bài đã học.
+- Buổi học hôm nay: chọn bài kế tiếp theo lộ trình, ôn từ/câu sai, và kỹ năng cần luyện. Chia thời gian dự kiến theo mục tiêu; bài hoàn thành tự nhận diện, nhiệm vụ khác tự đánh dấu. Lưu cục bộ cho ngày hiện tại, không đo thời gian thực.
+- Câu sai lưu lịch ôn lại 1/3/7/14/30 ngày; sai đặt lại ngày hiện tại. Bản ghi cũ vẫn giữ trạng thái và được đưa vào lịch theo ngày lưu cũ.
+- Đề luyện đang làm lưu câu hỏi, lựa chọn, vị trí và hạn nộp vào localStorage; tải lại vẫn có thể tiếp tục. Hạn giờ không tạm dừng khi rời trang; khi trở lại đề quá hạn tự nộp. Hoàn thành hoặc hủy sẽ xóa bản nháp đề, không xóa lịch sử.
+- Khóa localStorage vẫn là hanlo-v1. PWA cache 1.8.0, thêm dữ liệu xếp lớp ngoại tuyến. Không dùng API trả phí.
+- Kiểm thử: node check.cjs và node check-sw.cjs. Bộ câu xếp lớp trong placement18.tsv và data/placement-v18.js.

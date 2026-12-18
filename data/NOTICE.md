@@ -51,3 +51,6 @@ Ngày 2026-12-17, chọn thêm 60 chữ từ cùng Hanzi Writer Data; chỉ chuy
 
 ### Bổ sung 1.7
 `strokes-v17-1.js` đến `strokes-v17-12.js`: 400 chữ bổ sung từ cùng Hanzi Writer Data, Arphic Public License; giữ nguyên hình nét và đường tâm. Tổng kho 1.000 chữ. `lessons-v17.js`, `practice-v17.js`: bài cấu trúc, hội thoại, Pinyin, bản dịch và câu hỏi tự soạn; từ khóa tham khảo kho HSK/CVDICT, nghĩa trích xuất hoặc chuyển thể theo CC BY-SA 4.0. Các bài nghe có thể dùng lại văn bản bài đọc. Không phải tài liệu thi chính thức.
+
+### Bổ sung 1.8
+`placement-v18.js` gồm 48 câu hỏi sàng lọc tự soạn, phương án, giải thích và phân chặng tham khảo; không lấy đề thi chính thức hoặc quy đổi sang điểm chứng chỉ.

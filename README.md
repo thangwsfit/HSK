@@ -136,3 +136,12 @@ Dữ liệu mới: `data/lessons-hsk23.js` (35 bài tự soạn), `data/strokes-
 - Sổ tay mới theo ID bài, ghi từ vựng/ ngữ pháp, tìm kiếm và đánh dấu sao. Dashboard thống kê tỷ lệ đúng theo cấp, số câu sai gần nhất và đến hạn; không quy đổi điểm thi.
 - Giữ nguyên ID 1–600, 1.000 chữ luyện nét, 11.000 mục từ, toàn bộ lịch 180 buổi cũ và khóa hanlo-v1. Thêm question27, pinyin27, writing27, notebook27. Bài mới nằm trong lộ trình theo cấp.
 - PWA 2.7.0, không sử dụng API trả phí. Kiểm thử node check.cjs và node check-sw.cjs.
+
+## Hán Lộ 2.8
+- 800 bài học tự soạn: ID 701–800 (10 mỗi chặng Pinyin/HSK 1–9); 665 ví dụ/đoạn ngắn trong kho đọc bài học. Thêm 100 ghi chú cấu trúc và phát âm có tìm kiếm, lọc cấp, câu mẫu, nghĩa và Pinyin.
+- Ngân hàng 400 câu, 40/cấp (20 câu kiến thức/đọc và 20 câu từ vựng); giữ nguyên 200 ID câu hỏi 2.7, lịch SRS và kết quả cũ.
+- 100 bài nghe hiểu mới với ba tốc độ giọng thiết bị, ẩn lời mẫu, chọn nghĩa, giải thích, theo dõi lần làm và lưu câu sai. Giọng tổng hợp phụ thuộc thiết bị; không phải bản thu người bản xứ.
+- Củng cố từ số 0: 20 buổi (10 phân biệt âm, 10 giao tiếp HSK 1), gợi ý luyện 20 phút và liên kết bài gốc; tiến độ dựa trên hoàn thành bài học.
+- Đề ôn HSK 1–9: mỗi cấp một bộ 20 câu lấy ngẫu nhiên cân bằng từ 2.7 và 2.8; 10 câu từ vựng, 10 câu kiến thức/đọc, hiển thị đáp án sau khi hoàn thành, lịch sử 50 lần gần nhất. Không phải đề thi chính thức, không quy đổi điểm thi.
+- Dashboard hiển thị số bài nghe đã luyện, tỷ lệ đúng, tiến độ củng cố và kết quả đề ôn từng cấp. Giữ nguyên 700 ID bài cũ, kho từ 11.000 mục, 1.000 chữ luyện nét, kế hoạch 180 buổi và khóa localStorage hanlo-v1. Thêm listen28, exam28. 100 bài mới nằm trong lộ trình từng cấp.
+- PWA 2.8.0, không dùng API trả phí. Kiểm thử node check.cjs và node check-sw.cjs. Nội dung tự học phân cấp sư phạm, chưa được chuyên gia HSK thẩm định.

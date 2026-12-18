@@ -81,3 +81,6 @@ Ngày 2026-12-17, chọn thêm 60 chữ từ cùng Hanzi Writer Data; chỉ chuy
 
 ### Bổ sung 2.7
 `lessons-v27.js`: 100 bài tự soạn, 90 câu tiếng Trung có cụm ghép, 10 bài Pinyin. Ngân hàng 200 câu tái sử dụng câu hỏi kiểm tra bài và nghĩa từ vựng mới. Phân chặng và điểm tự luyện không phải chuẩn đề thi chính thức; viết mở và phát âm tự đối chiếu.
+
+## Nội dung tự soạn phiên bản 2.8
+100 bài và 100 ghi chú cấu trúc/phát âm (ID 701–800) được biên soạn mới; phần nghe dùng TTS của thiết bị, câu hỏi chọn nghĩa và từ vựng tự soạn. Dữ liệu nguồn nội dung: lessons28.tsv và data/lessons-v28.js. Đề ôn dùng lại câu hỏi từ các bài 2.7 và 2.8. Phân cấp phục vụ tự học, chưa được thẩm định chính thức; không sao chép đề HSK thật.
